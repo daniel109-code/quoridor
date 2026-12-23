@@ -1,0 +1,3 @@
+position,ply,sign,P2,claims,record,recipe
+d2 d6 c5v d5 d4h e5 d3 f5 f4h f6 c3 c3h b3,62,-1,,87081,87081,recipes/outside-b3-62-lower/recipe.json
+d2 d6 c5v d5 d4h e5 d3 f5 f4h f6 c3 c3h b3,64,1,a3h,33888,33888,recipes/outside-b3-64-upper/recipe.json

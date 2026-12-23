@@ -1,0 +1,47 @@
+wide True win True buffer 0 prior records 157 sha256 38b26bca5edddc707405996a2288bf367cf587b2898c5d26e5c162f0f700deff
+wide True win True buffer 1 prior records 157 sha256 ba9e7e1682144eee0e2112ca0c5b15dce77a2cd878662f5076534305e8b170b6
+wide True win False buffer 0 prior records 1188 sha256 5ce1731d5666fe36b4034f19022baefeeb3d14e9e26c9c2322d68534da91bba4
+wide True win False buffer 1 prior records 1188 sha256 6cafa543b8ea4ed888dfb0d39875b779de86ea78f819c2ab74ac00e29d902022
+wide False win True buffer 0 prior records 272 sha256 b62ac7cc3961ba60efa4c6a7a833396f18814265fe9d5179750b79bd1520830a
+wide False win True buffer 1 prior records 272 sha256 385f10871256f59fd8ef75dad81e4a7a7005c516a13c3cfabd2804105ee3c28c
+wide False win False buffer 0 prior records 1982 sha256 03669dcb7b5cdf5654c953c9d62e32ecbebc6fba2f141dc867e343abcc61808f
+wide False win False buffer 1 prior records 1982 sha256 131f6a87a88ef1d84b1cdeb99d05375050b6210de654d455e2f73785ddf617d2
+All eight pairs of imported proofs are identical. Each source and result passed the checker.
+36.f4h phase 7 visits by cache option {0: 11545, 2: 11384, 15: 11244, 31: 11323}
+36.f3h phase 7 visits by cache option {0: 71149, 2: 83394, 15: 82078, 31: 58742}
+8 accepted proofs, 4 invalid configurations rejected.
+build/seven/streamwide positive 75 answers. Counts [5045, 4860, 4860]
+build/seven/streamwide fold 75 answers. Counts [4992, 4807, 4807]
+build/seven/streamwide subset 4 answers. Counts [1843, 1843, 1843]
+build/seven/streamwide advice 0 answers. Counts [4435, 4250, 4250]
+build/seven/streamwide import 75 answers. Counts [9552, 9330, 9330]
+build/seven/streamwide negative 75 answers. Counts [4672, 4640, 4640]
+build/seven/streamwide list2[] 79 answers. Counts [5041, 4856, 4856]
+build/seven/streamwide list2['--scatter'] 79 answers. Counts [5041, 4856, 4856]
+build/seven/streamwide list2['--prime', '4'] 79 answers. Counts [5048, 4863, 4863]
+build/seven/streamwide list1[] 79 answers. Counts [4752, 4720, 4720]
+build/seven/streamwide list1['--scatter'] 79 answers. Counts [4752, 4720, 4720]
+build/seven/streamwide list1['--prime', '4'] 79 answers. Counts [4758, 4726, 4726]
+build/seven/streamwide wrap 0 answers. Counts [88160, 61296, 0, 0]
+build/seven/streamwide mixed 5 answers. Counts [102414, 85607, 29026, 29026]
+build/seven/streamwide rejected 7 bad arguments
+build/seven/stream positive 75 answers. Counts [6916, 6500, 6500]
+build/seven/stream fold 75 answers. Counts [6852, 6436, 6436]
+build/seven/stream subset 4 answers. Counts [2623, 2623, 2623]
+build/seven/stream advice 0 answers. Counts [6115, 5699, 5699]
+build/seven/stream import 75 answers. Counts [12793, 12424, 12424]
+build/seven/stream negative 75 answers. Counts [5668, 5583, 5583]
+build/seven/stream list2[] 79 answers. Counts [6960, 6544, 6544]
+build/seven/stream list2['--scatter'] 79 answers. Counts [6960, 6544, 6544]
+build/seven/stream list2['--prime', '4'] 79 answers. Counts [6943, 6522, 6522]
+build/seven/stream list1[] 79 answers. Counts [5794, 5709, 5709]
+build/seven/stream list1['--scatter'] 79 answers. Counts [5794, 5709, 5709]
+build/seven/stream list1['--prime', '4'] 79 answers. Counts [5783, 5698, 5698]
+build/seven/stream wrap 0 answers. Counts [108754, 72045, 0, 0]
+build/seven/stream mixed 5 answers. Counts [147581, 122648, 39555, 39555]
+build/seven/stream rejected 7 bad arguments
+Legal suggestions checked for both runners, including a forced finish and empty stock.
+Malformed settings, histories and requests rejected 25
+c2v top a3h visits 276015 CPU 0.321552
+c4v top a1h visits 566034 CPU 0.585371
+Pilot visits 842049 ordering suggestions 87

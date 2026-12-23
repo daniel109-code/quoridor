@@ -1,0 +1,9 @@
+PASS 4x4/3 dual teams=2 layers through 4 identical files=153 OP1 bytes=2594
+PASS 4x4/3 audit teams=3 layers through 4 identical files=153 OP1 bytes=2594
+PASS 5x4/3 fold teams=4 layers through 5 identical files=239 OP1 bytes=5385
+PASS 4x4/3 plain teams=2 layers through 4 identical files=14 OP1 bytes=2594
+interrupted at 6 7 4738
+PASS 5x5/3 dual teams=4 layers through 4 identical files=672 OP1 bytes=12715
+interrupted at 4 6 34086
+PASS 6x6/2 dual teams=3 layers through 3 identical files=522 OP1 bytes=44686
+PASS 6 games 1753 checkpoint files 2 forced interruptions

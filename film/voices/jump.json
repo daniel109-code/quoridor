@@ -1,0 +1,20 @@
+[
+  {
+    "text": "When you meet, you can jump straight over the other pawn.",
+    "phonemes": "wˌɛn juː mˈiːt, juː kæn ʤˈʌmp stɹˈeɪt ˌoʊvəɹ ðɪ ˈʌðəɹ pˈɔːn.",
+    "path": "voices/b66699b35037a2b4.wav",
+    "dt": 2.8
+  },
+  {
+    "text": "Block the landing, though, and suddenly you can jump sideways.",
+    "phonemes": "blˈɑːk ðə lˈændɪŋ, ðˌoʊ, ænd sˈʌdənli juː kæn ʤˈʌmp sˈaɪdweɪz.",
+    "path": "voices/5c6e6c43df198691.wav",
+    "dt": 3.33
+  },
+  {
+    "text": "So adding a wall can actually create a move.",
+    "phonemes": "sˌoʊ ˈædɪŋ ə wˈɔːl kæn ˈækʧuːəli kɹiːˈeɪt ə mˈuːv.",
+    "path": "voices/82fe6b6e9dfdadd3.wav",
+    "dt": 2.58
+  }
+]

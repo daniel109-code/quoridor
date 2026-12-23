@@ -1,0 +1,21 @@
+36.f4h mode 0 visits 163816 no races
+Incomplete proof rejected
+36.f4h mode 1 visits 381 counter-races 5/5 cost 187
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=324 line=3,9,1,66,17,79
+36.f4h mode 2 visits 3971 counter-races 242/242 cost 3415
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=2316 line=3,9,1,66,17,79
+36.f4h mode 4 visits 214 counter-races 4/4 cost 52
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=160 line=3,9,1,66,17,79
+36.f4h mode 7 visits 11561 counter-races 250/252 cost 11136
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=5035 line=3,9,1,66,17,79
+36.f3h mode 0 visits 334785 no races
+Incomplete proof rejected
+36.f3h mode 1 visits 366079 counter-races 3973/3986 cost 70010
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=102890 line=3,9,1,66,23,79
+36.f3h mode 2 visits 650264 counter-races 28033/28049 cost 362478
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=258249 line=3,9,1,66,23,79
+36.f3h mode 4 visits 362306 counter-races 4896/4904 cost 82541
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=103805 line=3,9,1,66,23,79
+36.f3h mode 7 visits 73498 counter-races 1348/1351 cost 71886
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=33759 line=3,9,1,66,23,79
+Rejected 7 invalid parameter sets

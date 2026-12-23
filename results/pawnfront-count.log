@@ -1,0 +1,11 @@
+Before the first wall 30 P1 positions up to reflection and 106 pawn decisions
+Histories with only pawn moves 1217 P2 wins by ply 12 {8: 1, 10: 128, 12: 1088}
+Histories ending at the first wall 35136 grouped by ply {1: 72, 3: 216, 5: 720, 7: 2520, 9: 8856, 11: 22752}
+Distinct positions at the first wall 1800 immediate P2 wins 665 other cases 1135
+Ply 1 covered 0 of 36 open 36
+Ply 3 covered 0 of 108 open 108
+Ply 5 covered 0 of 216 open 216
+Ply 7 covered 0 of 360 open 360
+Ply 9 covered 140 of 540 open 400
+Ply 11 covered 525 of 540 open 15
+Incomplete opening plan. 1135 distinct first-wall positions still need proof.

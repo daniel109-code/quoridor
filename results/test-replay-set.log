@@ -1,0 +1,49 @@
+/tmp/tmpq0gpkgf1/5-25-1 generate 4 games
+POSITIONS 1/4 solved in 27508 nodes, 4 searched, 0 reused confirmed 1 claims 2901 SHA256 247b4e6875d55f6889fcf087a8bf3f2d3d781e963203ddd27d65c20fa0124162
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/5-25-1 replay 4 games
+POSITIONS 1/4 solved in 27508 nodes, 4 searched, 0 reused confirmed 1 claims 2901 SHA256 247b4e6875d55f6889fcf087a8bf3f2d3d781e963203ddd27d65c20fa0124162
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/5-23--1 generate 4 games
+POSITIONS 3/4 solved in 20455 nodes, 4 searched, 0 reused confirmed 3 claims 10579 SHA256 ed1e465f858e67da079e05e662d28c43a0ecc982666f45add8d9f378a35c567a
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/5-23--1 replay 4 games
+POSITIONS 3/4 solved in 20455 nodes, 4 searched, 0 reused confirmed 3 claims 10579 SHA256 ed1e465f858e67da079e05e662d28c43a0ecc982666f45add8d9f378a35c567a
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/5-20--1 generate 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 252a2c84e2644b2c87bf1a6ec3290ad389b74cbbfb0633ea10ca3b08efc41e7d
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/5-20--1 replay 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 252a2c84e2644b2c87bf1a6ec3290ad389b74cbbfb0633ea10ca3b08efc41e7d
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/5-22-1 generate 4 games
+POSITIONS 0/4 solved in 1860 nodes, 4 searched, 0 reused confirmed 0 claims 325 SHA256 583462f84b834b4bb2f4066771edda25818b218c911fcab8642341deaf32a4f2
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/5-22-1 replay 4 games
+POSITIONS 0/4 solved in 1860 nodes, 4 searched, 0 reused confirmed 0 claims 325 SHA256 583462f84b834b4bb2f4066771edda25818b218c911fcab8642341deaf32a4f2
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/10-25-1 generate 4 games
+POSITIONS 1/4 solved in 27564 nodes, 4 searched, 0 reused confirmed 1 claims 374 SHA256 495afe3325a53141616e3124fdfbbe999f43664e508d5b7ff02510fa45a0cf8e
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/10-25-1 replay 4 games
+POSITIONS 1/4 solved in 27564 nodes, 4 searched, 0 reused confirmed 1 claims 374 SHA256 495afe3325a53141616e3124fdfbbe999f43664e508d5b7ff02510fa45a0cf8e
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/10-23--1 generate 4 games
+POSITIONS 1/4 solved in 29401 nodes, 4 searched, 0 reused confirmed 1 claims 1300 SHA256 87e33ec7bcffa67fcd4de35e763684e4efe21e9c77324670d96929c062623ad9
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/10-23--1 replay 4 games
+POSITIONS 1/4 solved in 29401 nodes, 4 searched, 0 reused confirmed 1 claims 1300 SHA256 87e33ec7bcffa67fcd4de35e763684e4efe21e9c77324670d96929c062623ad9
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/10-20--1 generate 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 67c18699840b7fe1064318611f884fe54d0c84c9094797bdc28ee40b17184808
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/10-20--1 replay 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 67c18699840b7fe1064318611f884fe54d0c84c9094797bdc28ee40b17184808
+Matched the original proof digest and all query results.
+/tmp/tmpq0gpkgf1/10-22-1 generate 4 games
+POSITIONS 0/4 solved in 2389 nodes, 4 searched, 0 reused confirmed 0 claims 0 SHA256 2d4b00258842d11a1deaffe1be29cddda1a23cb2623ee8c1f1a51be1f8b04a9b
+Input bytes 8 used 0 compressed 13
+/tmp/tmpq0gpkgf1/10-22-1 replay 4 games
+POSITIONS 0/4 solved in 2389 nodes, 4 searched, 0 reused confirmed 0 claims 0 SHA256 2d4b00258842d11a1deaffe1be29cddda1a23cb2623ee8c1f1a51be1f8b04a9b
+Matched the original proof digest and all query results.
+Replayed eight matching searches at five and ten walls. Rejected 72 altered result sets.

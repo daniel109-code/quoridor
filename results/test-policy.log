@@ -1,0 +1,16 @@
+python3 test_policy.py
+PASS 2x3/0 P2 in 4
+PASS 2x3/1 P1 in 3
+PASS 3x3/0 P2 in 4
+PASS 3x3/1 P2 in 8
+PASS 3x3/2 P2 in 12
+PASS 4x3/1 P2 in 8
+PASS 3x4/1 P1 in 7
+PASS 4x4/0 P1 in 5
+PASS 4x4/1 P1 in 7
+PASS 5x3/1 P2 in 8
+PASS 5x5/0 P2 in 8
+PASS 5x5/1 P2 in 12
+PASS 5x5/2 P2 in 18
+PASS 4x4/5 P1 in 13
+12 full graphs, 618278 reachable positions, 142 openings, 28 policies and lines, 334 invalid policies and 14 bad tables rejected.

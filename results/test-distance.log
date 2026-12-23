@@ -1,0 +1,22 @@
+python3 test_distance.py --large
+PASS 2 3 1 4 openings, root P1 3 codecs 9 25 1
+PASS 3 3 2 11 openings, root P2 12 codecs 9 25 1
+PASS 4 3 3 15 openings, root P1 13 codecs 9 25 1
+PASS 3 5 4 19 openings, root P2 22 codecs 9 25 1
+PASS 5 5 2 35 openings, root P2 18 codecs 9 25 1
+PASS 5 6 2 43 openings, root P1 17 codecs 9 25 1
+PASS 6 6 2 53 openings, root P1 17 codecs 9 25 1
+PASS 7 5 2 51 openings, root P2 18 codecs 9 25 1
+PASS 4 7 3 39 openings, root P2 32 codecs 9 25 1
+PASS 4 4 5 21 openings, root P1 13 codecs 9 25 1
+PASS 8 4 2 45 openings, root P1 11 codecs 9 25 1
+PASS 9 4 2 51 openings, root P1 11 codecs 9 25 1
+PASS 8 3 3 31 openings, root D -1 codecs 9 25 1
+PASS 4 4 0 3 openings, root P1 5 codecs 9 25 1
+PASS 6 6 1 53 openings, root P1 11 codecs 9 25 1
+PASS 6 5 1 43 openings, root P2 12 codecs 9 25 1
+PASS 5 5 3 35 openings, root P2 28 codecs 9 25 1
+PASS 4 4 10 21 openings, root P1 13 codecs 9 25 1
+PASS 5 7 2 51 openings, root P2 24 codecs 9 25 1
+PASS 4 6 3 33 openings, root P1 23 codecs 9 25 1
+20 games, 657 openings, 60 distance sweeps, all matched

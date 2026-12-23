@@ -1,0 +1,18 @@
+AUDIT 7x7 stock=10 target=P2 turns=18 sign=-1 total=61 prefix=3,90,66,
+COVER 1 records=129466 remaining=60 reply=17
+COVER 14 records=553806 remaining=59 reply=23
+COVER 15 records=556624 remaining=58 reply=17
+COVER 17 records=703350 remaining=57 reply=15
+COVER 20 records=1414321 remaining=56 reply=17
+COVER 21 records=1418282 remaining=55 reply=23
+COVER 22 records=1548561 remaining=54 reply=17
+COVER 23 records=1548563 remaining=53 reply=21
+COVER 27 records=1985817 remaining=52 reply=29
+COVER 28 records=2153186 remaining=51 reply=23
+COVER 29 records=2153188 remaining=50 reply=27
+COVER 33 records=2911583 remaining=49 reply=35
+COVER 35 records=3209232 remaining=48 reply=33
+COVER 69 records=3608357 remaining=47 reply=10
+COVER 73 records=4118583 remaining=46 reply=23
+COVER 97 records=9480987 remaining=45 reply=17
+COVERED 16/61 missing=0,132,6,7,8,9,10,11,12,13,99,98,16,82,18,19,95,94,93,92,24,25,91,89,88,30,31,32,87,34,86,64,65,85,70,71,83,74,75,76,77,78,79,80,81,

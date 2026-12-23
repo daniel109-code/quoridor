@@ -1,0 +1,1051 @@
+1
+00:00:00,273 --> 00:00:03,334
+You're Orange. You're racing
+to the bottom of this board.
+
+2
+00:00:03,368 --> 00:00:04,602
+Do you step forward?
+
+3
+00:00:04,636 --> 00:00:07,339
+Or spend your turn
+building a wall behind you?
+
+4
+00:00:07,373 --> 00:00:10,414
+One move wins.
+The other gives away the win.
+
+5
+00:00:10,448 --> 00:00:11,654
+Hold that thought.
+
+6
+00:00:12,084 --> 00:00:13,429
+This is Quoridor.
+
+7
+00:00:13,463 --> 00:00:16,845
+Grant Slatton published a table
+of smaller versions of the game.
+
+8
+00:00:16,879 --> 00:00:18,512
+Six answers were missing.
+
+9
+00:00:18,546 --> 00:00:19,797
+I filled all six.
+
+10
+00:00:19,831 --> 00:00:22,503
+Then I tried a board
+just seven squares wide.
+
+11
+00:00:22,537 --> 00:00:24,947
+Green moves first,
+trying to reach the top.
+
+12
+00:00:24,981 --> 00:00:26,620
+Orange heads for the bottom.
+
+13
+00:00:26,654 --> 00:00:28,347
+Each turn, take one step,
+
+14
+00:00:28,381 --> 00:00:30,929
+or put down a permanent wall
+across two gaps.
+
+15
+00:00:30,963 --> 00:00:33,335
+Walls can't cross or overlap.
+
+16
+00:00:33,369 --> 00:00:36,324
+Both players must always
+have a path to the finish.
+
+17
+00:00:36,358 --> 00:00:39,309
+When you meet, you can jump
+straight over the other pawn.
+
+18
+00:00:39,343 --> 00:00:40,696
+Block the landing, though,
+
+19
+00:00:40,730 --> 00:00:42,824
+and suddenly you can jump sideways.
+
+20
+00:00:42,858 --> 00:00:45,757
+So adding a wall
+can actually create a move.
+
+21
+00:00:45,791 --> 00:00:47,957
+What would it take
+to prove Orange wins?
+
+22
+00:00:47,991 --> 00:00:50,567
+For Orange, I only need one good move.
+
+23
+00:00:50,601 --> 00:00:53,798
+For Green, I have to answer
+every legal reply.
+
+24
+00:00:53,832 --> 00:00:55,937
+Even the ones that look ridiculous.
+
+25
+00:00:55,971 --> 00:00:58,295
+And then do that again. And again.
+
+26
+00:00:58,329 --> 00:01:01,270
+Standard Quoridor has
+nine rows, nine columns,
+
+27
+00:01:01,304 --> 00:01:02,800
+and ten walls each.
+
+28
+00:01:02,834 --> 00:01:04,982
+I counted the possible wall layouts.
+
+29
+00:01:05,016 --> 00:01:08,032
+Even ignoring paths,
+at a billion layouts a second,
+
+30
+00:01:08,066 --> 00:01:10,544
+that's nearly 44,000 years.
+
+31
+00:01:10,578 --> 00:01:12,546
+Could I skip unreachable positions?
+
+32
+00:01:12,580 --> 00:01:15,194
+I scanned row by row, combining counts
+
+33
+00:01:15,228 --> 00:01:18,980
+whenever different patterns left
+the same information along the boundary.
+
+34
+00:01:19,014 --> 00:01:21,729
+Checking legal histories on 7×7
+
+35
+00:01:21,763 --> 00:01:24,438
+eliminated about one position
+per million.
+
+36
+00:01:24,472 --> 00:01:26,071
+Here's Grant Slatton's trick.
+
+37
+00:01:26,105 --> 00:01:29,200
+Flood green ink down
+from the goal, through open gaps.
+
+38
+00:01:29,234 --> 00:01:32,014
+Does it reach Green?
+Try orange ink the other way.
+
+39
+00:01:32,048 --> 00:01:33,821
+Save each answer as a bit.
+
+40
+00:01:33,855 --> 00:01:36,810
+Now testing a wall
+can take two quick lookups.
+
+41
+00:01:36,844 --> 00:01:39,817
+He also reused positions,
+flipped mirror images,
+
+42
+00:01:39,851 --> 00:01:43,466
+tried promising moves first,
+and searched to increasing depths.
+
+43
+00:01:43,500 --> 00:01:44,937
+I wrote separate programs,
+
+44
+00:01:44,971 --> 00:01:48,462
+starting with another established idea.
+Work backwards.
+
+45
+00:01:48,496 --> 00:01:51,731
+Imagine just two walls.
+Start with both already placed.
+
+46
+00:01:51,765 --> 00:01:54,465
+Mark positions where Green
+can win immediately.
+
+47
+00:01:54,499 --> 00:01:56,733
+Then mark positions
+where every Orange move
+
+48
+00:01:56,767 --> 00:01:58,779
+hands Green one of those wins.
+
+49
+00:01:58,813 --> 00:02:01,114
+Repeat until nothing changes.
+
+50
+00:02:01,148 --> 00:02:03,866
+Now lift one wall.
+Wherever somebody puts it,
+
+51
+00:02:03,900 --> 00:02:05,989
+the answer's in that completed layer.
+
+52
+00:02:06,023 --> 00:02:07,764
+Repeat back to the empty board.
+
+53
+00:02:07,798 --> 00:02:10,077
+My first program also counted turns,
+
+54
+00:02:10,111 --> 00:02:12,550
+with winners rushing
+and losers stalling.
+
+55
+00:02:12,584 --> 00:02:15,293
+My second program
+exploited a simple fact.
+
+56
+00:02:15,327 --> 00:02:18,614
+If I can win with six walls,
+I can ignore a seventh.
+
+57
+00:02:18,648 --> 00:02:21,001
+On 3×9, against ten walls,
+
+58
+00:02:21,035 --> 00:02:23,781
+Green loses with five
+and wins with six.
+
+59
+00:02:23,815 --> 00:02:25,757
+So when dividing a fixed supply,
+
+60
+00:02:25,791 --> 00:02:27,757
+I recorded where Green starts winning,
+
+61
+00:02:27,791 --> 00:02:29,572
+and where Green stops losing.
+
+62
+00:02:29,606 --> 00:02:31,134
+That preserves draws.
+
+63
+00:02:31,168 --> 00:02:33,389
+Adding walls to both sides
+is different.
+
+64
+00:02:33,423 --> 00:02:36,163
+On 5×5, that flips the winner.
+
+65
+00:02:36,197 --> 00:02:38,506
+6×6, ten walls each.
+
+66
+00:02:38,540 --> 00:02:41,660
+Over 45 trillion positions
+in the calculation.
+
+67
+00:02:41,694 --> 00:02:44,178
+At a byte apiece, 45 terabytes.
+
+68
+00:02:44,212 --> 00:02:46,510
+I had 32 gigabytes of disk.
+
+69
+00:02:46,544 --> 00:02:49,016
+I grouped layouts by walls,
+worked in batches,
+
+70
+00:02:49,050 --> 00:02:50,742
+and recycled finished blocks.
+
+71
+00:02:50,776 --> 00:02:52,539
+Snaking through neighboring squares
+
+72
+00:02:52,573 --> 00:02:55,046
+squeezed repeated answers
+into short runs.
+
+73
+00:02:55,080 --> 00:02:57,213
+Different cores handled separate blocks.
+
+74
+00:02:57,247 --> 00:02:59,579
+One instruction updated many answers.
+
+75
+00:02:59,613 --> 00:03:01,533
+Checkpoints saved our place.
+
+76
+00:03:01,567 --> 00:03:05,343
+Both programs agreed on every
+opening move in Slatton's table.
+
+77
+00:03:05,377 --> 00:03:07,297
+Green wins all six blanks.
+
+78
+00:03:07,331 --> 00:03:09,388
+31 turns on 4×7.
+
+79
+00:03:09,422 --> 00:03:11,321
+35 on 3×9.
+
+80
+00:03:11,355 --> 00:03:14,217
+Those last two wins
+were already known elsewhere.
+
+81
+00:03:14,251 --> 00:03:17,971
+On 6×6 with ten walls each,
+just four starts win.
+
+82
+00:03:18,005 --> 00:03:20,452
+Walk forward,
+or play one of these walls.
+
+83
+00:03:20,486 --> 00:03:24,846
+Across all sizes,
+I settled 226 starting games.
+
+84
+00:03:24,880 --> 00:03:27,485
+For bigger boards,
+I changed the question.
+
+85
+00:03:27,519 --> 00:03:30,006
+What does a winning plan
+actually depend on?
+
+86
+00:03:30,040 --> 00:03:32,066
+Only two walls can block this step.
+
+87
+00:03:32,100 --> 00:03:34,948
+Can I ignore distant walls
+for the whole plan?
+
+88
+00:03:34,982 --> 00:03:36,645
+I gave each proof two lists.
+
+89
+00:03:36,679 --> 00:03:39,930
+Walls that must exist, say,
+to force a sideways jump.
+
+90
+00:03:39,964 --> 00:03:42,802
+And walls that must be absent,
+to protect a path.
+
+91
+00:03:42,836 --> 00:03:45,710
+I combined requirements
+across every reply,
+
+92
+00:03:45,744 --> 00:03:48,512
+then tested which requirements
+I could drop.
+
+93
+00:03:48,546 --> 00:03:50,597
+One proof could now cover many boards,
+
+94
+00:03:50,631 --> 00:03:54,992
+even several enemy pawn locations,
+if supplies and timing allowed.
+
+95
+00:03:55,026 --> 00:03:57,268
+I reused intact shortest paths too.
+
+96
+00:03:57,302 --> 00:03:59,515
+Closing doors can't shorten a walk.
+
+97
+00:03:59,549 --> 00:04:02,334
+7×7 has 72 possible walls.
+
+98
+00:04:02,368 --> 00:04:03,633
+One bit per wall.
+
+99
+00:04:03,667 --> 00:04:05,464
+I compared eight lists at once,
+
+100
+00:04:05,498 --> 00:04:08,381
+checking the last eight bits
+only for survivors.
+
+101
+00:04:08,415 --> 00:04:10,619
+Suppose Green has 60 wall choices.
+
+102
+00:04:10,653 --> 00:04:12,926
+Charge Green one wall and one turn.
+
+103
+00:04:12,960 --> 00:04:15,737
+Leave the location blank,
+and find a response.
+
+104
+00:04:15,771 --> 00:04:19,678
+If 50 placements satisfy the proof,
+only 10 need more work.
+
+105
+00:04:19,712 --> 00:04:21,741
+I could leave several walls unnamed,
+
+106
+00:04:21,775 --> 00:04:23,743
+splitting off exceptions as needed.
+
+107
+00:04:23,777 --> 00:04:26,840
+For instance, with one unknown wall
+and two detours,
+
+108
+00:04:26,874 --> 00:04:30,213
+only placements cutting both
+can destroy both options.
+
+109
+00:04:30,247 --> 00:04:31,858
+I also swapped moves.
+
+110
+00:04:31,892 --> 00:04:35,218
+Watch these walls go down
+in opposite orders around one step.
+
+111
+00:04:35,252 --> 00:04:38,211
+Identical positions.
+One answer covers both.
+
+112
+00:04:38,245 --> 00:04:39,529
+But slide this wall over,
+
+113
+00:04:39,563 --> 00:04:42,996
+and reversing the order
+blocks the step. Always check.
+
+114
+00:04:43,030 --> 00:04:45,567
+Could I settle races by counting steps?
+
+115
+00:04:45,601 --> 00:04:48,784
+That gave over 20,000
+wrong answers in one sample.
+
+116
+00:04:48,818 --> 00:04:51,777
+Green needs eight steps.
+Orange needs five.
+
+117
+00:04:51,811 --> 00:04:54,745
+Green wins.
+Only this sideways jump works.
+
+118
+00:04:54,779 --> 00:04:56,668
+I calculated where pawns could meet,
+
+119
+00:04:56,702 --> 00:04:58,905
+force jumps, or overshoot bends,
+
+120
+00:04:58,939 --> 00:05:01,321
+sharing work wherever
+shortest paths merged.
+
+121
+00:05:01,355 --> 00:05:03,283
+With no walls left, this decided
+
+122
+00:05:03,317 --> 00:05:05,580
+almost 98% of the sample.
+
+123
+00:05:05,614 --> 00:05:08,183
+Every verdict matched
+complete analysis.
+
+124
+00:05:08,217 --> 00:05:11,035
+I proved that once your opponent
+runs out of walls,
+
+125
+00:05:11,069 --> 00:05:14,281
+a three-step lead guarantees victory
+if you move next.
+
+126
+00:05:14,315 --> 00:05:16,693
+If they move first, four steps suffice.
+
+127
+00:05:16,727 --> 00:05:18,916
+Neither margin can shrink safely.
+
+128
+00:05:18,950 --> 00:05:20,687
+Color the board like a chessboard.
+
+129
+00:05:20,721 --> 00:05:24,142
+After a jump, the defender steps
+into the square you just left.
+
+130
+00:05:24,176 --> 00:05:25,627
+Now your colors match.
+
+131
+00:05:25,661 --> 00:05:28,178
+After two ordinary steps,
+they still match.
+
+132
+00:05:28,212 --> 00:05:30,782
+No neighboring pawns, no second jump.
+
+133
+00:05:30,816 --> 00:05:32,047
+The defender shuttles.
+
+134
+00:05:32,081 --> 00:05:35,351
+Placing a wall or doubling back
+costs the turn you saved.
+
+135
+00:05:35,385 --> 00:05:37,464
+That limits forced savings to one turn.
+
+136
+00:05:37,498 --> 00:05:40,419
+With two defending walls left on 9×9,
+
+137
+00:05:40,453 --> 00:05:43,579
+even that requires
+an immediate, useful jump.
+
+138
+00:05:43,613 --> 00:05:45,856
+Even ten walls can't stop this runner.
+
+139
+00:05:45,890 --> 00:05:48,285
+Plugging the gap traps Green. Illegal.
+
+140
+00:05:48,319 --> 00:05:50,572
+Blocking the finish
+would cross another wall.
+
+141
+00:05:50,606 --> 00:05:53,159
+I could certify
+protected routes like this one.
+
+142
+00:05:53,193 --> 00:05:55,581
+Three steps, whatever Orange does.
+
+143
+00:05:55,615 --> 00:05:57,217
+I even removed Orange,
+
+144
+00:05:57,251 --> 00:05:59,351
+leaving just the power to build walls.
+
+145
+00:05:59,385 --> 00:06:00,988
+That simplified the race.
+
+146
+00:06:01,022 --> 00:06:03,011
+But skipping the check for pawn contact
+
+147
+00:06:03,045 --> 00:06:05,494
+gave over 7,000 false claims.
+
+148
+00:06:05,528 --> 00:06:07,156
+Other tricks helped pick moves.
+
+149
+00:06:07,190 --> 00:06:08,980
+Orange has three steps left.
+
+150
+00:06:09,014 --> 00:06:11,712
+One horizontal wall
+turns three into twelve.
+
+151
+00:06:11,746 --> 00:06:13,844
+Rewind. Build vertically first.
+
+152
+00:06:13,878 --> 00:06:16,242
+Now the dangerous wall
+would cross ours.
+
+153
+00:06:16,276 --> 00:06:17,648
+Three steps again.
+
+154
+00:06:17,682 --> 00:06:19,785
+I remembered walls that broke a plan
+
+155
+00:06:19,819 --> 00:06:21,729
+and tried preventing them earlier.
+
+156
+00:06:21,763 --> 00:06:24,239
+I tested setups
+for a stronger second block.
+
+157
+00:06:24,273 --> 00:06:28,281
+Sometimes I saved the wall,
+stepped sideways, or raced instead.
+
+158
+00:06:28,315 --> 00:06:30,190
+I let similar positions vote.
+
+159
+00:06:30,224 --> 00:06:33,765
+A distant change mattered less
+than one across a shortest path.
+
+160
+00:06:33,799 --> 00:06:34,996
+Voting cut one search
+
+161
+00:06:35,030 --> 00:06:38,112
+from 56 million visits to 42 million.
+
+162
+00:06:38,146 --> 00:06:40,911
+Votes guide guesses.
+They can't prove wins.
+
+163
+00:06:40,945 --> 00:06:44,064
+I held one pawn still
+to scout promising obstacles.
+
+164
+00:06:44,098 --> 00:06:47,688
+Then, in the real game,
+I tried 8 replies, then 17.
+
+165
+00:06:47,722 --> 00:06:50,011
+The finalists faced every reply.
+
+166
+00:06:50,045 --> 00:06:53,814
+Related searches shared answers
+and saved useful suggestions.
+
+167
+00:06:53,848 --> 00:06:56,284
+One tiny suggestion
+changed everything here.
+
+168
+00:06:56,318 --> 00:06:57,736
+Extend this barrier.
+
+169
+00:06:57,770 --> 00:07:01,630
+The shortest route stays just as short,
+but Orange loses an escape.
+
+170
+00:07:01,664 --> 00:07:05,610
+On this branch, visits fell
+from 90 million to under three million.
+
+171
+00:07:05,644 --> 00:07:07,073
+Some tricks backfired.
+
+172
+00:07:07,107 --> 00:07:09,379
+Trying previously successful walls first
+
+173
+00:07:09,413 --> 00:07:11,486
+roughly doubled the work in one test.
+
+174
+00:07:11,520 --> 00:07:15,585
+Ranking answers by potential reuse
+saved visits, but took longer.
+
+175
+00:07:15,619 --> 00:07:17,538
+I also tried a standard trick.
+
+176
+00:07:17,572 --> 00:07:20,633
+Tackle the branch that seems
+to need the fewest answers.
+
+177
+00:07:20,667 --> 00:07:23,760
+Both versions took more visits
+in all five tests.
+
+178
+00:07:23,794 --> 00:07:25,456
+How do you trust these shortcuts?
+
+179
+00:07:25,490 --> 00:07:28,177
+I built a separate checker
+to reconstruct moves
+
+180
+00:07:28,211 --> 00:07:30,512
+and verify every required reply.
+
+181
+00:07:30,546 --> 00:07:33,424
+I streamed compact proofs,
+recycled storage,
+
+182
+00:07:33,458 --> 00:07:34,906
+and delayed sending records
+
+183
+00:07:34,940 --> 00:07:37,129
+so abandoned branches could disappear.
+
+184
+00:07:37,163 --> 00:07:39,880
+In our opening puzzle,
+nearly five million records
+
+185
+00:07:39,914 --> 00:07:41,822
+became just over two million.
+
+186
+00:07:41,856 --> 00:07:43,243
+So, which move wins?
+
+187
+00:07:43,630 --> 00:07:45,177
+The wall behind Orange.
+
+188
+00:07:45,211 --> 00:07:47,459
+It closes two approaches
+to Green's goal.
+
+189
+00:07:47,493 --> 00:07:49,794
+I verified victory by turn 60
+
+190
+00:07:49,828 --> 00:07:52,111
+against all 69 replies.
+
+191
+00:07:52,145 --> 00:07:55,578
+Step forward instead,
+and Green has 73 choices.
+
+192
+00:07:55,612 --> 00:07:58,274
+72 lose. The jump saves a draw.
+
+193
+00:07:58,308 --> 00:08:00,084
+Watch these four moves repeat.
+
+194
+00:08:00,616 --> 00:08:03,782
+A loop alone proves nothing.
+What if somebody breaks out?
+
+195
+00:08:03,816 --> 00:08:07,083
+My checker required real moves
+back to the same position,
+
+196
+00:08:07,117 --> 00:08:08,783
+with every exit covered.
+
+197
+00:08:08,817 --> 00:08:11,709
+I verified both players
+could avoid losing forever.
+
+198
+00:08:11,743 --> 00:08:13,164
+That's a draw here.
+
+199
+00:08:13,198 --> 00:08:15,305
+From the start, with four walls each,
+
+200
+00:08:15,339 --> 00:08:17,940
+Orange wins in exactly 42 turns.
+
+201
+00:08:17,974 --> 00:08:19,868
+One proof guarantees 42.
+
+202
+00:08:19,902 --> 00:08:22,356
+Another shows Green
+can resist through 40.
+
+203
+00:08:22,390 --> 00:08:25,977
+Orange only moves on even turns.
+Nothing in between.
+
+204
+00:08:26,011 --> 00:08:27,397
+Add a fifth wall each.
+
+205
+00:08:27,431 --> 00:08:30,308
+Suppose Green walks five times
+before placing one.
+
+206
+00:08:30,342 --> 00:08:32,163
+Over 22,000 histories
+
+207
+00:08:32,197 --> 00:08:35,012
+collapsed into 540 positions.
+
+208
+00:08:35,046 --> 00:08:38,004
+Orange could finish immediately
+in all but 15.
+
+209
+00:08:38,038 --> 00:08:39,741
+Then I allowed earlier walls.
+
+210
+00:08:40,981 --> 00:08:45,071
+Here, Orange could win by 60
+against 60 of 61 replies.
+
+211
+00:08:45,105 --> 00:08:47,037
+The last was this little sidestep.
+
+212
+00:08:47,071 --> 00:08:50,034
+I switched sides.
+Green can hold through 62.
+
+213
+00:08:50,068 --> 00:08:52,103
+Orange can force 64.
+
+214
+00:08:52,137 --> 00:08:54,615
+No faster computer could make 60 true.
+
+215
+00:08:55,164 --> 00:08:58,602
+From the start, I directly checked
+Orange wins by 60
+
+216
+00:08:58,636 --> 00:09:01,181
+against 48 of 75 openings.
+
+217
+00:09:01,215 --> 00:09:03,914
+A draft reached 72
+with a later deadline.
+
+218
+00:09:03,948 --> 00:09:05,999
+Its combined check never finished.
+
+219
+00:09:06,033 --> 00:09:08,645
+Three starts led to this same
+unresolved puzzle,
+
+220
+00:09:08,679 --> 00:09:10,225
+allowing for reflection.
+
+221
+00:09:10,716 --> 00:09:14,310
+Who wins 7×7 with five walls each?
+Still open.
+
+222
+00:09:14,344 --> 00:09:15,811
+I ruled out guaranteed wins
+
+223
+00:09:15,845 --> 00:09:19,385
+through turn 49 for Green,
+and 52 for Orange.
+
+224
+00:09:19,419 --> 00:09:23,436
+On standard 9×9,
+the limits were 41 and 44.
+
+225
+00:09:23,470 --> 00:09:25,765
+All three outcomes remain possible.
+
+226
+00:09:26,335 --> 00:09:28,782
+Could a forced win take forever? No.
+
+227
+00:09:28,816 --> 00:09:30,206
+In the fastest forced win,
+
+228
+00:09:30,240 --> 00:09:32,551
+repeating a position would waste turns.
+
+229
+00:09:32,585 --> 00:09:34,280
+I refined an earlier count.
+
+230
+00:09:34,314 --> 00:09:36,853
+If the same winning wall
+could have worked sooner,
+
+231
+00:09:36,887 --> 00:09:38,482
+skip those turns too.
+
+232
+00:09:38,516 --> 00:09:40,580
+The most useful question was simple.
+
+233
+00:09:40,614 --> 00:09:42,986
+What would have to change
+to break this plan?
+
+234
+00:09:43,020 --> 00:09:47,087
+Sometimes, answering that let
+one proof cover thousands of games.
+
+235
+00:09:47,121 --> 00:09:50,538
+And sometimes, one little step
+was enough to break the whole thing.
+
+236
+00:09:53,300 --> 00:09:57,290
+[Instrumental music fades]
+

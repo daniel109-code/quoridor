@@ -1,0 +1,12 @@
+c1 d6 b1 d5 b2 d4 c1h d3 d2v c3
+e1 d6 f1 d5 f2 d4 d2h d3 c3v e3
+c1 d6 c2 d5 c3 d4 b2h d3 d2h b3
+c1 d6 c2 d5 c3 d4 d2v d3 c1h b3
+c1 d6 c2 d5 d2 d4 c1h d3 d4 e3
+c1 d6 c2 d5 c3 d4 d2v d3 d4 d2
+d2 d6 d3 d5 d4 d3 c1h e3
+d2 d6 d3 d5 d4 d3 c2h e3
+d2 d6 d3 d5 d4 d3 c2v d2
+c1 d6 c2 d5 c3 d4 c2h d3 f3v e3
+c1 d6 c2 d5 c3 d4 d2h d3 e3 c3
+d2 d6 d3 d5 d4 d3 c2h e3 e2h f3

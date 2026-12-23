@@ -1,0 +1,17 @@
+side,stock_each,target,optimal_plies,minimum_lead,tested_lead,claim,records,proof,sha256,line
+6,1,1,11,0,0,WIN,84,certificates/lead-6-1-0.qb.zst,18d58d3851d67c7fb1e5ef3a73ae19b5db9dd07b422b14585eac120f89565078,lead-lines/6-1.moves
+6,2,1,17,0,0,WIN,881,certificates/lead-6-2-0.qb.zst,de8721353d6046c8e08d8733e5a7d72cc20416791a10717bcd7b38f109e68061,lead-lines/6-2.moves
+6,3,1,27,2,1,NO_WIN_WITHIN_BOUND,13632,certificates/lead-6-3-1.qb.zst,c32a98e35434826c1c7febc6f93142138678766d847c05f9965b8e932535f4d9,
+6,3,1,27,2,2,WIN,25721,certificates/lead-6-3-2.qb.zst,8a6e080edf18529934b386a66f16a778e436d516149e46618f1a15700ce7b1df,lead-lines/6-3.moves
+7,1,2,16,0,0,WIN,208,certificates/lead-7-1-0.qb.zst,dbdb2154a3dbc5fe5eef6bb6b7f9fdc18c64108496a45bbd27d26e80aeb175f6,lead-lines/7-1.moves
+7,2,2,22,0,0,WIN,3039,certificates/lead-7-2-0.qb.zst,806ce644a9759caa8fcfe380704832048ef264bc77301e8a8005685fb44ca81b,lead-lines/7-2.moves
+7,3,2,30,2,1,NO_WIN_WITHIN_BOUND,27347,certificates/lead-7-3-1.qb.zst,7478e132b648038a91b42e4ea7bd394458097f11d6e7992d3696a1a196cb6de0,
+7,3,2,30,2,2,WIN,69550,certificates/lead-7-3-2.qb.zst,f2ebdb21121eb5d8019087257492de2152266e41953f7e4aaa38551bc32cdf76,lead-lines/7-3.moves
+8,1,1,15,0,0,WIN,170,certificates/lead-8-1-0.qb.zst,aea7f9c4d9a714ba04bc127357f48f0a71aeeddddf824d7ced056f0bf558ec82,lead-lines/8-1.moves
+8,2,1,21,0,0,WIN,2592,certificates/lead-8-2-0.qb.zst,6117700cda83e12ab28c17f8214c1a8ed54b717250727fa206b38b13405f2260,lead-lines/8-2.moves
+8,3,1,35,1,0,NO_WIN_WITHIN_BOUND,16771,certificates/lead-8-3-0.qb.zst,d33941e5b1f1251df701902832b26b5349749aed24641f64506672104d445286,
+8,3,1,35,1,1,WIN,33126,certificates/lead-8-3-1.qb.zst,731db994703437ddc88adf6e6c6c21447d63822a7cdd7056f5ad59e85ed3b61d,lead-lines/8-3.moves
+9,1,2,20,0,0,WIN,336,certificates/lead-9-1-0.qb.zst,b42cba00fa796bfcb332af0eebcb055ec37c3fd2711efd26288aa78a4425d62d,lead-lines/9-1.moves
+9,2,2,26,0,0,WIN,6133,certificates/lead-9-2-0.qb.zst,701e29709b0fb1692a8f0f89c4144aa67ebd63e82d4edc7457a6c7a1ab0fd8e9,lead-lines/9-2.moves
+9,3,2,36,1,0,NO_WIN_WITHIN_BOUND,3206,certificates/lead-9-3-0.qb.zst,9319007c0324448815c951ae9164c47c74dffb1ae5ce27b56f165328ddb05a71,
+9,3,2,36,1,1,WIN,122542,certificates/lead-9-3-1.qb.zst,0004c93a12dbe24c5a33a9b0ca76376020473cfd854994e0cee88e87bdf17f19,lead-lines/9-3.moves

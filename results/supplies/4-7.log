@@ -1,0 +1,8 @@
+layer  7 layouts      214 stocks  1 bytes        3854 rounds          353 elapsed 0.000s
+layer  6 layouts      549 stocks  2 bytes       52056 rounds         2815 elapsed 0.001s
+layer  5 layouts      752 stocks  3 bytes      242856 rounds         8475 elapsed 0.033s
+layer  4 layouts      591 stocks  4 bytes      428960 rounds        11159 elapsed 0.118s
+layer  3 layouts      274 stocks  5 bytes      325680 rounds         6666 elapsed 0.146s
+layer  2 layouts       74 stocks  6 bytes      120576 rounds         2014 elapsed 0.185s
+layer  1 layouts       12 stocks  7 bytes       24192 rounds          355 elapsed 0.185s
+layer  0 layouts        1 stocks  8 bytes        2304 rounds           32 elapsed 0.185s

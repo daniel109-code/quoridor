@@ -1,0 +1,12 @@
+Mode -DSPREAD 
+Eight entries in 320 bytes, reference 448. Allocated 345744 groups (110638080 bytes).
+All 72 single-wall bits, 48000 entries and 256000 lookups checked. Matches 57921.
+Mode -DSPREAD -DPORTABLE_BANK
+Eight entries in 320 bytes, reference 448. Allocated 345744 groups (110638080 bytes).
+All 72 single-wall bits, 48000 entries and 256000 lookups checked. Matches 57921.
+Mode  
+Eight entries in 256 bytes, reference 384. Allocated 345744 groups (88510464 bytes).
+All 72 single-wall bits, 48000 entries and 256000 lookups checked. Matches 57921.
+Mode  -DPORTABLE_BANK
+Eight entries in 256 bytes, reference 384. Allocated 345744 groups (88510464 bytes).
+All 72 single-wall bits, 48000 entries and 256000 lookups checked. Matches 57921.

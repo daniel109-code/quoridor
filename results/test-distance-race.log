@@ -1,0 +1,32 @@
+g++ -std=c++20 -O3 -march=native -Wall audit_distance_race.cpp -o build/audit_distance_race
+g++ -std=c++20 -O3 -march=native -Wall variation.cpp -o build/variation
+7x7 example b5 a5, P2 to play. P1 needs exactly 7 more turns.
+n7 stock 1 placed 9 layouts 32. 109658 cases 30415 wins old 17181 new 25434 extra 9220 lost 967 exact 12568 shorter 5887 slower 926 old_adj 613 adj 1871 added_adj 1280 grey 24524 plus 910 minus 0 all 26401 PASS
+n7 stock 2 placed 8 layouts 4. 13498 cases 2121 wins old 1579 new 1789 extra 277 lost 67 exact 94 shorter 423 slower 49 old_adj 59 adj 125 added_adj 66 grey 1771 plus 18 minus 0 all 1856 PASS
+n7 stock 1 placed 19 layouts 32. 59688 cases 22770 wins old 13236 new 18483 extra 5988 lost 741 exact 1802 shorter 3536 slower 1342 old_adj 326 adj 1008 added_adj 711 grey 18291 plus 192 minus 0 all 19224 PASS
+n7 stock 2 placed 18 layouts 4. 9016 cases 4855 wins old 2688 new 4022 extra 1487 lost 153 exact 161 shorter 1226 slower 568 old_adj 63 adj 228 added_adj 170 grey 3977 plus 45 minus 0 all 4175 PASS
+n6 stock 1 placed 7 layouts 32. 53326 cases 14583 wins old 8077 new 12693 extra 4902 lost 286 exact 5248 shorter 2370 slower 459 old_adj 380 adj 1116 added_adj 750 grey 12187 plus 506 minus 0 all 12979 PASS
+n6 stock 2 placed 6 layouts 4. 6890 cases 1237 wins old 835 new 961 extra 174 lost 48 exact 94 shorter 238 slower 108 old_adj 46 adj 105 added_adj 61 grey 924 plus 37 minus 0 all 1009 PASS
+n8 stock 1 placed 13 layouts 32. 191932 cases 50885 wins old 30723 new 44158 extra 15205 lost 1770 exact 20383 shorter 10860 slower 2167 old_adj 743 adj 2340 added_adj 1624 grey 42705 plus 1453 minus 0 all 45928 PASS
+n8 stock 2 placed 12 layouts 4. 23830 cases 3731 wins old 1896 new 2949 extra 1119 lost 66 exact 474 shorter 643 slower 107 old_adj 65 adj 206 added_adj 142 grey 2628 plus 321 minus 0 all 3015 PASS
+n9 stock 1 placed 19 layouts 32. 302394 cases 88438 wins old 51849 new 74280 extra 26040 lost 3609 exact 34209 shorter 21216 slower 3781 old_adj 892 adj 3182 added_adj 2327 grey 71499 plus 2781 minus 0 all 77889 PASS
+n9 stock 2 placed 18 layouts 4. 39828 cases 5602 wins old 3366 new 3971 extra 1010 lost 405 exact 651 shorter 1220 slower 71 old_adj 68 adj 180 added_adj 115 grey 3776 plus 195 minus 0 all 4376 PASS
+n4 stock 1 placed 5 layouts 32. 6232 cases 3048 wins old 1742 new 2671 extra 1098 lost 169 exact 135 shorter 475 slower 307 old_adj 111 adj 348 added_adj 255 grey 2523 plus 148 minus 0 all 2840 PASS
+n4 stock 2 placed 4 layouts 4. 840 cases 359 wins old 156 new 332 extra 185 lost 9 exact 29 shorter 38 slower 12 old_adj 17 adj 47 added_adj 32 grey 323 plus 9 minus 0 all 341 PASS
+n5 stock 1 placed 7 layouts 32. 19612 cases 7384 wins old 3650 new 6553 extra 3089 lost 186 exact 1168 shorter 1505 slower 280 old_adj 217 adj 687 added_adj 474 grey 6481 plus 72 minus 0 all 6739 PASS
+n5 stock 2 placed 6 layouts 4. 2774 cases 794 wins old 525 new 671 extra 182 lost 36 exact 15 shorter 210 slower 76 old_adj 28 adj 75 added_adj 50 grey 660 plus 11 minus 0 all 707 PASS
+n3 stock 1 placed 2 layouts 32. 1936 cases 848 wins old 414 new 543 extra 247 lost 118 exact 0 shorter 133 slower 0 old_adj 28 adj 89 added_adj 61 grey 457 plus 86 minus 0 all 661 PASS
+n3 stock 2 placed 1 layouts 4. 264 cases 94 wins old 51 new 63 extra 22 lost 10 exact 0 shorter 17 slower 0 old_adj 9 adj 21 added_adj 12 grey 57 plus 6 minus 0 all 73 PASS
+build/audit_distance_race 5 7 3 2
+n5 stock 3 placed 4 layouts 2. 1540 cases 374 wins old 0 new 292 extra 292 lost 0 exact 7 shorter 0 slower 0 old_adj 0 adj 44 added_adj 44 grey 292 plus 0 minus 0 all 292 PASS
+build/audit_distance_race 7 10 0 64
+n7 stock 0 placed 10 layouts 64. 211010 cases 112670 wins old 73843 new 104691 extra 33184 lost 2336 exact 88307 shorter 31432 slower 4387 old_adj 2423 adj 6186 added_adj 3801 grey 102320 plus 2371 minus 0 all 107027 PASS
+zstd -qdc certificates/7-7-5-31.distance.qb.zst | build/verifyboth
+ACCEPT_BRANCH 7x7 stock=5 target=P1 turns_left=6 NO_WIN_WITHIN_BOUND records=13 line=138,166,145,159,152,160,159,158,157,156,3,9,18,21,25,28,30,69,83
+zstd -qdc certificates/7-7-5-33.distance.qb.zst | build/verifyboth
+ACCEPT_BRANCH 7x7 stock=5 target=P1 turns_left=7 WIN records=51 line=138,166,145,159,152,160,159,158,157,156,3,9,18,21,25,28,30,69,83
+zstd -qdc certificates/7-7-5-31.distance.qb.zst certificates/7-7-5-33.distance.qb.zst | build/variation | diff -u results/7-7-5.distance.moves -
+Conditional on the first 19 plies. Both strategies meet at ply 33. Reflections 0, shifts 0, routes 1, distance arguments 1.
+python3 replay.py results/7-7-5.distance.moves
+7x7/5 P1 in 33, 10 walls, 4 jumps
+1 lines replayed, 33 legal plies in total.

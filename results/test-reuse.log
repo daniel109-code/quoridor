@@ -1,0 +1,19 @@
+stream 9 9 10 player d d --bits 19 --slots 384 --trim --narrow 6 --sibling --miss 18 --bulk 1 --exclude --bridge 7 --ahead 7 --plan 1 --mix 40 --quick 3 --reuse-wall mode --proof -
+Mode 31 also sets --rebut 15. CPU includes the independent checker.
+P ply  M       nodes      claims     reused       CPU  result
+P1 33  0      959837      531338          0     4.931  ACCEPT
+P1 33  1      429774      228221          0     1.950  ACCEPT
+P1 33  7      378375      192728      13659     1.863  ACCEPT
+P1 33 31      437823      215497      15605     1.575  ACCEPT
+P2 36  0      285961      163132          0     1.149  ACCEPT
+P2 36  1      176506       96836          0     0.669  ACCEPT
+P2 36  7      137166       72071       4777     0.485  ACCEPT
+P2 36 31      135065       69818       4478     0.487  ACCEPT
+P2 38  0     1515992      831352          0     6.650  ACCEPT
+P2 38  1      914182      484218          0     2.975  ACCEPT
+P2 38  7      803309      410810      20767     2.900  ACCEPT
+P2 38 31      694921      345793      22193     1.704  ACCEPT
+P1 35  0     4801272     2506459          0    19.775  ACCEPT
+P1 35  1     1760973      935738          0     7.052  ACCEPT
+P1 35  7     1568144      805802      37285     6.454  ACCEPT
+P1 35 31     1954671      929148      61628     5.526  ACCEPT

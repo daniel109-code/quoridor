@@ -1,0 +1,100 @@
+See python3 test_reuse.py --sets --large for reproduction.
+9 1 18 0
+width=9 height=9 walls=10 target=P1
+look ahead 2059/126734
+plies=35 refuted move=- t=-18 spend=10 nodes=2303241 hits=167425 reuse=903906 simplified=22 race=28 walls=1598243 skipped=41930340 pass=392522/392522 time=58.041
+shared wall replies 335415
+shared wall covers 6534122/2680159 in 329585
+witness 3612464 slots in 274791/370175
+previous walls 1231445 probes 46140 reused proofs 176824 attempts 166896 successful
+skipped restricted attempts 2621
+shared routes 579154 computed 603973 bypass 1911275 prechecked 0 cpu 6.0542
+tape claims 1125498 live slots 478036
+ACCEPT 9x9 stock=10 target=P1 plies=35 NO_WIN_WITHIN_BOUND records=1125498
+
+real	0m58.421s
+user	0m6.967s
+sys	0m0.488s
+9 1 18 15
+width=9 height=9 walls=10 target=P1
+look ahead 1496/53030
+plies=35 refuted move=- t=-18 spend=10 nodes=1679807 hits=129004 reuse=595078 simplified=35 race=21 walls=1206921 skipped=28216481 pass=265615/265615 time=45.787
+shared wall replies 255899
+shared wall covers 4392383/1847192 in 230461
+witness 2352858 slots in 178815/238816
+extra 8022333 probes 100303 success 140221 hints
+previous walls 955301 probes 52081 reused proofs 226449 attempts 211910 successful
+skipped restricted attempts 2089
+shared routes 401917 computed 399300 bypass 1491605 prechecked 0 cpu 4.8854
+tape claims 749968 live slots 409262
+ACCEPT 9x9 stock=10 target=P1 plies=35 NO_WIN_WITHIN_BOUND records=749968
+
+real	0m46.399s
+user	0m5.393s
+sys	0m0.451s
+9 2 19 0
+width=9 height=9 walls=10 target=P2
+look ahead 44/3141
+plies=38 refuted move=d8h t=-19 spend=10 nodes=1439549 hits=120909 reuse=575831 simplified=4 race=5 walls=970183 skipped=27093193 pass=253936/253936 time=32.824
+shared wall replies 188709
+shared wall covers 4326425/1870609 in 221608
+witness 2617995 slots in 224065/278355
+previous walls 741679 probes 33597 reused proofs 138783 attempts 133023 successful
+skipped restricted attempts 732
+shared routes 347097 computed 361379 bypass 1217791 prechecked 0 cpu 3.5859
+tape claims 697345 live slots 391345
+ACCEPT 9x9 stock=10 target=P2 plies=38 NO_WIN_WITHIN_BOUND records=697345
+
+real	0m33.038s
+user	0m4.061s
+sys	0m0.400s
+9 2 19 15
+width=9 height=9 walls=10 target=P2
+look ahead 44/765
+plies=38 refuted move=d8h t=-19 spend=10 nodes=976782 hits=96187 reuse=338566 simplified=4 race=5 walls=692583 skipped=16444916 pass=156317/156317 time=19.325
+shared wall replies 144629
+shared wall covers 2759959/1175453 in 138576
+witness 1489846 slots in 127322/158546
+extra 4139922 probes 66516 success 80653 hints
+previous walls 540900 probes 42313 reused proofs 161051 attempts 153073 successful
+skipped restricted attempts 529
+shared routes 225294 computed 207373 bypass 906976 prechecked 0 cpu 2.5012
+tape claims 424769 live slots 292903
+ACCEPT 9x9 stock=10 target=P2 plies=38 NO_WIN_WITHIN_BOUND records=424769
+
+real	0m20.077s
+user	0m2.670s
+sys	0m0.489s
+9 2 20 0
+width=9 height=9 walls=10 target=P2
+look ahead 44/6402
+plies=40 refuted move=d8h t=-20 spend=10 nodes=10822804 hits=790646 reuse=4490032 simplified=52 race=544 walls=7306071 skipped=206532669 pass=1952627/1952627 time=227.563
+shared wall replies 1342204
+shared wall covers 35035468/15057389 in 1734182
+witness 17231631 slots in 1550372/1969720
+previous walls 5540407 probes 62355 reused proofs 828270 attempts 794115 successful
+skipped restricted attempts 8444
+shared routes 2618162 computed 2853113 bypass 9086148 prechecked 0 cpu 27.2757
+tape claims 5267359 live slots 560364
+ACCEPT 9x9 stock=10 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=5267359
+
+real	3m47.982s
+user	0m33.194s
+sys	0m1.726s
+9 2 20 15
+width=9 height=9 walls=10 target=P2
+look ahead 44/1132
+plies=40 refuted move=d8h t=-20 spend=10 nodes=6152099 hits=527926 reuse=2401431 simplified=27 race=147 walls=4351390 skipped=113057818 pass=1083102/1083102 time=152.268
+shared wall replies 706843
+shared wall covers 20599680/8896600 in 992595
+witness 7593510 slots in 694021/895386
+extra 31514131 probes 238824 success 489449 hints
+previous walls 3221061 probes 93246 reused proofs 817159 attempts 768467 successful
+skipped restricted attempts 3369
+shared routes 1450959 computed 1436317 bypass 5612659 prechecked 0 cpu 17.7832
+tape claims 2792270 live slots 547111
+ACCEPT 9x9 stock=10 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=2792270
+
+real	2m32.996s
+user	0m20.690s
+sys	0m0.965s

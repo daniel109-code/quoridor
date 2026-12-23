@@ -1,0 +1,92 @@
+width=3 height=3 walls=10
+stocks 10 4
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 9 5
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 8 6
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 7 7
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 6 8
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 5 9
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2
+stocks 4 10
+root P2
+a1 P2
+c1 P2
+b2 P2
+a1h P2
+b1h P2
+a2h P2
+b2h P2
+a1v P2
+b1v P2
+a2v P2
+b2v P2

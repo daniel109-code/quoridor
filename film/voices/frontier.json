@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Could I skip unreachable positions?",
+    "phonemes": "kʊd aɪ skˈɪp ʌnɹˈiːʧəbəl pəzˈɪʃənz?",
+    "path": "voices/fb756a2884e8bae6.wav",
+    "dt": 2.015
+  },
+  {
+    "text": "I scanned row by row, combining counts whenever different patterns left the same information along the boundary.",
+    "phonemes": "aɪ skˈænd ɹˈoʊ baɪ ɹˈoʊ, kəmbˈaɪnɪŋ kˈaʊnts wɛnˌɛvəɹ dˈɪfɹənt pˈætəɹnz lˈɛft ðə sˈeɪm ˌɪnfəɹmˈeɪʃən əlˈɔŋ ðə bˈaʊndəɹi.",
+    "path": "voices/3a23ad9002497b92.wav",
+    "dt": 6.72
+  },
+  {
+    "text": "Checking legal histories on seven by seven eliminated about one position per million.",
+    "phonemes": "ʧˈɛkɪŋ lˈiːɡəl hˈɪstəɹiz ˌɔn sˈɛvən baɪ sˈɛvən ᵻlˈɪmᵻnˌeɪɾᵻd əbˌaʊt wˈʌn pəzˈɪʃən pɜː mˈɪliən.",
+    "path": "voices/44ae59bd7cc833f7.wav",
+    "dt": 5.755
+  }
+]

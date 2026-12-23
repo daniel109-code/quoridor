@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Green moves first, trying to reach the top. Orange heads for the bottom.",
+    "phonemes": "ɡɹˈiːn mˈuːvz fˈɜːst, tɹˈaɪɪŋ tə ɹˈiːʧ ðə tˈɑːp. ˈɔɹɪnʤ hˈɛdz fəɹðə bˈɑːɾəm.",
+    "path": "voices/c931bfe7bf005f3f.wav",
+    "dt": 4.12
+  },
+  {
+    "text": "Each turn, take one step, or put down a permanent wall across two gaps.",
+    "phonemes": "ˈiːʧ tˈɜːn, tˈeɪk wˈʌn stˈɛp, ɔːɹ pˌʊt dˌaʊn ə pˈɜːmənənt wˈɔːl əkɹˌɑːs tˈuː ɡˈæps.",
+    "path": "voices/46508e52a139a83b.wav",
+    "dt": 4.32
+  },
+  {
+    "text": "Walls can't cross or overlap. Both players must always have a path to the finish.",
+    "phonemes": "wˈɔːlz kˈænt kɹˈɔs ɔːɹ ˌoʊvəɹlˈæp. bˈoʊθ plˈeɪəɹz mˈʌst ˈɔːlweɪz hæv ə pˈæθ tə ðə fˈɪnɪʃ.",
+    "path": "voices/9a045da315845516.wav",
+    "dt": 5.19
+  }
+]

@@ -1,0 +1,54 @@
+7-7-0-10.live.qb
+7-7-0-12.live.qb
+7-7-1-14.live.qb
+7-7-1-16.live.qb
+7-7-2-20.live.qb
+7-7-2-22.live.qb
+7-7-3-28.live.qb
+7-7-3-30.live.qb
+7-7-4-40.live.qb
+7-7-4-42.live.qb
+7-7-10-29.live.qb
+7-7-10-30.live.qb
+ACCEPT 7x7 stock=0 target=P2 plies=10 NO_WIN_WITHIN_BOUND records=10
+ACCEPT 7x7 stock=0 target=P2 plies=12 WIN records=20
+7x7 with 0 walls per player. P2 wins in 12 plies.
+ACCEPT 7x7 stock=1 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=212
+ACCEPT 7x7 stock=1 target=P2 plies=16 WIN records=344
+7x7 with 1 walls per player. P2 wins in 16 plies.
+ACCEPT 7x7 stock=2 target=P2 plies=20 NO_WIN_WITHIN_BOUND records=3118
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=3472
+7x7 with 2 walls per player. P2 wins in 22 plies.
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=19942
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=57069
+7x7 with 3 walls per player. P2 wins in 30 plies.
+ACCEPT 7x7 stock=4 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=485237
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=2565879
+7x7 with 4 walls per player. P2 wins in 42 plies.
+ACCEPT 7x7 stock=10 target=P1 plies=29 NO_WIN_WITHIN_BOUND records=299520
+75 legal replies to P1 checked. {'c2h': 2, 'e1h': 1, 'b1h': 1, 'c1h': 35, 'd1h': 35, 'd2h': 1}
+ACCEPT 7x7 stock=10 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=150177
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=150176 line=2
+70 legal replies to P2 checked. {'e6h': 11, 'b6v': 11, 'd6v': 42, 'a4h': 1, 'b5h': 1, 'd5h': 4}
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=2565879
+ACCEPT 7x7 stock=0 target=P2 plies=10 NO_WIN_WITHIN_BOUND records=10
+ACCEPT 7x7 stock=0 target=P2 plies=12 WIN records=20
+Both strategies meet at ply 12. Reflections 0, shifts 0, routes 1, distance arguments 0.
+7x7 with 0 walls per player. P2 wins in 12 plies.
+ACCEPT 7x7 stock=1 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=212
+ACCEPT 7x7 stock=1 target=P2 plies=16 WIN records=344
+Both strategies meet at ply 16. Reflections 0, shifts 0, routes 1, distance arguments 0.
+7x7 with 1 walls per player. P2 wins in 16 plies.
+ACCEPT 7x7 stock=2 target=P2 plies=20 NO_WIN_WITHIN_BOUND records=3118
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=3472
+Both strategies meet at ply 22. Reflections 0, shifts 0, routes 1, distance arguments 0.
+7x7 with 2 walls per player. P2 wins in 22 plies.
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=19942
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=57069
+Both strategies meet at ply 30. Reflections 0, shifts 0, routes 1, distance arguments 0.
+7x7 with 3 walls per player. P2 wins in 30 plies.
+ACCEPT 7x7 stock=4 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=485237
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=2565879
+Both strategies meet at ply 42. Reflections 0, shifts 0, routes 1, distance arguments 0.
+7x7 with 4 walls per player. P2 wins in 42 plies.
+0335eaee432ca087aa01f77154982141f782dee5864245bba457626e668d30a4  Quoridor-7x7.zip

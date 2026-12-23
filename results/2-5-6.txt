@@ -1,0 +1,8 @@
+width=2 height=5 walls=6
+root P2 10
+a1 P2 8
+b2 P2 10
+a1v P2 10
+a2v P2 10
+a3v P2 10
+a4v P2 10

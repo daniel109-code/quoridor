@@ -1,0 +1,6 @@
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=16 NO_WIN_WITHIN_BOUND records=4597 line=3,8,1,79
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=16 NO_WIN_WITHIN_BOUND records=4596 line=3,8,1,79,68
+After d6h c5h b6h d4v e6v 55 replies checked. {'a5h': 51, 'a3h': 3, 'e4h': 1}
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=163630 line=138,9,78
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=163629 line=138,9,78,7
+After d2 d2h c3v b2h 64 replies checked. {'d1v': 40, 'e2v': 19, 'e1v': 1, 'e3h': 1, 'b1v': 1, 'f5h': 1, 'a2v': 1}

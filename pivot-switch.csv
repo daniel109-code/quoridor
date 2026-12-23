@@ -1,0 +1,5 @@
+position,equivalent_line,winner,win_by,legal_replies,recipe
+d2 d6 d3 d5 b2h c5h e3 d4 e4 f4v f5h,d2 d6 d3 d5 b2h c5h e3 f4v e4 d4 f5h,1,63,62,pivot-returns
+d2 d6 d3 d5 b2h c5h e3 d4 e4 e4v a5v,d2 d6 d3 d5 b2h c5h e3 e4v e4 d4 a5v,1,63,61,pivot-returns
+d2 d6 d3 d5 b2h c5h e3 d4 e4 f4v e5 e5h,d2 d6 d3 d5 b2h c5h e3 f4v e4 d4 e5 e5h,2,64,60,pivot-e5-alt
+d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h f4 d3,d2 d6 d3 d5 b2h c5h e3 e5h e4 d4 f4 d3,2,64,65,pivot-e5-alt

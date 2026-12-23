@@ -1,0 +1,65 @@
+CXX ?= c++
+FLAGS ?= -std=c++20 -O3 -Wall -Wno-unknown-pragmas
+DEST ?= portable
+BATCH = -DVECTOR_BANK -DPORTABLE_BANK
+all: $(DEST)/pilot $(DEST)/cyclic $(DEST)/forever $(DEST)/scout $(DEST)/checkplan $(DEST)/replies $(DEST)/initiative $(DEST)/checkinitiative $(DEST)/variation $(DEST)/delay $(DEST)/assemble $(DEST)/reduce $(DEST)/vector $(DEST)/verify $(DEST)/stream $(DEST)/exact $(DEST)/spread $(DEST)/streamwide
+
+$(DEST):
+	mkdir -p $@
+
+$(DEST)/vector: zone.cpp scout.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) $< -o $@
+
+$(DEST)/stream: zone.cpp scout.hpp board.hpp tape.hpp questions.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DTAPE -DJOURNAL $< -o $@
+
+$(DEST)/verify: verify.cpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/exact: exact.cpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/spread: zone.cpp scout.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DSPREAD $< -o $@
+
+$(DEST)/streamwide: zone.cpp scout.hpp board.hpp tape.hpp questions.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DSPREAD -DTAPE -DJOURNAL $< -o $@
+
+.PHONY: all
+
+$(DEST)/delay: delay.cpp zone.cpp scout.hpp tape.hpp questions.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) $< -o $@
+
+$(DEST)/reduce: reduce.cpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/assemble: assemble.cpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/variation: variation.cpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/initiative: initiative.cpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/checkinitiative: checkinitiative.cpp | $(DEST)
+	$(CXX) $(FLAGS) $< -o $@
+
+$(DEST)/replies: replies.cpp zone.cpp scout.hpp tape.hpp questions.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) $< -o $@
+
+$(DEST)/checkplan: checkplan.cpp | $(DEST)
+	$(CXX) $(FLAGS) checkplan.cpp -o $@
+
+$(DEST)/scout: scout.cpp scout.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) -DFIXED_SEVEN $< -o $@
+
+$(DEST)/cyclic: zone.cpp scout.hpp board.hpp tape.hpp questions.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DJOURNAL -DTAPE -DSPREAD -DCYCLE_BOUND $< -o $@
+
+
+$(DEST)/forever: zone.cpp scout.hpp board.hpp tape.hpp questions.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DJOURNAL -DTAPE -DSPREAD -DINDEFINITE $< -o $@
+
+$(DEST)/pilot: pilot.cpp zone.cpp scout.hpp board.hpp | $(DEST)
+	$(CXX) $(FLAGS) $(BATCH) -DFIXED_SEVEN $< -o $@

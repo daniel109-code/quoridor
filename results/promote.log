@@ -1,0 +1,8 @@
+ACCEPT 9x9 stock=10 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=1433
+ACCEPT_BRANCH 9x9 stock=10 target=P2 turns_left=12 NO_WIN_WITHIN_BOUND records=1432 line=3
+ACCEPT 6x6 stock=1 target=P1 plies=11 WIN records=259
+ACCEPT_BRANCH 6x6 stock=1 target=P1 turns_left=5 WIN records=258 line=137
+ACCEPT 9x9 stock=10 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=1433
+ACCEPT_BRANCH 9x9 stock=10 target=P2 turns_left=12 NO_WIN_WITHIN_BOUND records=1432 line=3
+ACCEPT 6x6 stock=1 target=P1 plies=11 WIN records=196
+ACCEPT_BRANCH 6x6 stock=1 target=P1 turns_left=5 WIN records=195 line=137

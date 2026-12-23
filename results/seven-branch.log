@@ -1,0 +1,7 @@
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=170509 line=96
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=170508 line=96,3
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=166450 line=96
+ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=166449 line=96,3
+All 67 continuations after c6v d1h have a checked reply in each proof.
+The two choices agree in 67 cases.
+After c6v d1h e2v the checked replies are b1h

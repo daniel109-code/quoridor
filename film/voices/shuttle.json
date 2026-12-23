@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Color the board like a chessboard.",
+    "phonemes": "kˈʌləɹ ðə bˈɔːɹd lˈaɪk ə ʧˈɛsbɔːɹd.",
+    "path": "voices/2db1a472a2bd35be.wav",
+    "dt": 1.685
+  },
+  {
+    "text": "After a jump, the defender steps into the square you just left.",
+    "phonemes": "ˈæftəɹ ə ʤˈʌmp, ðə dᵻfˈɛndəɹ stˈɛps ˌɪntʊ ðə skwˈɛɹ juː ʤˈʌst lˈɛft.",
+    "path": "voices/25c93d0cdb9a5a18.wav",
+    "dt": 3.465
+  },
+  {
+    "text": "Now your colors match. After two ordinary steps, they still match. No neighboring pawns, no second jump.",
+    "phonemes": "nˈaʊ jʊɹ kˈʌləɹz mˈæʧ. ˈæftəɹ tˈuː ˈɔːɹdɪnˌɛɹi stˈɛps, ðeɪ stˈɪl mˈæʧ. nˈoʊ nˈeɪbəɹɪŋ pˈɔːnz, nˈoʊ sˈɛkənd ʤˈʌmp.",
+    "path": "voices/2d34907940e383b3.wav",
+    "dt": 6.65
+  }
+]

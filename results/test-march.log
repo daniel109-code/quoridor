@@ -1,0 +1,9 @@
+After d6h a6h c6v e7 f4h c4v f2h c1v suggestion d3h
+Baseline UNKNOWN 409162 visits
+--march 3 refuted move=e5h t=-15 spend=6 687926 visits
+Verified 208993 claims. forward defense 564/1718 SHA256 2a172420f4e389bf65016e32a97eca0176c158605b8dc04df1bfae4207bffe21
+After d6h a6h c6v e7 f4h c4v e5h c1v suggestion e2h
+Baseline UNKNOWN 773046 visits
+--march 3 --march-first 1 --march-gap 3 refuted move=e2h t=-15 spend=6 999169 visits
+Verified 270106 claims. forward defense 767/5916 SHA256 060b25a9465a6e60ba4fb82a07c923a104af4156200e96950a8a37945eede9ac
+Twelve invalid options rejected.

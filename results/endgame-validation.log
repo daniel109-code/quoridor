@@ -1,0 +1,60 @@
+3-3-10: all 11 openings agree, root P2
+3-5-4: all 19 openings agree, root P2
+3-9-10: all 35 openings agree, root P1
+3-9-9: all 35 openings agree, root P1
+4-3-3: all 15 openings agree, root P1
+4-4-10: all 21 openings agree, root P1
+4-7-10: all 39 openings agree, root P1
+4-7-7: all 39 openings agree, root P1
+4-7-8: all 39 openings agree, root P1
+4-7-9: all 39 openings agree, root P1
+5-5-10: all 35 openings agree, root P1
+5-5-5: all 35 openings agree, root P1
+8-3-3: all 31 openings agree, root D
+build/auditend checked 28 endgame distances on 1 distinct layouts and stock splits
+2x3/0: 40 reachable positions, all 2 openings agree, P2 4
+build/auditend checked 136 endgame distances on 5 distinct layouts and stock splits
+2x3/1: 196 reachable positions, all 4 openings agree, P1 3
+build/auditend checked 0 endgame distances on 0 distinct layouts and stock splits
+2x3/2: 196 reachable positions, all 4 openings agree, P1 3
+build/auditend checked 116 endgame distances on 1 distinct layouts and stock splits
+2x5/0: 144 reachable positions, all 2 openings agree, P2 8
+build/auditend checked 1560 endgame distances on 23 distinct layouts and stock splits
+2x5/1: 2024 reachable positions, all 6 openings agree, P2 10
+build/auditend checked 1508 endgame distances on 43 distinct layouts and stock splits
+2x5/2: 3536 reachable positions, all 6 openings agree, P2 10
+build/auditend checked 24 endgame distances on 3 distinct layouts and stock splits
+2x5/3: 3792 reachable positions, all 6 openings agree, P2 10
+build/auditend checked 66 endgame distances on 1 distinct layouts and stock splits
+3x3/0: 96 reachable positions, all 3 openings agree, P2 4
+build/auditend checked 2078 endgame distances on 37 distinct layouts and stock splits
+3x3/1: 2856 reachable positions, all 11 openings agree, P2 8
+build/auditend checked 3382 endgame distances on 94 distinct layouts and stock splits
+3x3/2: 6218 reachable positions, all 11 openings agree, P2 12
+build/auditend checked 12 endgame distances on 6 distinct layouts and stock splits
+3x3/3: 6942 reachable positions, all 11 openings agree, P2 12
+build/auditend checked 0 endgame distances on 0 distinct layouts and stock splits
+3x3/4: 6950 reachable positions, all 11 openings agree, P2 12
+build/auditend checked 120 endgame distances on 1 distinct layouts and stock splits
+4x3/0: 176 reachable positions, all 3 openings agree, P2 4
+build/auditend checked 8628 endgame distances on 76 distinct layouts and stock splits
+4x3/1: 11976 reachable positions, all 15 openings agree, P2 8
+build/auditend checked 36544 endgame distances on 403 distinct layouts and stock splits
+4x3/2: 54620 reachable positions, all 15 openings agree, P2 10
+build/auditend checked 150 endgame distances on 1 distinct layouts and stock splits
+3x4/0: 198 reachable positions, all 3 openings agree, P1 5
+build/auditend checked 11148 endgame distances on 78 distinct layouts and stock splits
+3x4/1: 14136 reachable positions, all 15 openings agree, P1 7
+build/auditend checked 46780 endgame distances on 466 distinct layouts and stock splits
+3x4/2: 64014 reachable positions, all 15 openings agree, P1 13
+build/auditend checked 270 endgame distances on 1 distinct layouts and stock splits
+3x5/0: 336 reachable positions, all 3 openings agree, P2 8
+build/auditend checked 35706 endgame distances on 135 distinct layouts and stock splits
+3x5/1: 43244 reachable positions, all 19 openings agree, P2 12
+build/auditend checked 272 endgame distances on 1 distinct layouts and stock splits
+4x4/0: 360 reachable positions, all 3 openings agree, P1 5
+build/auditend checked 44440 endgame distances on 167 distinct layouts and stock splits
+4x4/1: 56900 reachable positions, all 21 openings agree, P1 7
+build/auditend checked 770 endgame distances on 1 distinct layouts and stock splits
+5x5/0: 960 reachable positions, all 3 openings agree, P2 8
+5x5/1: 489540 reachable positions, all 35 openings agree, P2 12

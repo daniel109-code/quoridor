@@ -1,0 +1,14 @@
+{
+  "answers": 1,
+  "bits": 19,
+  "defer_mib": 192,
+  "fence": 13,
+  "limit": 6720000,
+  "records": 555186,
+  "result": "POSITIONS 1/1 solved in 2750221 nodes, 1 searched, 0 reused",
+  "sha256": "1a2e01c2f63ca71348336322f1d82c4ef082b5c1dba80df033cc93c48b9d5ff6",
+  "sign": 1,
+  "slots": 48,
+  "target": 56,
+  "used_bytes": 324441
+}

@@ -1,0 +1,15 @@
+certificates/7-7-5-draw.pivot-b1v-1.live.qb 1 10170 checked. SHA256 9b07d43eb539ed97e1fc72d5f4021cc6778e629707ef57166517bf6be9417544
+certificates/7-7-5-draw.pivot-b1v-2.live.qb 2 213430 checked. SHA256 08b66b1bc97565e8754e30fd2f0a2eb27890b44c47709f0cf5cbb07ee6b922ac
+Draw after d2 d6 d3 d5 b2h c5h c3 d4 d2h d5v b1v e4 c4 e3 c5 f3 f2h b6v b5 repeat e3 b4 f3 b5
+certificates/7-7-5-draw.pair-f2h-1.live.qb 1 15426 checked. SHA256 c134e7527ae7dd0e9d16d3ebc222c27ffcf602c1b294add5840bd7259b28d414
+certificates/7-7-5-draw.pair-f2h-2.live.qb 2 107683 checked. SHA256 ff06c3ec21096163a85167a7f78cd47cc7dfa77a3a5174d22f92005fd978ad14
+Draw after d2 d6 d3 d5 b2h c5h d4 d3 d2h e3 e4 e5h f2h d3 f4 c3 b3v a6h g4 f4h c3h d3 f4 e4v f3 e3 d3 e4 e3 e5 e4 d5 e5 c5 repeat d5 c4 e5 c5
+certificates/7-7-5-draw.pair-f3-1.live.qb 1 123944 checked. SHA256 24e8fcf4f23bf633ea176da016fd756b70b5aa961d4af08bc23c81cb6a4c2d70
+certificates/7-7-5-draw.pair-f3-2.live.qb 2 183657 checked. SHA256 dd15f6ea40d5504c296246b44f99d61a2b71d8c6f9f621e9b0601a5d931442fd
+Draw after d2 d6 d3 d5 b2h c5h e3 e5 f2h e5h f3 e4 f4 f6h d2h d4 f5 c4 b3v a6h g5 f5v c4h d4 g4 e4 f4 repeat e5 f5 e4 f4
+certificates/7-7-5-draw.jump-e5h-1.live.qb 1 151504 checked. SHA256 add4625f05795cacf3e8166c91dcd7b973fa23e447375aaa26b5509e999d5dfc
+certificates/7-7-5-draw.jump-e5h-2.live.qb 2 205227 checked. SHA256 828301d1a6b174beac17fc0abf28c2b28a5f28dcca5171cffac3fd1a120231f3
+Draw after d2 d6 d3 d5 c3v e5h f2h d4 d5 c5h e5 e4v e4 repeat d5 e3 d4 e4
+certificates/7-7-5-draw.outside-c3-1.live.qb 1 65398 checked. SHA256 5d3f4624385228cef8c684c896972650b72d0a4ed965dda1b576ecec30ac6cfa
+certificates/7-7-5-draw.outside-c3-2.live.qb 2 104425 checked. SHA256 000db64b4c955c7441ee88906c01161ee69a7cf37ce2d57f9d18772745dd58c2
+Draw after c1 d6 c5v d5 d4h e5 c2 f4v f3h c3h c3 c2v repeat c2 d5 c3 e5

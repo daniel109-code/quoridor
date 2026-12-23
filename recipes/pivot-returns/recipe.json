@@ -1,0 +1,15 @@
+{
+  "answers": 123,
+  "bits": 19,
+  "defer_mib": 192,
+  "fence": 13,
+  "limit": 785500,
+  "prime": 12,
+  "records": 86934,
+  "result": "POSITIONS 123/123 solved in 385236 nodes, 95 searched, 28 reused",
+  "sha256": "4cebe93a3c8838c570e7cc660c93e1c501dbc46400281a4d82ef54b8bcc7c18e",
+  "sign": 1,
+  "slots": 48,
+  "target": 63,
+  "used_bytes": 32626
+}

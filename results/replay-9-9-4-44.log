@@ -1,0 +1,10 @@
+width=9 height=9 walls=4 target=P2
+plies=44 refuted move=e2 t=-22 spend=4 nodes=3055360 hits=439404 reuse=1069476 simplified=927 race=52663 walls=697635 skipped=24170821 pass=216677/216715 time=25.065
+shift 210914/221361 pairs 0 failed 0
+shared wall replies 370003
+shared wall covers 2516486/810176 in 157546
+advice 1048 retried 0
+removed route blockers 200316 redundant step blockers 27788
+new routes 13077 terminal bypass 13077
+shared pawn replies 705920
+tape claims 1266415 live slots 1057465

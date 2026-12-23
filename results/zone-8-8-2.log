@@ -1,0 +1,6 @@
+width=8 height=8 walls=2 target=P1
+plies=13 refuted move=- t=-7 spend=2 nodes=365 hits=23 reuse=71 simplified=0 race=1 walls=105 skipped=2924 pass=31/31 time=0.058
+plies=15 refuted move=- t=-8 spend=2 nodes=4669 hits=576 reuse=1235 simplified=75 race=76 walls=1523 skipped=24326 pass=265/265 time=0.061
+plies=17 refuted move=- t=-9 spend=2 nodes=36082 hits=6356 reuse=7950 simplified=803 race=546 walls=9010 skipped=118091 pass=1304/1304 time=0.102
+plies=19 refuted move=- t=-10 spend=2 nodes=112706 hits=22935 reuse=25569 simplified=2142 race=2027 walls=24331 skipped=294572 pass=3275/3276 time=0.138
+plies=21 PROVEN move=e2 t=11 spend=2 nodes=158579 hits=27806 reuse=46395 simplified=2224 race=4966 walls=43361 skipped=597490 pass=6589/6590 time=0.153

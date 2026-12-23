@@ -1,0 +1,72 @@
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+ref 0.403 hoist 0.449 prefetch 0.310 full 0.270 speedup 1.492
+idx 2491 stock 6 size 41580 raw 7.7MB peak% 8 time 8.19s
+outline 0.013 encode 0.000 decode 0.076 mate 0.005 transform 0.038 diag 0.003 work 0.000
+raw 7743121 residual 0.003 cpu 1.630 checksum 7a5cb81dcd8993f cd2f52c8c8158b8b
+ref 0.818 hoist 0.879 prefetch 0.563 full 0.561 speedup 1.459
+idx 2492 stock 6 size 44127 raw 5.0MB peak% 9 time 15.97s
+outline 0.029 encode 0.000 decode 0.138 mate 0.009 transform 0.054 diag 0.005 work 0.000
+raw 5033451 residual 0.006 cpu 3.158 checksum b01b81ac1144f0ca 950c8b64f6b38134
+ref 1.331 hoist 1.393 prefetch 0.933 full 1.145 speedup 1.163
+idx 2493 stock 6 size 41201 raw 6.4MB peak% 9 time 22.42s
+outline 0.044 encode 0.000 decode 0.209 mate 0.013 transform 0.085 diag 0.008 work 0.000
+raw 6364272 residual 0.010 cpu 5.310 checksum 8424338ac8760507 aac691b65010776b
+ref 1.841 hoist 1.904 prefetch 1.405 full 1.485 speedup 1.240
+idx 2494 stock 6 size 40834 raw 7.8MB peak% 8 time 28.79s
+outline 0.057 encode 0.000 decode 0.275 mate 0.017 transform 0.112 diag 0.010 work 0.000
+raw 7826228 residual 0.012 cpu 7.329 checksum 31c84fd6c26c89e 59b141a6a35c091a
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+ref 1.163 hoist 1.063 prefetch 0.807 full 0.786 speedup 1.481
+idx 3298 stock 6 size 82391 raw 28.3MB peak% 6 time 22.35s
+outline 0.024 encode 0.000 decode 0.203 mate 0.000 transform 0.000 diag 0.008 work 0.000
+raw 28337847 residual 0.018 cpu 4.300 checksum 95975d5fa285feaa fc4d9faa50cf44ae
+ref 2.516 hoist 2.386 prefetch 1.852 full 1.890 speedup 1.331
+idx 3299 stock 6 size 82036 raw 42.5MB peak% 5 time 49.38s
+outline 0.048 encode 0.000 decode 0.423 mate 0.000 transform 0.000 diag 0.016 work 0.000
+raw 42528476 residual 0.046 cpu 9.710 checksum b01a91405b673eda 3e72a774c42bd909
+ref 3.742 hoist 3.536 prefetch 2.604 full 2.624 speedup 1.426
+idx 3300 stock 6 size 86626 raw 22.2MB peak% 7 time 74.46s
+outline 0.077 encode 0.000 decode 0.637 mate 0.000 transform 0.000 diag 0.024 work 0.000
+raw 22174014 residual 0.065 cpu 13.976 checksum bae133bf2a6191a3 6cdd620b7059ea08
+ref 4.934 hoist 4.576 prefetch 3.369 full 3.178 speedup 1.553
+idx 3301 stock 6 size 86626 raw 20.2MB peak% 7 time 95.90s
+outline 0.108 encode 0.000 decode 0.913 mate 0.000 transform 0.000 diag 0.033 work 0.000
+raw 20210611 residual 0.091 cpu 17.995 checksum 3aa06321d205cf8f 813c5324a7138123
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+ref 0.256 hoist 0.282 prefetch 0.213 full 0.206 speedup 1.244
+idx 4116 stock 7 size 24768 raw 4.6MB peak% 7 time 5.80s
+outline 0.009 encode 0.000 decode 0.057 mate 0.002 transform 0.010 diag 0.002 work 0.000
+raw 4556560 residual 0.003 cpu 1.082 checksum 3f34c6897df8b4fd 21ef538b701673e4
+ref 0.488 hoist 0.490 prefetch 0.362 full 0.406 speedup 1.202
+idx 4117 stock 7 size 24769 raw 4.7MB peak% 6 time 10.20s
+outline 0.015 encode 0.000 decode 0.100 mate 0.003 transform 0.054 diag 0.003 work 0.000
+raw 4712557 residual 0.005 cpu 2.004 checksum 7cfa7369124e54b7 e6adebcb5edf9388
+ref 0.902 hoist 0.806 prefetch 0.566 full 0.593 speedup 1.523
+idx 4118 stock 7 size 25265 raw 4.8MB peak% 7 time 15.79s
+outline 0.024 encode 0.000 decode 0.155 mate 0.003 transform 0.054 diag 0.005 work 0.000
+raw 4751983 residual 0.009 cpu 3.227 checksum 82a330c2eea063fe 71ae5c9b784c1bc0
+ref 1.167 hoist 1.063 prefetch 0.741 full 0.798 speedup 1.463
+idx 4119 stock 7 size 24678 raw 4.6MB peak% 7 time 20.96s
+outline 0.032 encode 0.000 decode 0.206 mate 0.003 transform 0.054 diag 0.006 work 0.000
+raw 4575677 residual 0.013 cpu 4.225 checksum 77db3d2aef171853 ac7e1d87f6ee8197
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+ref 1.048 hoist 0.941 prefetch 0.696 full 0.676 speedup 1.552
+idx 5210 stock 7 size 58474 raw 30.4MB peak% 4 time 20.83s
+outline 0.015 encode 0.000 decode 0.331 mate 0.000 transform 0.000 diag 0.005 work 0.000
+raw 30364032 residual 0.009 cpu 4.022 checksum 407f706f41bbb40a 4a116a368bb67ac2
+ref 1.772 hoist 1.673 prefetch 1.244 full 1.181 speedup 1.500
+idx 5211 stock 7 size 59534 raw 17.6MB peak% 4 time 36.88s
+outline 0.029 encode 0.000 decode 0.439 mate 0.000 transform 0.000 diag 0.008 work 0.000
+raw 17619218 residual 0.016 cpu 6.764 checksum 449cb2bfcf140908 c6733586aa8000fb
+ref 2.382 hoist 2.247 prefetch 1.652 full 1.609 speedup 1.480
+idx 5212 stock 7 size 60635 raw 14.9MB peak% 4 time 49.67s
+outline 0.041 encode 0.000 decode 0.521 mate 0.000 transform 0.000 diag 0.012 work 0.000
+raw 14883286 residual 0.022 cpu 8.970 checksum eab630343deb2818 2732c06086733695
+ref 2.916 hoist 2.754 prefetch 2.073 full 1.987 speedup 1.468
+idx 5213 stock 7 size 59934 raw 15.2MB peak% 4 time 60.60s
+outline 0.053 encode 0.000 decode 0.595 mate 0.000 transform 0.000 diag 0.014 work 0.000
+raw 15172311 residual 0.028 cpu 11.002 checksum cccc00bdcceafd71 3717a088f947f38f

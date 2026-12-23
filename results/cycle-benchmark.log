@@ -1,0 +1,11 @@
+ordinary 1 d2 d6 d3 d5 c1v d4 d5 c5h e5 visits 1394952 records 582405 CPU incl checker 2.735
+ordinary 1 d2 d6 d3 d5 c1v d4 d5 d5h c5 visits 2096964 records 829951 CPU incl checker 4.483
+ordinary 2 d2 d6 d3 d5 c1v d4 d5 c5h e5 visits 1830854 records 738406 CPU incl checker 3.712
+ordinary 2 d2 d6 d3 d5 c1v d4 d5 d5h c5 visits 2448519 records 999700 CPU incl checker 5.42
+cycle 1 d2 d6 d3 d5 c1v d4 d5 c5h e5 visits 735781 records 285029 CPU incl checker 1.817
+cycle 1 d2 d6 d3 d5 c1v d4 d5 d5h c5 visits 1076849 records 380277 CPU incl checker 2.339
+cycle 2 d2 d6 d3 d5 c1v d4 d5 c5h e5 visits 966490 records 353618 CPU incl checker 2.144
+cycle 2 d2 d6 d3 d5 c1v d4 d5 d5h c5 visits 1267256 records 471101 CPU incl checker 2.748
+total ordinary visits 7771289 records 3150462 CPU incl checker 16.35
+total cycle visits 4046376 records 1490025 CPU incl checker 9.049
+Visit reduction 47.93%, record reduction 52.70%, CPU reduction 44.66%.

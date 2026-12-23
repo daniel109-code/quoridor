@@ -1,0 +1,50 @@
+ 9 9 10 2 17 17
+ACCEPT 9x9 stock=10 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=49865
+-: OK
+-: OK
+ACCEPT 9x9 stock=10 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=49865
+ 8 8 10 1 14 14
+ACCEPT 8x8 stock=10 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=56873
+-: OK
+-: OK
+ACCEPT 8x8 stock=10 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=56873
+ 9 9 10 1 16 16
+ACCEPT 9x9 stock=10 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=159008
+-: OK
+-: OK
+ACCEPT 9x9 stock=10 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=159008
+ 9 9 10 2 15 15 --line d8h
+-: OK
+ACCEPT_BRANCH 9x9 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=3972 line=3
+-: OK
+ACCEPT_BRANCH 9x9 stock=10 target=P2 turns_left=15 NO_WIN_WITHIN_BOUND records=3972 line=3
+ 7 7 10 2 13 13
+-: OK
+ACCEPT 7x7 stock=10 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=8444
+ACCEPT 7x7 stock=10 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=8444
+-: OK
+wide 9 9 2 2 13 13 --positive --loop
+-: OK
+ACCEPT 9x9 stock=2 target=P2 plies=26 WIN records=5907
+-: OK
+ACCEPT 9x9 stock=2 target=P2 plies=26 WIN records=5907
+wide 7 7 3 2 14 14
+-: OK
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=41154
+-: OK
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=41154
+wide 6 6 3 1 14 14 --positive --loop
+-: OK
+ACCEPT 6x6 stock=3 target=P1 plies=27 WIN records=57601
+ACCEPT 6x6 stock=3 target=P1 plies=27 WIN records=57601
+-: OK
+wide 8 8 3 1 17 17
+-: OK
+ACCEPT 8x8 stock=3 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=175002
+-: OK
+ACCEPT 8x8 stock=3 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=175002
+wide 5 5 2 2 7 7
+ACCEPT 5x5 stock=2 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=508
+-: OK
+ACCEPT 5x5 stock=2 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=508
+-: OK

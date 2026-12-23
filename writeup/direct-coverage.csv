@@ -1,0 +1,227 @@
+walls_each,prefix,claim,target_ply,P1_choice,status,P2_reply,checked_ply,checker_transcript,claim_number
+5,d2 d6 d3 d5,P2 wins by,54,a1h,reflection of f1h,d4,54,results/coverage-7-7-5-54.four.log,270875242
+5,d2 d6 d3 d5,P2 wins by,54,a1v,checked,d4,54,results/coverage-7-7-5-54.four.log,717349267
+5,d2 d6 d3 d5,P2 wins by,54,a2h,checked,d4,54,results/coverage-7-7-5-54.four.log,59082284
+5,d2 d6 d3 d5,P2 wins by,54,a2v,checked,d4,54,results/coverage-7-7-5-54.four.log,601565725
+5,d2 d6 d3 d5,P2 wins by,54,a3h,checked,d4,54,results/coverage-7-7-5-54.four.log,27858790
+5,d2 d6 d3 d5,P2 wins by,54,a3v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,a4h,checked,d4,54,results/coverage-7-7-5-54.four.log,4663588
+5,d2 d6 d3 d5,P2 wins by,54,a4v,checked,d4,54,results/coverage-7-7-5-54.four.log,368531587
+5,d2 d6 d3 d5,P2 wins by,54,a5h,checked,d4,54,results/coverage-7-7-5-54.four.log,3377770
+5,d2 d6 d3 d5,P2 wins by,54,a5v,checked,d4,54,results/coverage-7-7-5-54.four.log,366578579
+5,d2 d6 d3 d5,P2 wins by,54,a6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2164043
+5,d2 d6 d3 d5,P2 wins by,54,a6v,checked,d4,54,results/coverage-7-7-5-54.four.log,364688071
+5,d2 d6 d3 d5,P2 wins by,54,b1h,checked,d4,54,results/coverage-7-7-5-54.four.log,300391789
+5,d2 d6 d3 d5,P2 wins by,54,b1v,checked,d4,54,results/coverage-7-7-5-54.four.log,729172219
+5,d2 d6 d3 d5,P2 wins by,54,b2h,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,b2v,reflection of e2v,d4,54,results/coverage-7-7-5-54.four.log,640236411
+5,d2 d6 d3 d5,P2 wins by,54,b3h,checked,d4,54,results/coverage-7-7-5-54.four.log,35378494
+5,d2 d6 d3 d5,P2 wins by,54,b3v,checked,d4,54,results/coverage-7-7-5-54.four.log,479950037
+5,d2 d6 d3 d5,P2 wins by,54,b4h,checked,d4,54,results/coverage-7-7-5-54.four.log,6359640
+5,d2 d6 d3 d5,P2 wins by,54,b4v,checked,d4,54,results/coverage-7-7-5-54.four.log,369546850
+5,d2 d6 d3 d5,P2 wins by,54,b5h,checked,d4,54,results/coverage-7-7-5-54.four.log,4048453
+5,d2 d6 d3 d5,P2 wins by,54,b5v,checked,d4,54,results/coverage-7-7-5-54.four.log,366852044
+5,d2 d6 d3 d5,P2 wins by,54,b6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2495000
+5,d2 d6 d3 d5,P2 wins by,54,b6v,checked,d4,54,results/coverage-7-7-5-54.four.log,365167797
+5,d2 d6 d3 d5,P2 wins by,54,c1h,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,c1v,reflection of d1v,d6h,54,results/coverage-7-7-5-54.four.log,769549924
+5,d2 d6 d3 d5,P2 wins by,54,c2h,checked,e5,54,results/verify-7-7-5-54.e5.log,80871525
+5,d2 d6 d3 d5,P2 wins by,54,c2v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,c3,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,c3h,checked,d4,54,results/coverage-7-7-5-54.four.log,56920128
+5,d2 d6 d3 d5,P2 wins by,54,c3v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,c4h,checked,e5,54,results/coverage-7-7-5-54.four.log,26938543
+5,d2 d6 d3 d5,P2 wins by,54,c4v,checked,d4,54,results/coverage-7-7-5-54.four.log,378427192
+5,d2 d6 d3 d5,P2 wins by,54,c5h,checked,d4,54,results/coverage-7-7-5-54.four.log,1300403
+5,d2 d6 d3 d5,P2 wins by,54,c5v,checked,d4,54,results/coverage-7-7-5-54.four.log,367269410
+5,d2 d6 d3 d5,P2 wins by,54,c6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2649224
+5,d2 d6 d3 d5,P2 wins by,54,c6v,checked,d4,54,results/coverage-7-7-5-54.four.log,365602572
+5,d2 d6 d3 d5,P2 wins by,54,d1h,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,d1v,checked,c6h,54,results/coverage-7-7-5-54.four.log,769549924
+5,d2 d6 d3 d5,P2 wins by,54,d2,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,d2h,reflection of c2h,c5,54,results/verify-7-7-5-54.e5.log,80871525
+5,d2 d6 d3 d5,P2 wins by,54,d2v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,d3h,checked,d4,54,results/coverage-7-7-5-54.four.log,56920129
+5,d2 d6 d3 d5,P2 wins by,54,d3v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,d4,checked,d3,52,results/verify-7-7-5-52.center.log,45075231
+5,d2 d6 d3 d5,P2 wins by,54,d4h,checked,c5,54,results/coverage-7-7-5-54.four.log,26938544
+5,d2 d6 d3 d5,P2 wins by,54,d4v,checked,d4,54,results/coverage-7-7-5-54.four.log,378427193
+5,d2 d6 d3 d5,P2 wins by,54,d5h,checked,d4,54,results/coverage-7-7-5-54.four.log,4048455
+5,d2 d6 d3 d5,P2 wins by,54,d5v,checked,d4,54,results/coverage-7-7-5-54.four.log,367269411
+5,d2 d6 d3 d5,P2 wins by,54,d6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2649225
+5,d2 d6 d3 d5,P2 wins by,54,d6v,checked,d4,54,results/coverage-7-7-5-54.four.log,365602573
+5,d2 d6 d3 d5,P2 wins by,54,e1h,checked,d4,54,results/coverage-7-7-5-54.four.log,300391790
+5,d2 d6 d3 d5,P2 wins by,54,e1v,checked,d4,54,results/coverage-7-7-5-54.four.log,729172220
+5,d2 d6 d3 d5,P2 wins by,54,e2h,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,e2v,checked,d4,54,results/coverage-7-7-5-54.four.log,640236411
+5,d2 d6 d3 d5,P2 wins by,54,e3,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,e3h,checked,d4,54,results/coverage-7-7-5-54.four.log,35378495
+5,d2 d6 d3 d5,P2 wins by,54,e3v,checked,d4,54,results/coverage-7-7-5-54.four.log,479950038
+5,d2 d6 d3 d5,P2 wins by,54,e4h,checked,d4,54,results/coverage-7-7-5-54.four.log,6359641
+5,d2 d6 d3 d5,P2 wins by,54,e4v,checked,d4,54,results/coverage-7-7-5-54.four.log,369546851
+5,d2 d6 d3 d5,P2 wins by,54,e5h,checked,d4,54,results/coverage-7-7-5-54.four.log,4048454
+5,d2 d6 d3 d5,P2 wins by,54,e5v,checked,d4,54,results/coverage-7-7-5-54.four.log,366852045
+5,d2 d6 d3 d5,P2 wins by,54,e6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2495001
+5,d2 d6 d3 d5,P2 wins by,54,e6v,checked,d4,54,results/coverage-7-7-5-54.four.log,365167798
+5,d2 d6 d3 d5,P2 wins by,54,f1h,checked,d4,54,results/coverage-7-7-5-54.four.log,270875242
+5,d2 d6 d3 d5,P2 wins by,54,f1v,checked,d4,54,results/coverage-7-7-5-54.four.log,717349268
+5,d2 d6 d3 d5,P2 wins by,54,f2h,checked,d4,54,results/coverage-7-7-5-54.four.log,59082285
+5,d2 d6 d3 d5,P2 wins by,54,f2v,checked,d4,54,results/coverage-7-7-5-54.four.log,601565726
+5,d2 d6 d3 d5,P2 wins by,54,f3h,checked,d4,54,results/coverage-7-7-5-54.four.log,27858791
+5,d2 d6 d3 d5,P2 wins by,54,f3v,open,,,,
+5,d2 d6 d3 d5,P2 wins by,54,f4h,checked,d4,54,results/coverage-7-7-5-54.four.log,4663589
+5,d2 d6 d3 d5,P2 wins by,54,f4v,checked,d4,54,results/coverage-7-7-5-54.four.log,368531588
+5,d2 d6 d3 d5,P2 wins by,54,f5h,checked,d4,54,results/coverage-7-7-5-54.four.log,3377771
+5,d2 d6 d3 d5,P2 wins by,54,f5v,checked,d4,54,results/coverage-7-7-5-54.four.log,366578580
+5,d2 d6 d3 d5,P2 wins by,54,f6h,checked,d4,54,results/coverage-7-7-5-54.four.log,2164044
+5,d2 d6 d3 d5,P2 wins by,54,f6v,checked,d4,54,results/coverage-7-7-5-54.four.log,364688072
+5,,P2 wins by,60,a1h,open,,,,
+5,,P2 wins by,60,a1v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,578697591
+5,,P2 wins by,60,a2h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,135622607
+5,,P2 wins by,60,a2v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,512015388
+5,,P2 wins by,60,a3h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,86233033
+5,,P2 wins by,60,a3v,open,,,,
+5,,P2 wins by,60,a4h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,45916327
+5,,P2 wins by,60,a4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,361409009
+5,,P2 wins by,60,a5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,28871017
+5,,P2 wins by,60,a5v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,304613599
+5,,P2 wins by,60,a6h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,21931094
+5,,P2 wins by,60,a6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,300065986
+5,,P2 wins by,60,b1h,open,,,,
+5,,P2 wins by,60,b1v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,593834678
+5,,P2 wins by,60,b2h,open,,,,
+5,,P2 wins by,60,b2v,reflection of e2v,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,541972490
+5,,P2 wins by,60,b3h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,92733247
+5,,P2 wins by,60,b3v,reflection of e3v,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,449823745
+5,,P2 wins by,60,b4h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,51347938
+5,,P2 wins by,60,b4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,364244553
+5,,P2 wins by,60,b5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,29998099
+5,,P2 wins by,60,b5v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,307583498
+5,,P2 wins by,60,b6h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,22737138
+5,,P2 wins by,60,b6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,300886397
+5,,P2 wins by,60,c1,open,,,,
+5,,P2 wins by,60,c1h,open,,,,
+5,,P2 wins by,60,c1v,open,,,,
+5,,P2 wins by,60,c2h,open,,,,
+5,,P2 wins by,60,c2v,open,,,,
+5,,P2 wins by,60,c3h,open,,,,
+5,,P2 wins by,60,c3v,open,,,,
+5,,P2 wins by,60,c4h,open,,,,
+5,,P2 wins by,60,c4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,376923759
+5,,P2 wins by,60,c5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,44529569
+5,,P2 wins by,60,c5v,open,,,,
+5,,P2 wins by,60,c6h,checked,e7,60,results/coverage-7-7-5-60.warm15-a1h.log,27625326
+5,,P2 wins by,60,c6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,301603671
+5,,P2 wins by,60,d1h,open,,,,
+5,,P2 wins by,60,d1v,open,,,,
+5,,P2 wins by,60,d2,open,,,,
+5,,P2 wins by,60,d2h,open,,,,
+5,,P2 wins by,60,d2v,open,,,,
+5,,P2 wins by,60,d3h,open,,,,
+5,,P2 wins by,60,d3v,open,,,,
+5,,P2 wins by,60,d4h,open,,,,
+5,,P2 wins by,60,d4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,376923760
+5,,P2 wins by,60,d5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,44529570
+5,,P2 wins by,60,d5v,open,,,,
+5,,P2 wins by,60,d6h,checked,c7,60,results/coverage-7-7-5-60.warm15-a1h.log,27625327
+5,,P2 wins by,60,d6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,301603672
+5,,P2 wins by,60,e1,open,,,,
+5,,P2 wins by,60,e1h,open,,,,
+5,,P2 wins by,60,e1v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,593834679
+5,,P2 wins by,60,e2h,open,,,,
+5,,P2 wins by,60,e2v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,541972490
+5,,P2 wins by,60,e3h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,92733248
+5,,P2 wins by,60,e3v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,449823745
+5,,P2 wins by,60,e4h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,51347939
+5,,P2 wins by,60,e4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,364244554
+5,,P2 wins by,60,e5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,29998100
+5,,P2 wins by,60,e5v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,307583499
+5,,P2 wins by,60,e6h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,22737139
+5,,P2 wins by,60,e6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,300886398
+5,,P2 wins by,60,f1h,open,,,,
+5,,P2 wins by,60,f1v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,578697592
+5,,P2 wins by,60,f2h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,135622608
+5,,P2 wins by,60,f2v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,512015389
+5,,P2 wins by,60,f3h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,86233034
+5,,P2 wins by,60,f3v,open,,,,
+5,,P2 wins by,60,f4h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,45916328
+5,,P2 wins by,60,f4v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,361409010
+5,,P2 wins by,60,f5h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,28871018
+5,,P2 wins by,60,f5v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,304613600
+5,,P2 wins by,60,f6h,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,21931095
+5,,P2 wins by,60,f6v,checked,d6,60,results/coverage-7-7-5-60.warm15-a1h.log,300065987
+10,,P1 denied through,33,a1h,checked,c1h,35,results/verify-7-7-10-35.a1h-close-c1h.log,5260852
+10,,P1 denied through,33,a1v,checked,c1h,33,results/coverage-7-7-10-33.fold.log,8918268
+10,,P1 denied through,33,a2h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4073905
+10,,P1 denied through,33,a2v,checked,c1h,33,results/coverage-7-7-10-33.fold.log,12744816
+10,,P1 denied through,33,a3h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4291995
+10,,P1 denied through,33,a3v,checked,c1h,33,results/coverage-7-7-10-33.reverse.log,61539245
+10,,P1 denied through,33,a4h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4855923
+10,,P1 denied through,33,a4v,checked,c1h,33,results/coverage-7-7-10-33.race.log,39571327
+10,,P1 denied through,33,a5h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,5469798
+10,,P1 denied through,33,a5v,checked,c1h,33,results/coverage-7-7-10-33.race.log,51003743
+10,,P1 denied through,33,a6h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,6369499
+10,,P1 denied through,33,a6v,checked,c1h,33,results/coverage-7-7-10-33.race.log,55165520
+10,,P1 denied through,33,b1h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,2693726
+10,,P1 denied through,33,b1v,checked,c1h,35,results/verify-7-7-10-35.b1v-close-c1h.log,1074879
+10,,P1 denied through,33,b2h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4161487
+10,,P1 denied through,33,b2v,checked,d1h,33,results/coverage-7-7-10-33.race.log,9544091
+10,,P1 denied through,33,b3h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4470303
+10,,P1 denied through,33,b3v,checked,d1h,33,results/coverage-7-7-10-33.race.log,36411148
+10,,P1 denied through,33,b4h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,5156097
+10,,P1 denied through,33,b4v,checked,d1h,33,results/coverage-7-7-10-33.race.log,47181875
+10,,P1 denied through,33,b5h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,5871308
+10,,P1 denied through,33,b5v,checked,c1h,33,results/coverage-7-7-10-33.race.log,52075676
+10,,P1 denied through,33,b6h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,7861496
+10,,P1 denied through,33,b6v,checked,c1h,33,results/coverage-7-7-10-33.race.log,56531026
+10,,P1 denied through,33,c1,checked,c1h,33,results/coverage-7-7-10-33.fold.log,2365058
+10,,P1 denied through,33,c1h,checked,e1h,35,results/verify-7-7-10-35.c1h-close-e1h.log,1712989
+10,,P1 denied through,33,c1v,checked,d1h,33,results/coverage-7-7-10-33.fold.log,11672641
+10,,P1 denied through,33,c2h,checked,e2h,33,results/coverage-7-7-10-33.fold.log,1817394
+10,,P1 denied through,33,c2v,checked,c1h,33,results/coverage-7-7-10-33.reverse.log,51313668
+10,,P1 denied through,33,c3h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,4744295
+10,,P1 denied through,33,c3v,checked,c1h,33,results/coverage-7-7-10-33.race.log,38322275
+10,,P1 denied through,33,c4h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,5324014
+10,,P1 denied through,33,c4v,checked,c1h,33,results/coverage-7-7-10-33.race.log,50200961
+10,,P1 denied through,33,c5h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,6161147
+10,,P1 denied through,33,c5v,checked,c1h,33,results/coverage-7-7-10-33.race.log,53012846
+10,,P1 denied through,33,c6h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,8354174
+10,,P1 denied through,33,c6v,checked,d1h,33,results/coverage-7-7-10-33.race.log,58030906
+10,,P1 denied through,33,d1h,reflection of c1h,b1h,35,results/verify-7-7-10-35.c1h-close-e1h.log,1712989
+10,,P1 denied through,33,d1v,checked,c1h,33,results/coverage-7-7-10-33.fold.log,11672642
+10,,P1 denied through,33,d2,checked,d2h,35,results/verify-7-7-10-35.d2h-link.log,50067915
+10,,P1 denied through,33,d2h,checked,b2h,33,results/coverage-7-7-10-33.fold.log,1817393
+10,,P1 denied through,33,d2v,checked,d1h,33,results/coverage-7-7-10-33.reverse.log,51313669
+10,,P1 denied through,33,d3h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4744296
+10,,P1 denied through,33,d3v,checked,d1h,33,results/coverage-7-7-10-33.race.log,38322276
+10,,P1 denied through,33,d4h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,5324015
+10,,P1 denied through,33,d4v,checked,d1h,33,results/coverage-7-7-10-33.race.log,50200962
+10,,P1 denied through,33,d5h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,6161148
+10,,P1 denied through,33,d5v,checked,d1h,33,results/coverage-7-7-10-33.race.log,53012847
+10,,P1 denied through,33,d6h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,8354175
+10,,P1 denied through,33,d6v,checked,c1h,33,results/coverage-7-7-10-33.race.log,58030907
+10,,P1 denied through,33,e1,checked,d1h,33,results/coverage-7-7-10-33.fold.log,2365059
+10,,P1 denied through,33,e1h,checked,c1h,33,results/coverage-7-7-10-33.fold.log,2693727
+10,,P1 denied through,33,e1v,reflection of b1v,d1h,35,results/verify-7-7-10-35.b1v-close-c1h.log,1074879
+10,,P1 denied through,33,e2h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4161488
+10,,P1 denied through,33,e2v,checked,c1h,33,results/coverage-7-7-10-33.race.log,9544092
+10,,P1 denied through,33,e3h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4470304
+10,,P1 denied through,33,e3v,checked,c1h,33,results/coverage-7-7-10-33.race.log,36411149
+10,,P1 denied through,33,e4h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,5156098
+10,,P1 denied through,33,e4v,checked,c1h,33,results/coverage-7-7-10-33.race.log,47181876
+10,,P1 denied through,33,e5h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,5871309
+10,,P1 denied through,33,e5v,checked,d1h,33,results/coverage-7-7-10-33.race.log,52075677
+10,,P1 denied through,33,e6h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,7861497
+10,,P1 denied through,33,e6v,checked,d1h,33,results/coverage-7-7-10-33.race.log,56531027
+10,,P1 denied through,33,f1h,reflection of a1h,d1h,35,results/verify-7-7-10-35.a1h-close-c1h.log,5260852
+10,,P1 denied through,33,f1v,checked,d1h,33,results/coverage-7-7-10-33.fold.log,8918269
+10,,P1 denied through,33,f2h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4073906
+10,,P1 denied through,33,f2v,checked,d1h,33,results/coverage-7-7-10-33.fold.log,12744817
+10,,P1 denied through,33,f3h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4291996
+10,,P1 denied through,33,f3v,checked,d1h,33,results/coverage-7-7-10-33.race.log,34193407
+10,,P1 denied through,33,f4h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,4855924
+10,,P1 denied through,33,f4v,checked,d1h,33,results/coverage-7-7-10-33.race.log,39571328
+10,,P1 denied through,33,f5h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,5469799
+10,,P1 denied through,33,f5v,checked,d1h,33,results/coverage-7-7-10-33.race.log,51003744
+10,,P1 denied through,33,f6h,checked,d1h,33,results/coverage-7-7-10-33.fold.log,6369500
+10,,P1 denied through,33,f6v,checked,d1h,33,results/coverage-7-7-10-33.race.log,55165521

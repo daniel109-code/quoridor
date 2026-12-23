@@ -1,0 +1,9 @@
+5 walls each, d2 d6 d3 d5, P2 wins by 54. Covered 63/76, including 4 via reflection.
+Replies {'d4': 56, 'e5': 2, 'c5': 2, 'd6h': 1, 'c6h': 1, 'd3': 1}
+Open a3v b2h c1h c2v c3 c3v d1h d2 d2v d3v e2h e3 f3v
+5 walls each, initial board, P2 wins by 60. Covered 48/75, including 2 via reflection.
+Replies {'d6': 46, 'e7': 1, 'c7': 1}
+Open a1h a3v b1h b2h c1 c1h c1v c2h c2v c3h c3v c4h c5v d1h d1v d2 d2h d2v d3h d3v d4h d5v e1 e1h e2h f1h f3v
+10 walls each, initial board, P1 denied through 33. Covered 75/75, including 3 via reflection.
+Replies {'c1h': 35, 'd1h': 35, 'e1h': 1, 'e2h': 1, 'b1h': 1, 'd2h': 1, 'b2h': 1}
+Open none

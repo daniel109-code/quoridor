@@ -1,0 +1,170 @@
+mkdir -p portable
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK delay.cpp -o portable/delay
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas reduce.cpp -o portable/reduce
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK zone.cpp -o portable/vector
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas verify.cpp -o portable/verify
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK -DTAPE -DJOURNAL zone.cpp -o portable/stream
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas exact.cpp -o portable/exact
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK -DSPREAD zone.cpp -o portable/spread
+c++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK -DSPREAD -DTAPE -DJOURNAL zone.cpp -o portable/streamwide
+14 valid examples accepted and 58 invalid examples rejected by 1 checker builds
+plies=31 refuted move=- t=-16 spend=8 nodes=74566 hits=3731 reuse=29907 simplified=0 race=0 walls=13541 time=1.405
+splits 62/182 alternatives 52564 retained 45557
+avoided 579 recovered 18300/40349
+tape claims 21667 live slots 21449
+ACCEPT 9x9 stock=10 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=21667
+ACCEPT 9x9 stock=10 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=631641
+width=9 height=9 walls=3 target=P2
+plies=34 refuted move=e2 t=-17 spend=3 nodes=402778 hits=49324 reuse=138491 simplified=107 race=12481 walls=92315 skipped=2706847 pass=23864/23871 time=4.494
+shift 37520/39872 pairs 0 failed 0
+shared wall replies 65336
+shared wall covers 211916/63216 in 18514
+removed route blockers 32020 redundant step blockers 4005
+shared pawn replies 102808
+tape claims 169095 live slots 147837
+ACCEPT 9x9 stock=3 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=169095
+width=9 height=9 walls=3 target=P2
+plies=36 PROVEN move=- t=18 spend=3 nodes=876180 hits=101453 reuse=317736 simplified=258 race=22750 walls=206897 skipped=5873018 pass=52516/52539 time=5.296
+shift 80479/86677 pairs 0 failed 0
+shared wall replies 145381
+shared wall covers 538333/146255 in 41318
+removed route blockers 64083 redundant step blockers 6249
+shared pawn replies 219635
+tape claims 170665 live slots 141535
+ACCEPT 9x9 stock=3 target=P2 plies=36 WIN records=170665
+66 of 66 branches, 2 worker(s), branches/9-9-1-P2-20-win
+1/66 accepted d1 (823 records)
+2/66 accepted e2 (1,106 records)
+3/66 accepted a1h (170 records)
+4/66 accepted b1h (170 records)
+5/66 accepted c1h (165 records)
+6/66 accepted d1h (149 records)
+7/66 accepted a2h (170 records)
+8/66 accepted b2h (170 records)
+9/66 accepted c2h (165 records)
+10/66 accepted d2h (145 records)
+11/66 accepted a3h (170 records)
+12/66 accepted b3h (170 records)
+13/66 accepted c3h (163 records)
+14/66 accepted a4h (170 records)
+15/66 accepted d3h (150 records)
+16/66 accepted c4h (169 records)
+17/66 accepted b4h (170 records)
+18/66 accepted d4h (214 records)
+19/66 accepted b5h (170 records)
+20/66 accepted a5h (170 records)
+21/66 accepted d5h (201 records)
+22/66 accepted c5h (170 records)
+23/66 accepted b6h (170 records)
+24/66 accepted c6h (126 records)
+25/66 accepted d6h (158 records)
+26/66 accepted a6h (170 records)
+27/66 accepted a7h (170 records)
+28/66 accepted c7h (130 records)
+29/66 accepted b7h (170 records)
+30/66 accepted a8h (170 records)
+31/66 accepted d7h (163 records)
+32/66 accepted c8h (135 records)
+33/66 accepted b8h (170 records)
+34/66 accepted d8h (168 records)
+35/66 accepted a1v (168 records)
+36/66 accepted b1v (162 records)
+37/66 accepted c1v (151 records)
+38/66 accepted a2v (169 records)
+39/66 accepted d1v (125 records)
+40/66 accepted b2v (166 records)
+41/66 accepted c2v (160 records)
+42/66 accepted d2v (156 records)
+43/66 accepted b3v (170 records)
+44/66 accepted a3v (170 records)
+45/66 accepted d3v (162 records)
+46/66 accepted c3v (168 records)
+47/66 accepted b4v (170 records)
+48/66 accepted a4v (170 records)
+49/66 accepted c4v (169 records)
+50/66 accepted d4v (166 records)
+51/66 accepted a5v (170 records)
+52/66 accepted c5v (170 records)
+53/66 accepted b5v (170 records)
+54/66 accepted a6v (170 records)
+55/66 accepted d5v (125 records)
+56/66 accepted c6v (170 records)
+57/66 accepted b6v (170 records)
+58/66 accepted d6v (128 records)
+59/66 accepted a7v (170 records)
+60/66 accepted b7v (170 records)
+61/66 accepted c7v (170 records)
+62/66 accepted d7v (133 records)
+63/66 accepted a8v (170 records)
+64/66 accepted c8v (170 records)
+65/66 accepted b8v (170 records)
+66/66 accepted d8v (134 records)
+ACCEPT_ALL 9x9 stock=1 target=P2 plies=20 WIN branches=66 records=12382 time=3.493s
+66 of 66 branches, 2 worker(s), branches/9-9-1-P2-18-deny
+1/66 accepted e2 e8 (341 records)
+2/66 accepted e2 d9 (92 records)
+3/66 accepted e2 a1h (21 records)
+4/66 accepted e2 b1h (21 records)
+5/66 accepted e2 c1h (14 records)
+6/66 accepted e2 a2h (21 records)
+7/66 accepted e2 d1h (14 records)
+8/66 accepted e2 b2h (21 records)
+9/66 accepted e2 c2h (14 records)
+10/66 accepted e2 d2h (16 records)
+11/66 accepted e2 a3h (21 records)
+12/66 accepted e2 b3h (21 records)
+13/66 accepted e2 c3h (14 records)
+14/66 accepted e2 a4h (21 records)
+15/66 accepted e2 d3h (16 records)
+16/66 accepted e2 b4h (21 records)
+17/66 accepted e2 d4h (16 records)
+18/66 accepted e2 c4h (14 records)
+19/66 accepted e2 a5h (21 records)
+20/66 accepted e2 b5h (21 records)
+21/66 accepted e2 c5h (14 records)
+22/66 accepted e2 d5h (15 records)
+23/66 accepted e2 a6h (21 records)
+24/66 accepted e2 b6h (21 records)
+25/66 accepted e2 c6h (14 records)
+26/66 accepted e2 d6h (15 records)
+27/66 accepted e2 b7h (21 records)
+28/66 accepted e2 a7h (21 records)
+29/66 accepted e2 c7h (17 records)
+30/66 accepted e2 a8h (21 records)
+31/66 accepted e2 b8h (21 records)
+32/66 accepted e2 d7h (13 records)
+33/66 accepted e2 d8h (11 records)
+34/66 accepted e2 c8h (19 records)
+35/66 accepted e2 a1v (21 records)
+36/66 accepted e2 b1v (21 records)
+37/66 accepted e2 c1v (21 records)
+38/66 accepted e2 d1v (21 records)
+39/66 accepted e2 b2v (21 records)
+40/66 accepted e2 a2v (21 records)
+41/66 accepted e2 c2v (21 records)
+42/66 accepted e2 d2v (21 records)
+43/66 accepted e2 a3v (21 records)
+44/66 accepted e2 b3v (21 records)
+45/66 accepted e2 c3v (21 records)
+46/66 accepted e2 d3v (21 records)
+47/66 accepted e2 b4v (21 records)
+48/66 accepted e2 c4v (21 records)
+49/66 accepted e2 a4v (21 records)
+50/66 accepted e2 d4v (21 records)
+51/66 accepted e2 b5v (21 records)
+52/66 accepted e2 c5v (21 records)
+53/66 accepted e2 a5v (21 records)
+54/66 accepted e2 d5v (21 records)
+55/66 accepted e2 a6v (21 records)
+56/66 accepted e2 b6v (21 records)
+57/66 accepted e2 c6v (21 records)
+58/66 accepted e2 d6v (21 records)
+59/66 accepted e2 a7v (21 records)
+60/66 accepted e2 b7v (21 records)
+61/66 accepted e2 c7v (21 records)
+62/66 accepted e2 d7v (21 records)
+63/66 accepted e2 a8v (21 records)
+64/66 accepted e2 b8v (21 records)
+65/66 accepted e2 c8v (21 records)
+66/66 accepted e2 d8v (17 records)
+ACCEPT_ALL 9x9 stock=1 target=P2 plies=18 NO_WIN_WITHIN_BOUND branches=66 records=1673 time=2.568s

@@ -1,0 +1,120 @@
+BEGIN mode 0 3 15 1
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=121088
+
+real	0m5.311s
+user	0m0.949s
+sys	0m0.192s
+plies=30 PROVEN move=- t=15 spend=3 nodes=691003 hits=76787 reuse=226377 simplified=300 race=26352 walls=203558 skipped=3038735 pass=49480/49523 time=5.178
+shared routes 187923 computed 164673 bypass 228959 prechecked 0 cpu 0.8346
+BEGIN mode 3 3 15 1
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=116660
+
+real	0m3.031s
+user	0m0.793s
+sys	0m0.459s
+plies=30 PROVEN move=- t=15 spend=3 nodes=685145 hits=76104 reuse=225031 simplified=434 race=25735 walls=203394 skipped=3056467 pass=49775/49818 time=2.682
+shared routes 186996 computed 161358 bypass 230167 prechecked 0 cpu 0.9478
+BEGIN mode 11 3 15 1
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=120684
+
+real	0m4.555s
+user	0m0.945s
+sys	0m0.199s
+plies=30 PROVEN move=- t=15 spend=3 nodes=701973 hits=77451 reuse=231153 simplified=336 race=26397 walls=208228 skipped=3107898 pass=50569/50612 time=4.361
+shared routes 191177 computed 165985 bypass 234928 prechecked 0 cpu 0.8629
+BEGIN mode 0 3 13 0
+ACCEPT 7x7 stock=3 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=15192
+
+real	0m0.717s
+user	0m0.061s
+sys	0m0.066s
+plies=26 refuted move=d2 t=-13 spend=3 nodes=24971 hits=3588 reuse=5480 simplified=10 race=1087 walls=7358 skipped=121633 pass=1873/1873 time=0.509
+shared routes 7425 computed 5435 bypass 8077 prechecked 0 cpu 0.0679
+BEGIN mode 3 3 13 0
+ACCEPT 7x7 stock=3 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=15192
+
+real	0m0.781s
+user	0m0.075s
+sys	0m0.057s
+plies=26 refuted move=d2 t=-13 spend=3 nodes=24971 hits=3588 reuse=5480 simplified=10 race=1087 walls=7358 skipped=121633 pass=1873/1873 time=0.550
+shared routes 7433 computed 5427 bypass 8077 prechecked 0 cpu 0.0740
+BEGIN mode 11 3 13 0
+ACCEPT 7x7 stock=3 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=15192
+
+real	0m0.806s
+user	0m0.080s
+sys	0m0.157s
+plies=26 refuted move=d2 t=-13 spend=3 nodes=24971 hits=3588 reuse=5480 simplified=10 race=1087 walls=7358 skipped=121633 pass=1873/1873 time=0.711
+shared routes 7433 computed 5427 bypass 8077 prechecked 0 cpu 0.1662
+BEGIN mode 0 3 30 1
+ACCEPT 7x7 stock=3 target=P2 plies=60 WIN records=98191
+
+real	0m1.394s
+user	0m0.456s
+sys	0m0.101s
+plies=60 PROVEN move=- t=27 spend=3 nodes=337783 hits=47406 reuse=92410 simplified=42 race=22799 walls=91227 skipped=1137462 pass=18903/18916 time=1.335
+shared routes 94265 computed 81572 bypass 98027 prechecked 0 cpu 0.3708
+BEGIN mode 3 3 30 1
+ACCEPT 7x7 stock=3 target=P2 plies=60 WIN records=94794
+
+real	0m2.882s
+user	0m0.527s
+sys	0m0.133s
+plies=60 PROVEN move=- t=27 spend=3 nodes=326069 hits=46221 reuse=88581 simplified=24 race=22050 walls=88166 skipped=1091875 pass=18188/18202 time=2.732
+shared routes 91511 computed 78430 bypass 94476 prechecked 0 cpu 0.4394
+BEGIN mode 11 3 30 1
+ACCEPT 7x7 stock=3 target=P2 plies=60 WIN records=97251
+
+real	0m2.974s
+user	0m0.536s
+sys	0m0.082s
+plies=60 PROVEN move=- t=27 spend=3 nodes=334065 hits=47247 reuse=90879 simplified=50 race=22542 walls=90233 skipped=1116884 pass=18563/18576 time=2.884
+shared routes 93203 computed 80777 bypass 96829 prechecked 0 cpu 0.4190
+BEGIN mode 0 4 20 0
+ACCEPT 7x7 stock=4 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=879547
+
+real	0m18.040s
+user	0m4.405s
+sys	0m0.337s
+plies=40 refuted move=d2 t=-20 spend=4 nodes=1964507 hits=297740 reuse=551714 simplified=457 race=62214 walls=431233 skipped=5209295 pass=86780/86943 time=17.957
+shared routes 544325 computed 477474 bypass 496683 prechecked 0 cpu 2.9725
+BEGIN mode 3 4 20 0
+ACCEPT 7x7 stock=4 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=854828
+
+real	0m16.164s
+user	0m4.186s
+sys	0m0.602s
+plies=40 refuted move=d2 t=-20 spend=4 nodes=1890045 hits=290681 reuse=524333 simplified=460 race=59627 walls=411787 skipped=4964812 pass=82551/82712 time=15.754
+shared routes 524553 computed 458733 bypass 476990 prechecked 0 cpu 2.9162
+BEGIN mode 11 4 20 0
+ACCEPT 7x7 stock=4 target=P2 plies=40 NO_WIN_WITHIN_BOUND records=874345
+
+real	0m21.580s
+user	0m4.005s
+sys	0m0.451s
+plies=40 refuted move=d2 t=-20 spend=4 nodes=1939587 hits=294733 reuse=539915 simplified=544 race=62037 walls=422984 skipped=5151549 pass=85494/85652 time=21.031
+shared routes 538127 computed 472330 bypass 487390 prechecked 0 cpu 2.7590
+BEGIN mode 0 4 21 1
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=10351860
+
+real	11m13.697s
+user	1m47.847s
+sys	0m5.728s
+plies=42 PROVEN move=- t=21 spend=4 nodes=56207523 hits=4038399 reuse=23091135 simplified=19490 race=1791366 walls=16897015 skipped=243579281 pass=4088143/4092692 time=672.788
+shared routes 15475557 computed 12076821 bypass 16799837 prechecked 0 cpu 89.0760
+BEGIN mode 3 4 21 1
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=7902769
+
+real	7m56.423s
+user	1m18.577s
+sys	0m4.055s
+plies=42 PROVEN move=- t=21 spend=4 nodes=41838901 hits=2994283 reuse=17004010 simplified=12398 race=1287893 walls=12111809 skipped=186230433 pass=3116979/3120911 time=475.764
+shared routes 11591431 computed 9054215 bypass 12323057 prechecked 0 cpu 65.0340
+BEGIN mode 11 4 21 1
+ACCEPT 7x7 stock=4 target=P2 plies=42 WIN records=9230875
+
+real	9m19.213s
+user	1m29.155s
+sys	0m5.327s
+plies=42 PROVEN move=- t=21 spend=4 nodes=45668333 hits=3371177 reuse=18432151 simplified=21663 race=1468221 walls=13785371 skipped=201697698 pass=3370301/3374032 time=558.290
+shared routes 12575203 computed 10004924 bypass 13503225 prechecked 0 cpu 72.9600

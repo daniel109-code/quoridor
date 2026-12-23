@@ -1,0 +1,21 @@
+DRAW7.md: OK
+INDEFINITE.md: OK
+certificates/7-7-5-draw.c5h-1.live.qb: OK
+certificates/7-7-5-draw.c5h-2.live.qb: OK
+certificates/7-7-5-draw.d5h-1.live.qb: OK
+certificates/7-7-5-draw.d5h-2.live.qb: OK
+draw7.csv: OK
+draw7.py: OK
+replay.py: OK
+results/draw7-check.log: OK
+results/draw7.log: OK
+results/regenerate-draw.log: OK
+results/test-forever.log: OK
+verify.cpp: OK
+certificates/7-7-5-draw.c5h-1.live.qb 1 263850 checked. SHA256 e1d6af1f50acb601247bf8ba0266c4bb03a0bef0617e0cf20033b239b6783ba0
+certificates/7-7-5-draw.c5h-2.live.qb 2 298631 checked. SHA256 feec1028dc61f184dd7683482280c403141733f8befe94e66da5d80133525946
+Draw after d2 d6 d3 d5 c1v d4 d5 c5h e5 e5h f5 f4v d3v d3 c2h c3 e5 repeat d3 d5 c3 e5
+certificates/7-7-5-draw.d5h-1.live.qb 1 640415 checked. SHA256 348c36bdc6059610ede9a4f0cf371e1a333d44c0878115546c440cba726ef302
+certificates/7-7-5-draw.d5h-2.live.qb 2 347905 checked. SHA256 402fb379a7abdde150e2633654d756ef6898d7e659d8c08e6bb258d45ec74dad
+Draw after d2 d6 d3 d5 c1v d4 d5 d5h c5 b5h b5 a4v c3v d3 d2h e3 b4 repeat e4 b3 e3 b4
+Quoridor-7x7-draws.zip 24819137 22fa5e6e4f5a6318ddf19b3abe937994ac263a71dd3e78069c0435226376490b

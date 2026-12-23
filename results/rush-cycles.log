@@ -1,0 +1,6 @@
+recipes/rush-cycle replay 11 games
+POSITIONS 9/11 solved in 32891114 nodes, 11 searched, 0 reused confirmed 9 claims 10573514 SHA256 9d217da30fa824fc5707e4287ed7f51b30f7eee45ce1dda1c19c19398c4fd827
+Matched the original proof digest and all query results.
+recipes/rush-usual replay 11 games
+POSITIONS 9/11 solved in 37089133 nodes, 11 searched, 0 reused confirmed 9 claims 12648045 SHA256 982a992102431ff01c188c72a3570a80b0c3b9ffbfda64de53e67400a288609e
+Matched the original proof digest and all query results.

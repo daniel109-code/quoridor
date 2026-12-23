@@ -1,0 +1,227 @@
+width,height,walls_each,winner,exact_plies,optimal_openings_if_enumerated,evidence,slatton
+2,3,0,P2,4,a1,threshold + distance,reproduced
+2,3,1,P1,3,a2v,threshold + distance,reproduced
+2,3,2,P1,3,a2v,threshold + distance,reproduced
+2,3,3,P1,3,a2v,threshold + distance,reproduced
+2,3,4,P1,3,a2v,threshold + distance,reproduced
+2,3,5,P1,3,a2v,threshold + distance,reproduced
+2,3,6,P1,3,a2v,threshold + distance,reproduced
+2,3,7,P1,3,a2v,threshold + distance,reproduced
+2,3,8,P1,3,a2v,threshold + distance,reproduced
+2,3,9,P1,3,a2v,threshold + distance,reproduced
+2,3,10,P1,3,a2v,threshold + distance,reproduced
+3,3,0,P2,4,a1 c1,threshold + distance,reproduced
+3,3,1,P2,8,a1 c1 a2h b2h,threshold + distance,reproduced
+3,3,2,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,3,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,4,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,5,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,6,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,7,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,8,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,9,P2,12,a2h b2h,threshold + distance,reproduced
+3,3,10,P2,12,a2h b2h,threshold + distance,reproduced
+4,3,0,P2,4,b1 d1,threshold + distance,reproduced
+4,3,1,P2,8,b1 d1 c1h b2h c2h,threshold + distance,reproduced
+4,3,2,P2,10,c2h a1v a2v,threshold + distance,reproduced
+4,3,3,P1,13,b1h,threshold + distance,reproduced
+4,3,4,P1,13,b1h,threshold + distance,reproduced
+4,3,5,P1,13,b1h,threshold + distance,reproduced
+4,3,6,P1,13,b1h,threshold + distance,reproduced
+4,3,7,P1,13,b1h,threshold + distance,reproduced
+4,3,8,P1,13,b1h,threshold + distance,reproduced
+4,3,9,P1,13,b1h,threshold + distance,reproduced
+4,3,10,P1,13,b1h,threshold + distance,reproduced
+5,3,0,P2,4,b1 d1,threshold + distance,reproduced
+5,3,1,P2,8,b1 d1 b1h c1h b2h c2h,threshold + distance,reproduced
+5,3,2,P2,12,a1h d1h b2h c2h,threshold + distance,reproduced
+5,3,3,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,4,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,5,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,6,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,7,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,8,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,9,P1,13,b2h c2h,threshold + distance,reproduced
+5,3,10,P1,13,b2h c2h,threshold + distance,reproduced
+6,3,0,P2,4,c1 e1,threshold + distance,reproduced
+6,3,1,P2,8,c1 e1 c1h d1h c2h d2h,threshold + distance,reproduced
+6,3,2,P2,12,c1 b1h d1h e1h c2h,threshold + distance,reproduced
+6,3,3,P2,16,c1,threshold + distance,reproduced
+6,3,4,P1,15,b1h,threshold + distance,reproduced
+6,3,5,P1,15,b1h c2h a2v,threshold + distance,reproduced
+6,3,6,P1,15,b1h c2h a2v,threshold + distance,reproduced
+6,3,7,P1,15,b1h c2h a2v,threshold + distance,reproduced
+6,3,8,P1,15,b1h c2h a2v,threshold + distance,reproduced
+6,3,9,P1,15,b1h c2h a2v,threshold + distance,reproduced
+6,3,10,P1,15,b1h c2h a2v,threshold + distance,reproduced
+7,3,0,P2,4,c1 e1,threshold + distance,reproduced
+7,3,1,P2,8,c1 e1 c1h d1h c2h d2h,threshold + distance,reproduced
+7,3,2,P2,12,c1 e1 b1h c1h d1h e1h,threshold + distance,reproduced
+7,3,3,P2,18,c1 e1,threshold + distance,reproduced
+7,3,4,P2,20,c1 e1,threshold + distance,reproduced
+7,3,5,P2,20,c1 e1 a1h c1h d1h f1h,threshold + distance,reproduced
+7,3,6,P2,20,a1h c1h d1h f1h,threshold + distance,reproduced
+7,3,7,P2,20,a1h c1h d1h f1h,threshold + distance,reproduced
+7,3,8,P2,20,a1h c1h d1h f1h,threshold + distance,reproduced
+7,3,9,P2,20,a1h c1h d1h f1h,threshold + distance,reproduced
+7,3,10,P2,20,a1h c1h d1h f1h,threshold + distance,reproduced
+8,3,0,P2,4,d1 f1,threshold + distance,reproduced
+8,3,1,P2,8,d1 f1 d1h e1h d2h e2h,threshold + distance,reproduced
+8,3,2,P2,12,d1 f1 c1h d1h e1h f1h,threshold + distance,reproduced
+8,3,3,D,,d1,threshold + distance,reproduced
+8,3,4,P2,20,d1 f1,threshold + distance,reproduced
+8,3,5,P2,22,f1,threshold + distance,reproduced
+8,3,6,P2,22,f1,threshold + distance,reproduced
+8,3,7,P2,22,f1,threshold + distance,reproduced
+8,3,8,P2,22,f1,threshold + distance,reproduced
+8,3,9,P2,22,f1,threshold + distance,reproduced
+8,3,10,P2,22,f1,threshold + distance,reproduced
+9,3,0,P2,4,d1 f1,threshold + distance,reproduced
+9,3,1,P2,8,d1 f1 d1h e1h d2h e2h,threshold + distance,reproduced
+9,3,2,P2,12,d1 f1 c1h d1h e1h f1h,threshold + distance,reproduced
+9,3,3,P2,18,d1 f1,threshold + distance,reproduced
+9,3,4,P2,22,d1 f1,threshold + distance,reproduced
+9,3,5,P2,24,d1 f1,threshold + distance,reproduced
+9,3,6,P2,24,d1 f1,threshold + distance,reproduced
+9,3,7,P1,23,a1h h1h,threshold + distance,reproduced
+9,3,8,P1,23,a1h h1h,threshold + distance,reproduced
+9,3,9,P1,23,a1h h1h,threshold + distance,reproduced
+9,3,10,P1,23,a1h h1h,threshold + distance,reproduced
+4,4,0,P1,5,c2,threshold + distance,outside table
+4,4,1,P1,7,c2,threshold + distance,outside table
+4,4,2,P1,11,c2,threshold + distance,outside table
+4,4,3,P1,13,c2,threshold + distance,outside table
+4,4,4,P1,13,c2,threshold + distance,outside table
+4,4,5,P1,13,c2,threshold + distance,outside table
+4,4,6,P1,13,c2,threshold + distance,outside table
+4,4,7,P1,13,c2,threshold + distance,outside table
+4,4,8,P1,13,c2,threshold + distance,outside table
+4,4,9,P1,13,c2,threshold + distance,outside table
+4,4,10,P1,13,c2,threshold + distance,outside table
+8,4,10,P1,,e2,threshold,outside table
+2,5,0,P2,8,a1 b2,threshold + distance,reproduced
+2,5,1,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,2,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,3,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,4,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,5,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,6,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,7,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,8,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,9,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+2,5,10,P2,10,b2 a1v a2v a3v a4v,threshold + distance,reproduced
+3,5,0,P2,8,a1 c1 b2,threshold + distance,reproduced
+3,5,1,P2,12,a1 c1 b2 a2h b2h a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,2,P2,18,b2 a4h b4h,threshold + distance,reproduced
+3,5,3,P1,19,a3v b3v,threshold + distance,reproduced
+3,5,4,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,5,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,6,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,7,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,8,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,9,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+3,5,10,P2,22,a3h b3h a4h b4h,threshold + distance,reproduced
+4,5,0,P2,8,b1 d1 c2,threshold + distance,reproduced
+4,5,1,P2,12,b1 d1 c2 b2h c2h b3h c3h b4h c4h,threshold + distance,reproduced
+4,5,2,P2,20,b4h,threshold + distance,reproduced
+4,5,3,P2,28,b4h,threshold + distance,reproduced
+4,5,4,P1,27,c2,threshold + distance,reproduced
+4,5,5,P1,23,b4h,threshold + distance,reproduced
+4,5,6,P1,23,b4h b3v,threshold + distance,reproduced
+4,5,7,P1,23,b4h b3v,threshold + distance,reproduced
+4,5,8,P1,23,b4h b3v,threshold + distance,reproduced
+4,5,9,P1,23,b4h b3v,threshold + distance,reproduced
+4,5,10,P1,23,b4h b3v,threshold + distance,reproduced
+5,5,0,P2,8,b1 d1 c2,threshold + distance,reproduced
+5,5,1,P2,12,b1 d1 c2 b2h c2h b3h c3h b4h c4h,threshold + distance,reproduced
+5,5,2,P2,18,b1 d1 c2 b2h c2h,threshold + distance,reproduced
+5,5,3,P2,28,c2,threshold + distance,reproduced
+5,5,4,P2,38,c2,threshold + distance,reproduced
+5,5,5,P1,25,c2,threshold + distance,reproduced
+5,5,6,P1,23,c2,threshold + distance,reproduced
+5,5,7,P1,25,c2,threshold + distance,reproduced
+5,5,8,P1,25,c2,threshold + distance,reproduced
+5,5,9,P1,25,c2,threshold + distance,reproduced
+5,5,10,P1,25,c2,threshold + distance,reproduced
+6,5,10,P1,,d2 a1h d4h c3v,threshold,outside table
+7,5,10,P1,,d2 a1h f1h c4h d4h c3v d3v,threshold,outside table
+5,6,10,P1,,c2 a1h d1h b5h c5h,threshold,outside table
+6,6,0,P1,9,d2,threshold + distance + paired certificates,outside table
+6,6,1,P1,11,d2,threshold + distance + paired certificates,outside table
+6,6,2,P1,17,d2,threshold + distance + paired certificates,outside table
+6,6,3,P1,27,d2,threshold + distance + paired certificates,outside table
+6,6,4,P1,31,,threshold + paired certificates,outside table
+6,6,5,P1,,d2,threshold + win certificate,outside table
+6,6,6,P1,,d2 e1h d5h,threshold,outside table
+6,6,10,P1,,d2 a1h e1h d5h,threshold,outside table
+2,7,0,P2,12,a1 b2,threshold + distance,reproduced
+2,7,1,P2,14,b2 a1v a2v a3v a4v a5v a6v,threshold + distance,reproduced
+2,7,2,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,3,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,4,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,5,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,6,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,7,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,8,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,9,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+2,7,10,P1,15,b2 a1v a3v a4v a6v,threshold + distance,reproduced
+3,7,0,P2,12,a1 c1 b2,threshold + distance,reproduced
+3,7,1,P2,16,a1 c1 b2 a3h b3h a4h b4h a5h b5h a6h b6h,threshold + distance,reproduced
+3,7,2,P2,26,b2,threshold + distance,reproduced
+3,7,3,P2,28,a1 c1 b2 a4h b4h a5h b5h a5v b5v,threshold + distance,reproduced
+3,7,4,P2,32,b2 a5h b5h,threshold + distance,reproduced
+3,7,5,P1,27,b2,threshold + distance,reproduced
+3,7,6,P1,27,b2,threshold + distance,reproduced
+3,7,7,P1,27,b2,threshold + distance,reproduced
+3,7,8,P1,27,b2,threshold + distance,reproduced
+3,7,9,P1,27,b2,threshold + distance,reproduced
+3,7,10,P1,27,b2,threshold + distance,reproduced
+4,7,0,P2,12,b1 d1 c2,threshold + distance,reproduced
+4,7,1,P2,16,b1 d1 c2 b3h c3h b4h c4h b5h c5h b6h c6h,threshold + distance,reproduced
+4,7,2,P1,21,c2,threshold + distance,reproduced
+4,7,3,P2,32,b1 c2,threshold + distance,reproduced
+4,7,4,P1,41,b6h,threshold + distance,reproduced
+4,7,5,P1,31,c2,threshold + distance,reproduced
+4,7,6,P1,31,c2,threshold + distance,reproduced
+4,7,7,P1,31,c2,threshold + distance,blank
+4,7,8,P1,31,c2,threshold + distance,blank
+4,7,9,P1,31,c2,threshold + distance,blank
+4,7,10,P1,31,c2,threshold + distance,blank
+7,7,0,P2,12,,paired certificates,outside table
+7,7,1,P2,16,,paired certificates,outside table
+7,7,2,P2,22,,paired certificates,outside table
+7,7,3,P2,30,,paired certificates,outside table
+7,7,4,P2,42,,paired certificates,outside table
+4,8,10,P1,,c2 b6h b7h,threshold,outside table
+8,8,0,P1,13,,paired certificates,outside table
+8,8,1,P1,15,,paired certificates,outside table
+8,8,2,P1,21,,paired certificates,outside table
+8,8,3,P1,35,,paired certificates,outside table
+8,8,4,P1,45,,paired certificates,outside table
+2,9,0,P2,16,a1 b2,threshold + distance,reproduced
+2,9,1,P2,18,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,2,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,3,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,4,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,5,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,6,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,7,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,8,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,9,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+2,9,10,P2,20,b2 a1v a2v a3v a4v a5v a6v a7v a8v,threshold + distance,reproduced
+3,9,0,P2,16,a1 c1 b2,threshold + distance,reproduced
+3,9,1,P2,20,a1 c1 b2 a4h b4h a5h b5h a6h b6h a7h b7h a8h b8h,threshold + distance,reproduced
+3,9,2,P2,30,a1 c1 b2,threshold + distance,reproduced
+3,9,3,P2,36,b2,threshold + distance,reproduced
+3,9,4,P2,40,b2 a6h b6h,threshold + distance,reproduced
+3,9,5,P1,39,b2,threshold + distance,reproduced
+3,9,6,P1,35,b2,threshold + distance,reproduced
+3,9,7,P1,35,b2,threshold + distance,reproduced
+3,9,8,P1,35,b2,threshold + distance,reproduced
+3,9,9,P1,35,b2,threshold + distance,blank
+3,9,10,P1,35,b2,threshold + distance,blank
+9,9,0,P2,16,,paired certificates,outside table
+9,9,1,P2,20,,paired certificates,outside table
+9,9,2,P2,26,,paired certificates,outside table
+9,9,3,P2,36,,paired certificates,outside table
+9,9,4,P2,46,,paired certificates,outside table

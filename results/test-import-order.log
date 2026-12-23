@@ -1,0 +1,10 @@
+python3 test_import_order.py
+wide True win True buffer 0 prior records 157 sha256 38b26bca5edddc707405996a2288bf367cf587b2898c5d26e5c162f0f700deff
+wide True win True buffer 1 prior records 157 sha256 ba9e7e1682144eee0e2112ca0c5b15dce77a2cd878662f5076534305e8b170b6
+wide True win False buffer 0 prior records 1188 sha256 5ce1731d5666fe36b4034f19022baefeeb3d14e9e26c9c2322d68534da91bba4
+wide True win False buffer 1 prior records 1188 sha256 6cafa543b8ea4ed888dfb0d39875b779de86ea78f819c2ab74ac00e29d902022
+wide False win True buffer 0 prior records 272 sha256 b62ac7cc3961ba60efa4c6a7a833396f18814265fe9d5179750b79bd1520830a
+wide False win True buffer 1 prior records 272 sha256 385f10871256f59fd8ef75dad81e4a7a7005c516a13c3cfabd2804105ee3c28c
+wide False win False buffer 0 prior records 1982 sha256 03669dcb7b5cdf5654c953c9d62e32ecbebc6fba2f141dc867e343abcc61808f
+wide False win False buffer 1 prior records 1982 sha256 131f6a87a88ef1d84b1cdeb99d05375050b6210de654d455e2f73785ddf617d2
+All eight pairs of imported proofs are identical. Each source and result passed the checker.

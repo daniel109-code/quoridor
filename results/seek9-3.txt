@@ -1,0 +1,5 @@
+width=9 height=9 walls=3 target=P2
+plies=16 refuted move=e2 nodes=52527 hits=8450 race=0 walls=32727 skipped=981 pass=8/8 time=0.230
+plies=18 refuted move=e2 nodes=3359650 hits=669540 race=0 walls=2294865 skipped=5249 pass=44/44 time=0.858
+plies=20 refuted move=e2 nodes=16789338 hits=3786586 race=0 walls=10924492 skipped=118845 pass=1028/1028 time=4.164
+UNKNOWN node_limit=30000000 time=6.787

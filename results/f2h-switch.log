@@ -1,0 +1,14 @@
+recipes/center-switch replay 670 games
+POSITIONS 658/670 solved in 8669524 nodes, 600 searched, 70 reused confirmed 658 claims 651153 SHA256 c0ef8c3ef4b0b4342601d5acafeb5f4835dbc4a0a34e3ddeb28bb4caaba429e3
+Matched the original proof digest and all query results.
+Recipe recipes/center-switch 651153 claims 658 positions
+recipes/center-two replay 2 games
+POSITIONS 2/2 solved in 5647433 nodes, 2 searched, 0 reused confirmed 2 claims 197250 SHA256 08d7094473551c6697a67b7541079f93b977bd42cd058195fb91015f62ccefbf
+Matched the original proof digest and all query results.
+Recipe recipes/center-two 197250 claims 2 positions
+Start d2 d6 d3 d5 c3v c5h f2h c5 P1 choices 64 of 64 all open
+Start d2 d6 d3 d5 c3v e5h f2h c5 P1 choices 64 of 64 all open
+Additional files 2 and claims 848403
+Positions 127 expanded replies 0 evidence {'direct': 127}
+Open leaves 0
+ACCEPT P2 win by ply 60 after each opening listed.

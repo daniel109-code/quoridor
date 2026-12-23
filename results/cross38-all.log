@@ -1,0 +1,52 @@
+recipes/cross-d4v-a3h replay 1278 games
+POSITIONS 1206/1278 solved in 8980374 nodes, 661 searched, 617 reused confirmed 1206 claims 416466 SHA256 c0e60bb379518ae8354118082c46d5d6e94597ccf75cb792ab38db3bea89c464
+Matched the original proof digest and all query results.
+recipes/cross-c3v-d3h replay 1402 games
+POSITIONS 1312/1402 solved in 6922356 nodes, 876 searched, 526 reused confirmed 1312 claims 120434 SHA256 1c39b4a3108fa8a94bc876092d142307ae277d2fafd3a97074ac4fe7322595bb
+Matched the original proof digest and all query results.
+recipes/cross-d4v-reply replay 32 games
+POSITIONS 16/32 solved in 28395698 nodes, 32 searched, 0 reused confirmed 16 claims 2407213 SHA256 b2864c0acca50d42e79064afe98d6e6896e43253f1b0cf648a1bcc4da92702ec
+Matched the original proof digest and all query results.
+recipes/cross-c3v-reply replay 90 games
+POSITIONS 55/90 solved in 76381643 nodes, 90 searched, 0 reused confirmed 55 claims 14261445 SHA256 0077777db078b18c08e0dc64fa02679879a2acc29cf4734b88be46c6a5540068
+Matched the original proof digest and all query results.
+recipes/cross-d4v-more replay 40 games
+POSITIONS 40/40 solved in 12021121 nodes, 40 searched, 0 reused confirmed 40 claims 810176 SHA256 26566d33a58093c892daf5c2cc99d6f4c6d0b5ff3cc980be0104ce18a0a7c146
+Matched the original proof digest and all query results.
+Start d6h d4v c3h a2v a3h covered 57 of 57 gaps
+Start d6h d4v c3h a4h a3h covered 57 of 57 gaps
+Start d6h d4v c3h a5v a3h covered 56 of 56 gaps
+Start d6h d4v c3h a6h a3h covered 57 of 57 gaps
+Start d6h d4v c3h b1h a3h covered 56 of 56 gaps
+Start d6h d4v c3h b5h a3h covered 56 of 56 gaps
+Start d6h d4v c3h b5v a3h covered 56 of 56 gaps
+Start d6h d4v c3h b6v a3h covered 57 of 57 gaps
+Start d6h d4v c3h c4h a3h covered 57 of 57 gaps
+Start d6h d4v c3h c4v a3h covered 57 of 57 gaps
+Start d6h d4v c3h c5h a3h covered 56 of 56 gaps
+Start d6h d4v c3h d1v a3h covered 57 of 57 gaps
+Start d6h d4v c3h e1v a3h covered 57 of 57 gaps
+Start d6h d4v c3h e3v a3h covered 56 of 56 gaps
+Start d6h d4v c3h f3v a3h covered 56 of 56 gaps
+Start d6h c3v c6v a2h d3h covered 55 of 55 gaps
+Start d6h c3v c6v a2v d3h covered 54 of 54 gaps
+Start d6h c3v c6v a3h d3h covered 55 of 55 gaps
+Start d6h c3v c6v a3v d3h covered 54 of 54 gaps
+Start d6h c3v c6v a4v d3h covered 54 of 54 gaps
+Start d6h c3v c6v a5h d3h covered 55 of 55 gaps
+Start d6h c3v c6v a5v d3h covered 54 of 54 gaps
+Start d6h c3v c6v a6h d3h covered 55 of 55 gaps
+Start d6h c3v c6v b1h d3h covered 54 of 54 gaps
+Start d6h c3v c6v b2h d3h covered 54 of 54 gaps
+Start d6h c3v c6v b3h d3h covered 55 of 55 gaps
+Start d6h c3v c6v b3v d3h covered 54 of 54 gaps
+Start d6h c3v c6v b4v d3h covered 54 of 54 gaps
+Start d6h c3v c6v b5h d3h covered 54 of 54 gaps
+Start d6h c3v c6v b5v d3h covered 54 of 54 gaps
+Start d6h c3v c6v b6h d3h covered 55 of 55 gaps
+Start d6h c3v c6v b6v d3h covered 55 of 55 gaps
+Start d6h c3v c6v c2h d3h covered 55 of 55 gaps
+Start d6h c3v c6v e1h d3h covered 54 of 54 gaps
+Start d6h c3v c6v e2h d3h covered 54 of 54 gaps
+Distinct missing 0 steps {'all': 35, 'proof': 1936}
+ACCEPT P2 cannot force a win by ply 38 from every specified start. 18015734 records checked.

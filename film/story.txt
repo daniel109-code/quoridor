@@ -1,0 +1,235 @@
+@ puzzle
+You're Orange. You're racing to the bottom of this board.
+Do you step forward? Or spend your turn building a wall behind you?
+One move wins. The other gives away the win.
+Hold that thought.
+
+@ title
+This is Quoridor.
+Grant Slatton published a table of smaller versions of the game. Six answers were missing.
+I filled all six. Then I tried a board just seven squares wide.
+
+@ rules
+Green moves first, trying to reach the top. Orange heads for the bottom.
+Each turn, take one step, or put down a permanent wall across two gaps.
+Walls can't cross or overlap. Both players must always have a path to the finish.
+
+@ jump
+When you meet, you can jump straight over the other pawn.
+Block the landing, though, and suddenly you can jump sideways.
+So adding a wall can actually create a move.
+
+@ proof
+What would it take to prove Orange wins?
+For Orange, I only need one good move.
+For Green, I have to answer every legal reply. Even the ones that look ridiculous.
+And then do that again. And again.
+
+@ scale
+Standard Quoridor has nine rows, nine columns, and ten walls each.
+I counted the possible wall layouts. Even ignoring paths, at a billion layouts a second, that's nearly forty four thousand years.
+
+@ frontier
+Could I skip unreachable positions?
+I scanned row by row, combining counts whenever different patterns left the same information along the boundary.
+Checking legal histories on seven by seven eliminated about one position per million.
+
+@ flood
+Here's Grant Slatton's trick. Flood green ink down from the goal, through open gaps.
+Does it reach Green? Try orange ink the other way.
+Save each answer as a bit. Now testing a wall can take two quick lookups.
+
+@ mirror
+He also reused positions, flipped mirror images, tried promising moves first, and searched to increasing depths.
+I wrote separate programs, starting with another established idea. Work backwards.
+
+@ back
+Imagine just two walls. Start with both already placed.
+Mark positions where Green can win immediately.
+Then mark positions where every Orange move hands Green one of those wins. Repeat until nothing changes.
+
+@ layers
+Now lift one wall. Wherever somebody puts it, the answer's in that completed layer.
+Repeat back to the empty board.
+My first program also counted turns, with winners rushing and losers stalling.
+
+@ cut
+My second program exploited a simple fact. If I can win with six walls, I can ignore a seventh.
+On three by nine, against ten walls, Green loses with five and wins with six.
+
+@ boundary
+So when dividing a fixed supply, I recorded where Green starts winning, and where Green stops losing. That preserves draws.
+Adding walls to both sides is different. On five by five, that flips the winner.
+
+@ storage
+Six by six, ten walls each. Over forty five trillion positions in the calculation.
+At a byte apiece, forty five terabytes. I had thirty two gigabytes of disk.
+
+@ pack
+I grouped layouts by walls, worked in batches, and recycled finished blocks.
+Snaking through neighboring squares squeezed repeated answers into short runs.
+Different cores handled separate blocks. One instruction updated many answers. Checkpoints saved our place.
+
+@ table
+Both programs agreed on every opening move in Slatton's table.
+Green wins all six blanks. Thirty one turns on four by seven. Thirty five on three by nine.
+Those last two wins were already known elsewhere.
+
+@ six
+On six by six with ten walls each, just four starts win. Walk forward, or play one of these walls.
+Across all sizes, I settled two hundred and twenty six starting games.
+
+@ reason
+For bigger boards, I changed the question. What does a winning plan actually depend on?
+Only two walls can block this step.
+Can I ignore distant walls for the whole plan?
+
+@ lists
+I gave each proof two lists. Walls that must exist, say, to force a sideways jump.
+And walls that must be absent, to protect a path.
+I combined requirements across every reply, then tested which requirements I could drop.
+
+@ reuse
+One proof could now cover many boards, even several enemy pawn locations, if supplies and timing allowed.
+I reused intact shortest paths too. Closing doors can't shorten a walk.
+
+@ bits
+Seven by seven has seventy two possible walls. One bit per wall.
+I compared eight lists at once, checking the last eight bits only for survivors.
+
+@ hidden
+Suppose Green has sixty wall choices.
+Charge Green one wall and one turn. Leave the location blank, and find a response.
+If fifty placements satisfy the proof, only ten need more work.
+
+@ detour
+I could leave several walls unnamed, splitting off exceptions as needed.
+For instance, with one unknown wall and two detours, only placements cutting both can destroy both options.
+
+@ swap
+I also swapped moves. Watch these walls go down in opposite orders around one step.
+Identical positions. One answer covers both.
+But slide this wall over, and reversing the order blocks the step. Always check.
+
+@ distance
+Could I settle races by counting steps? That gave over twenty thousand wrong answers in one sample.
+Green needs eight steps. Orange needs five.
+Green wins. Only this sideways jump works.
+
+@ contact
+I calculated where pawns could meet, force jumps, or overshoot bends, sharing work wherever shortest paths merged.
+With no walls left, this decided almost ninety eight percent of the sample. Every verdict matched complete analysis.
+
+@ race
+I proved that once your opponent runs out of walls, a three step lead guarantees victory if you move next.
+If they move first, four steps suffice. Neither margin can shrink safely.
+
+@ shuttle
+Color the board like a chessboard.
+After a jump, the defender steps into the square you just left.
+Now your colors match. After two ordinary steps, they still match. No neighboring pawns, no second jump.
+
+@ reserve
+The defender shuttles. Placing a wall or doubling back costs the turn you saved.
+That limits forced savings to one turn.
+With two defending walls left on nine by nine, even that requires an immediate, useful jump.
+
+@ corridor
+Even ten walls can't stop this runner.
+Plugging the gap traps Green. Illegal.
+Blocking the finish would cross another wall.
+I could certify protected routes like this one. Three steps, whatever Orange does.
+
+@ proxy
+I even removed Orange, leaving just the power to build walls.
+That simplified the race. But skipping the check for pawn contact gave over seven thousand false claims.
+
+@ fence
+Other tricks helped pick moves.
+Orange has three steps left. One horizontal wall turns three into twelve.
+Rewind. Build vertically first. Now the dangerous wall would cross ours.
+Three steps again.
+
+@ tactics
+I remembered walls that broke a plan and tried preventing them earlier.
+I tested setups for a stronger second block.
+Sometimes I saved the wall, stepped sideways, or raced instead.
+
+@ votes
+I let similar positions vote. A distant change mattered less than one across a shortest path.
+Voting cut one search from fifty six million visits to forty two million.
+Votes guide guesses. They can't prove wins.
+
+@ trials
+I held one pawn still to scout promising obstacles.
+Then, in the real game, I tried eight replies, then seventeen. The finalists faced every reply.
+Related searches shared answers and saved useful suggestions.
+
+@ chain
+One tiny suggestion changed everything here. Extend this barrier.
+The shortest route stays just as short, but Orange loses an escape.
+On this branch, visits fell from ninety million to under three million.
+
+@ failures
+Some tricks backfired. Trying previously successful walls first roughly doubled the work in one test.
+Ranking answers by potential reuse saved visits, but took longer.
+
+@ numbers
+I also tried a standard trick. Tackle the branch that seems to need the fewest answers.
+Both versions took more visits in all five tests.
+
+@ check
+How do you trust these shortcuts?
+I built a separate checker to reconstruct moves and verify every required reply.
+I streamed compact proofs, recycled storage, and delayed sending records so abandoned branches could disappear.
+
+@ trim
+In our opening puzzle, nearly five million records became just over two million.
+So, which move wins?
+The wall behind Orange. It closes two approaches to Green's goal.
+I verified victory by turn sixty against all sixty nine replies.
+
+@ reveal
+Step forward instead, and Green has seventy three choices.
+Seventy two lose. The jump saves a draw.
+Watch these four moves repeat.
+
+@ loop
+A loop alone proves nothing. What if somebody breaks out?
+My checker required real moves back to the same position, with every exit covered.
+I verified both players could avoid losing forever. That's a draw here.
+
+@ exact
+From the start, with four walls each, Orange wins in exactly forty two turns.
+One proof guarantees forty two. Another shows Green can resist through forty.
+Orange only moves on even turns. Nothing in between.
+
+@ late
+Add a fifth wall each. Suppose Green walks five times before placing one.
+Over twenty two thousand histories collapsed into five hundred and forty positions. Orange could finish immediately in all but fifteen.
+Then I allowed earlier walls.
+
+@ hard
+Here, Orange could win by sixty against sixty of sixty one replies.
+The last was this little sidestep.
+I switched sides. Green can hold through sixty two. Orange can force sixty four.
+No faster computer could make sixty true.
+
+@ draft
+From the start, I directly checked Orange wins by sixty against forty eight of seventy five openings.
+A draft reached seventy two with a later deadline. Its combined check never finished.
+Three starts led to this same unresolved puzzle, allowing for reflection.
+
+@ open
+Who wins seven by seven with five walls each? Still open.
+I ruled out guaranteed wins through turn forty nine for Green, and fifty two for Orange.
+On standard nine by nine, the limits were forty one and forty four. All three outcomes remain possible.
+
+@ horizon
+Could a forced win take forever? No. In the fastest forced win, repeating a position would waste turns.
+I refined an earlier count. If the same winning wall could have worked sooner, skip those turns too.
+
+@ close
+The most useful question was simple. What would have to change to break this plan?
+Sometimes, answering that let one proof cover thousands of games.
+And sometimes, one little step was enough to break the whole thing.

@@ -1,0 +1,10 @@
+recipes/pivot-ten replay 132 games
+POSITIONS 120/132 solved in 15140806 nodes, 131 searched, 1 reused confirmed 120 claims 1323300 SHA256 539ffb79de077430d4d9181ac97beef18348474aa2a4cbe369ca1b8c9dffaf3f
+Matched the original proof digest and all query results.
+recipes/pivot-ten-late replay 12 games
+POSITIONS 12/12 solved in 24914338 nodes, 12 searched, 0 reused confirmed 12 claims 3296346 SHA256 f5dea1c2bf8d6c311e0680aac0cc85818a0739c3d5e7016e33121515a27e5eed
+Matched the original proof digest and all query results.
+certificates/7-7-5-noloss.pivot-e4-2.live.qb 2 524658 checked. SHA256 78dcb8490e2243f5a018984d6278b19062992401e6ef08b2144f1b448f3efae9
+ACCEPT after d2 d6 d3 d5 b2h c5h e3 e5 P1 wins by ply 63 via d2h against all 65 legal replies.
+After e4 P1 wins by ply 63 against 67 of 68 replies. After e3 P1 avoids defeat via d2h.
+5144304 checked claims

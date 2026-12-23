@@ -1,0 +1,13 @@
+PASS 3x3 cap=2 total=2, 20 compatible pairs
+PASS 3x3 cap=2 total=3, 20 compatible pairs
+PASS 3x3 cap=3 total=4, 20 compatible pairs
+PASS 3x3 cap=3 total=6, 20 compatible pairs
+PASS 4x3 cap=2 total=3, 53 compatible pairs
+PASS 3x4 cap=2 total=4, 53 compatible pairs
+PASS 4x4 cap=2 total=2, 132 compatible pairs
+PASS 4x4 cap=2 total=3, 132 compatible pairs
+PASS 5x4 cap=3 total=4, 247 compatible pairs
+PASS 4x5 cap=4 total=4, 247 compatible pairs
+PASS 5x5 cap=3 total=4, 456 compatible pairs
+PASS 6x6 cap=10 total=3, 1160 compatible pairs
+108 dump and restart calls. 487,696 one-wall positions. 301,204 two-wall positions from 17 full games. 72 malformed files rejected.

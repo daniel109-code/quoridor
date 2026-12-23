@@ -1,0 +1,10 @@
+layer  9 layouts    337282 bytes     33258398 rounds      1703613 elapsed 12.276s
+layer  8 layouts    329829 bytes     58071165 rounds      2083568 elapsed 51.272s
+layer  7 layouts    229838 bytes     63705856 rounds      1726834 elapsed 91.383s
+layer  6 layouts    115443 bytes     44158513 rounds       922176 elapsed 113.987s
+layer  5 layouts     41812 bytes     19683458 rounds       315796 elapsed 118.849s
+layer  4 layouts     10813 bytes      5736860 rounds        71138 elapsed 121.091s
+layer  3 layouts      1938 bytes      1089896 rounds        10763 elapsed 121.603s
+layer  2 layouts       233 bytes       133824 rounds         1121 elapsed 121.669s
+layer  1 layouts        16 bytes         9216 rounds           74 elapsed 121.670s
+layer  0 layouts         1 bytes          576 rounds            6 elapsed 121.670s

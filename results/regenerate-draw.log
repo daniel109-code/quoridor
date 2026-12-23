@@ -1,0 +1,68 @@
+width=7 height=7 walls=5 target=P1
+look ahead 0/0
+plies=170 refuted move=e5h t=-200 spend=4 nodes=716619 hits=114392 reuse=204970 simplified=62 race=36089 walls=188029 skipped=2302528 pass=39350/39389 time=6.650
+similar 2977 records 32 requests 25 attempts 6 successful
+shift 53850/57777 pairs 0 failed 0
+shared wall replies 177112
+shared wall covers 210604/84489 in 27960
+advice 2845 retried 0
+removed route blockers 188251 redundant step blockers 10486
+new routes 16291 terminal bypass 16291
+color delays 0 plus 0 guarded
+shared routes 197385 computed 164766 bypass 189857 prechecked 1165 cpu 1.4355
+shuttles 0/0 common walls 2871/7109 covered 152415
+shared pawn replies 101293
+tape claims 279115 live slots 200345
+protected 0/1165
+7-7-5-draw.c5h-1 raw proof reproduced 3ce3d227ad3c634519baf535f7b953102057b2df3a7d4edb8c399a1bea98083c
+width=7 height=7 walls=5 target=P1
+look ahead 0/0
+plies=170 refuted move=b5h t=-200 spend=4 nodes=1523242 hits=257519 reuse=392336 simplified=257 race=54444 walls=278164 skipped=7981375 pass=129413/129450 time=7.923
+similar 3812 records 73 requests 44 attempts 19 successful
+shift 76736/109085 pairs 0 failed 0
+shared wall replies 225888
+shared wall covers 822295/225686 in 115225
+advice 5065 retried 0
+removed route blockers 278408 redundant step blockers 14023
+new routes 25079 terminal bypass 25079
+color delays 0 plus 0 guarded
+shared routes 364963 computed 358640 bypass 274228 prechecked 1476 cpu 1.5288
+shuttles 0/0 common walls 4612/10762 covered 245391
+shared pawn replies 143371
+tape claims 669215 live slots 232408
+protected 0/1476
+7-7-5-draw.d5h-1 raw proof reproduced fa2ea6155b2a342e4c4d629907fd59bf9cd7aa39ab36776531d7f1d2d4782df4
+width=7 height=7 walls=5 target=P2
+look ahead 0/0
+plies=169 refuted move=- t=-200 spend=4 nodes=964950 hits=158722 reuse=266960 simplified=35 race=47094 walls=225974 skipped=2458906 pass=40792/40821 time=7.421
+similar 619 records 42 requests 30 attempts 12 successful
+shift 62196/66776 pairs 0 failed 0
+shared wall replies 144546
+shared wall covers 178940/71552 in 26830
+advice 2598 retried 0
+removed route blockers 257387 redundant step blockers 12683
+new routes 21394 terminal bypass 21394
+color delays 0 plus 0 guarded
+shared routes 261591 computed 244042 bypass 229514 prechecked 82 cpu 1.4108
+shuttles 0/0 common walls 3794/10148 covered 195419
+shared pawn replies 137001
+tape claims 353334 live slots 251867
+protected 0/82
+7-7-5-draw.c5h-2 raw proof reproduced 0340a9e64f1c902e98a41dae216157d9a0a658dc51c77ff7f33a7bf736d71fa7
+width=7 height=7 walls=5 target=P2
+look ahead 0/0
+plies=169 refuted move=- t=-200 spend=4 nodes=1210766 hits=194320 reuse=345822 simplified=149 race=58489 walls=284923 skipped=3352259 pass=55878/55918 time=9.445
+similar 1155 records 54 requests 37 attempts 10 successful
+shift 74572/81683 pairs 0 failed 0
+shared wall replies 181490
+shared wall covers 261546/104113 in 36119
+advice 4066 retried 0
+removed route blockers 319656 redundant step blockers 15474
+new routes 26201 terminal bypass 26201
+color delays 0 plus 0 guarded
+shared routes 322342 computed 302816 bypass 285772 prechecked 92 cpu 1.7903
+shuttles 0/0 common walls 4329/12938 covered 224234
+shared pawn replies 166895
+tape claims 446505 live slots 290822
+protected 7/92
+7-7-5-draw.d5h-2 raw proof reproduced cf43b75a8f01d9102febd7e2b6f266214c88ae5cab1f943688448d3f4761ebee

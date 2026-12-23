@@ -1,0 +1,42 @@
+recipes/center-cross replay 2489 games
+POSITIONS 2192/2489 solved in 277124037 nodes, 2197 searched, 292 reused confirmed 2192 claims 50791358 SHA256 92675d75e0e3c13feb42f76210f07e92f6e69e4b5893a51c7322e90e7d45fae6
+Matched the original proof digest and all query results.
+Recipe recipes/center-cross 50791358 claims 2192 positions
+recipes/center-diagonal replay 898 games
+POSITIONS 787/898 solved in 134423737 nodes, 875 searched, 23 reused confirmed 787 claims 20921318 SHA256 c963ec7a96c35d16523696f5de816a87a98e4fbab42f80cf851eb6980d8ec7d9
+Matched the original proof digest and all query results.
+Recipe recipes/center-diagonal 20921318 claims 787 positions
+recipes/center-diagonal-late replay 18 games
+POSITIONS 15/18 solved in 66094433 nodes, 17 searched, 1 reused confirmed 15 claims 7458196 SHA256 ba42281a2b2f2a8a286c1e7f095612924e414a22e9dda243893027038cfed1c3
+Matched the original proof digest and all query results.
+Recipe recipes/center-diagonal-late 7458196 claims 15 positions
+recipes/center-jump replay 15 games
+POSITIONS 8/15 solved in 154447980 nodes, 13 searched, 2 reused confirmed 8 claims 22243507 SHA256 b4a5eefb57df405f89272505083f879b24a8d29e88fcd4f9d5ba1142b9808396
+Matched the original proof digest and all query results.
+Recipe recipes/center-jump 22243507 claims 8 positions
+recipes/center-late replay 1459 games
+POSITIONS 1400/1459 solved in 67923074 nodes, 1014 searched, 445 reused confirmed 1400 claims 11263557 SHA256 e467f597428b0e7b1ab7a4ef4d5b1cc3c9d0a6bf9e04d2cbbebc01dddf459889
+Matched the original proof digest and all query results.
+Recipe recipes/center-late 11263557 claims 1400 positions
+recipes/center-pivot replay 329 games
+POSITIONS 267/329 solved in 204219933 nodes, 329 searched, 0 reused confirmed 267 claims 32924608 SHA256 2a7e50fcfb93931793972ef126b7a9ff35978402736f6bd04dcbb2b549feca5f
+Matched the original proof digest and all query results.
+Recipe recipes/center-pivot 32924608 claims 267 positions
+recipes/center-switch replay 670 games
+POSITIONS 658/670 solved in 8669524 nodes, 600 searched, 70 reused confirmed 658 claims 651153 SHA256 c0ef8c3ef4b0b4342601d5acafeb5f4835dbc4a0a34e3ddeb28bb4caaba429e3
+Matched the original proof digest and all query results.
+Recipe recipes/center-switch 651153 claims 658 positions
+recipes/jump-entries replay 126 games
+POSITIONS 125/126 solved in 6113423 nodes, 26 searched, 100 reused confirmed 125 claims 345512 SHA256 98ea4d518e8c8974d52c470d969445bac1913c42ed04ecead4ec94f058c87dd7
+Matched the original proof digest and all query results.
+Recipe recipes/jump-entries 345512 claims 125 positions
+recipes/jump-last replay 1 games
+POSITIONS 1/1 solved in 11855273 nodes, 1 searched, 0 reused confirmed 1 claims 297718 SHA256 9eb723e0d15ffb1ca62c8d033fa8d8b74a9512c6fb5d7db63bb91036852b1cd7
+Matched the original proof digest and all query results.
+Recipe recipes/jump-last 297718 claims 1 positions
+recipes/wall-pivot replay 20 games
+POSITIONS 6/20 solved in 133828565 nodes, 20 searched, 0 reused confirmed 6 claims 26489926 SHA256 f3274101592db77a35b81ce70d8382717b9a9e7030e2c829cabf1bd3f97af41b
+Matched the original proof digest and all query results.
+Recipe recipes/wall-pivot 26489926 claims 6 positions
+Additional streams 10 claims 173386853
+All streams verified. 10 files, 173386853 claims.

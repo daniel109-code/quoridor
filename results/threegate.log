@@ -1,0 +1,9 @@
+a1 {'first': 72, 'later first': 130, 'quiet pair': 4250, 'third cut': 7986, 'pair': 256, 'critical first': 6, 'forced set': 128, 'unique pairs': 256, 'unique contacts': 0, 'unique triples': 4117, 'unproved triples': 0}
+b2 {'first': 72, 'later first': 256, 'quiet pair': 4254, 'third cut': 7996, 'pair': 256, 'critical first': 6, 'forced set': 128, 'unique pairs': 256, 'unique contacts': 0, 'unique triples': 4122, 'unproved triples': 0}
+c1 {'first': 72, 'later first': 195, 'quiet pair': 4256, 'third cut': 7996, 'pair': 256, 'critical first': 6, 'forced set': 128, 'unique pairs': 256, 'unique contacts': 0, 'unique triples': 4122, 'unproved triples': 0}
+c3 {'first': 72, 'later first': 194, 'pawn': 64, 'quiet pair': 4256, 'third cut': 8000, 'pair': 256, 'critical first': 6, 'goal': 2, 'forced set': 128, 'unique pairs': 256, 'unique contacts': 64, 'unique triples': 4124, 'unproved triples': 0}
+d2 {'first': 36, 'later first': 97, 'pawn': 33, 'goal': 2128, 'pair': 128, 'critical first': 3, 'forced set': 0, 'unique pairs': 128, 'unique contacts': 33, 'unique triples': 0, 'unproved triples': 0}
+Totals {'first': 324, 'later first': 872, 'quiet pair': 17016, 'third cut': 31978, 'pair': 1152, 'critical first': 27, 'forced set': 512, 'unique pairs': 1152, 'unique contacts': 97, 'unique triples': 16485, 'unproved triples': 0, 'pawn': 97, 'goal': 2130}
+Direct obligations by ply {9: 1247, 7: 27}
+The forced set counts sufficient P1 turns after d2, chosen greedily. They can replace the individual third-cut checks.
+This is a reduction. Remaining obligations, including any forced d2 replies used, still require proofs.

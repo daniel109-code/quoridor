@@ -1,0 +1,11 @@
+AUDIT 7x7 stock=10 target=P1 turns=15 sign=-1 total=72 prefix=96,174,
+COVER 138 records=290523 remaining=71 reply=8
+COVER 3 records=522272 remaining=70 reply=1
+COVER 4 records=585358 remaining=69 reply=8
+COVER 9 records=612664 remaining=68 reply=2
+COVER 10 records=895957 remaining=67 reply=2
+COVER 15 records=929167 remaining=66 reply=2
+COVER 16 records=1242118 remaining=65 reply=2
+COVER 21 records=1371073 remaining=64 reply=2
+COVER 22 records=1655779 remaining=63 reply=2
+REJECT claim 6746382: truncated binary record

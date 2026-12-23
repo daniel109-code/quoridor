@@ -1,0 +1,5 @@
+direct 1294576 nodes. No claim.
+side 68852 nodes. ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=14 NO_WIN_WITHIN_BOUND records=24711 line=96,3,74
+setup 74852 nodes. ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=14 NO_WIN_WITHIN_BOUND records=18916 line=96,3,74
+side 698703 nodes. ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=256770 line=96
+setup 628599 nodes. ACCEPT_BRANCH 7x7 stock=10 target=P1 turns_left=15 NO_WIN_WITHIN_BOUND records=206437 line=96

@@ -1,0 +1,44 @@
+Restriction on P1. Only pawn moves through ply 8
+Before the first wall 30 P1 positions up to reflection and 106 pawn decisions
+Histories with only pawn moves 1217 P2 wins by ply 12 {8: 1, 10: 128, 12: 1088}
+Histories ending at the first wall 31608 grouped by ply {9: 8856, 11: 22752}
+Distinct positions at the first wall 1080 immediate P2 wins 665 other cases 415
+first-01-00-a1.qb.zst checked 69544 claims, additional cases 2
+first-01-01-a3.qb.zst checked 143610 claims, additional cases 2
+first-01-02-b2.qb.zst checked 125558 claims, additional cases 2
+first-01-03-c1.qb.zst checked 41525 claims, additional cases 2
+first-01-04-b4.qb.zst checked 109613 claims, additional cases 1
+first-01-05-c3.qb.zst checked 433544 claims, additional cases 2
+first-01-08-a2.qb.zst checked 587554 claims, additional cases 69
+first-01-09-b1.qb.zst checked 775069 claims, additional cases 70
+first-01-10-b3.qb.zst checked 1666893 claims, additional cases 67
+first-01-11-c2.qb.zst checked 1569331 claims, additional cases 71
+first-01-12-d1.qb.zst checked 148329 claims, additional cases 36
+first-01-13-c4.qb.zst checked 1570799 claims, additional cases 63
+first-01-14-d3.qb.zst checked 198061 claims, additional cases 1
+first-02-00-b4.qb.zst checked 577476 claims, additional cases 1
+first-02-01-c5.qb.zst checked 838686 claims, additional cases 2
+first-02-02-d4.qb.zst checked 1229750 claims, additional cases 1
+first-03-00-a2.qb.zst checked 3160286 claims, additional cases 1
+first-03-01-b1.qb.zst checked 2052345 claims, additional cases 1
+first-03-02-b3.qb.zst checked 430325 claims, additional cases 0
+first-03-03-c2.qb.zst checked 3357308 claims, additional cases 0
+first-03-04-d1.qb.zst checked 373355 claims, additional cases 0
+first-04-00-a2.qb.zst checked 1466886 claims, additional cases 1
+first-04-01-b1.qb.zst checked 1305308 claims, additional cases 1
+first-05-00-c4.qb.zst checked 3479763 claims, additional cases 2
+first-05-01-d5.qb.zst checked 766025 claims, additional cases 1
+first-06-00-b3.qb.zst checked 4155746 claims, additional cases 1
+first-07-00-b3.qb.zst checked 2001162 claims, additional cases 1
+7-7-5-54.c3-c4-d3.part.qb.zst checked 28113923 claims, additional cases 3
+7-7-5-60.b3-final.live.qb.zst checked 4872074 claims, additional cases 1
+7-7-5-60.c4-final.live.qb.zst checked 4756238 claims, additional cases 1
+Wall-order reduction 8 extra positions, 565 immediate wins and 12 exchanges
+Ply 9 covered 539 of 540 open 1
+Ply 11 covered 540 of 540 open 0
+Incomplete opening plan. 1 distinct first-wall positions still need proof.
+Checked after eight plies, remaining distinct histories 1 1080 positions of which 1079 covered.
+Remaining board Position(pawns=('c2', 'd3'), stock=(4, 5), who=1, walls=('c2h',))
+Additional verified branch c1 d6 b1 d5 b2 d4 c2 d3 c2h e3 records 1419664
+All 1080 positions checked, first wall histories 8856 + 22752 , no-wall finishes 1217
+P2 wins by ply 60 if P1 moves only the pawn on their first four turns.

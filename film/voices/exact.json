@@ -1,0 +1,20 @@
+[
+  {
+    "text": "From the start, with four walls each, Orange wins in exactly forty two turns.",
+    "phonemes": "fɹʌmðə stˈɑːɹt, wɪð fˈɔːɹ wˈɔːlz ˈiːʧ, ˈɔɹɪnʤ wˈɪnz ɪn ɛɡzˈæktli fˈɔːɹɾi tˈuː tˈɜːnz.",
+    "path": "voices/dccc606020c1cf46.wav",
+    "dt": 4.975
+  },
+  {
+    "text": "One proof guarantees forty two. Another shows Green can resist through forty.",
+    "phonemes": "wˈʌn pɹˈuːf ɡˌæɹəntˈiːz fˈɔːɹɾi tˈuː. ənˈʌðəɹ ʃˈoʊz ɡɹˈiːn kæn ɹᵻzˈɪst θɹuː fˈɔːɹɾi.",
+    "path": "voices/b26b122f1f38d89d.wav",
+    "dt": 4.585
+  },
+  {
+    "text": "Orange only moves on even turns. Nothing in between.",
+    "phonemes": "ˈɔɹɪnʤ ˈoʊnli mˈuːvz ˌɔn ˈiːvən tˈɜːnz. nˈʌθɪŋ ɪn bᵻtwˈiːn.",
+    "path": "voices/132c8d2300f10f97.wav",
+    "dt": 3.485
+  }
+]

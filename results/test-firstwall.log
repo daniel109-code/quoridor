@@ -1,0 +1,22 @@
+ACCEPT_BRANCH 6x6 stock=5 target=P1 turns_left=6 NO_WIN_WITHIN_BOUND records=4107 line=137,155,143,149,155,22
+Regenerated 6-6-5-17.wall
+ACCEPT_BRANCH 6x6 stock=5 target=P1 turns_left=7 WIN records=30559 line=137,155,143,149,155,22
+Regenerated 6-6-5-19.wall
+PASS exact 13-ply continuation after 6 specified plies and mismatched-pair rejection
+3x3/1 ban=0 reachable 2856 compared 1118 opening positions
+3x3/1 ban=1 reachable 2103 compared 592 opening positions
+3x3/1 ban=2 reachable 2103 compared 592 opening positions
+3x3/2 ban=0 reachable 6218 compared 1118 opening positions
+3x3/2 ban=1 reachable 4142 compared 592 opening positions
+3x3/2 ban=2 reachable 4142 compared 592 opening positions
+4x3/1 ban=0 reachable 11976 compared 2996 opening positions
+4x3/1 ban=1 reachable 9908 compared 1558 opening positions
+4x3/1 ban=2 reachable 9908 compared 1558 opening positions
+4x4/1 ban=0 reachable 56900 compared 10064 opening positions
+4x4/1 ban=1 reachable 50514 compared 5168 opening positions
+4x4/1 ban=2 reachable 50514 compared 5168 opening positions
+5x5/1 ban=0 reachable 489540 compared 50050 opening positions
+5x5/1 ban=1 reachable 459068 compared 25410 opening positions
+5x5/1 ban=2 reachable 459068 compared 25410 opening positions
+6x6/1 ban=0 reachable 2618020 compared 176952 opening positions
+PASS first-wall rules on 4236980 reachable states and 308938 initial-phase comparisons

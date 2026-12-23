@@ -1,0 +1,3 @@
+layer  2 layouts       236 bytes        76176 rounds          942 elapsed 0.008s
+layer  1 layouts        16 bytes         5184 rounds           58 elapsed 0.008s
+layer  0 layouts         1 bytes          324 rounds            3 elapsed 0.008s

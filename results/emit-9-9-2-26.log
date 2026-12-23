@@ -1,0 +1,3 @@
+width=9 height=9 walls=2 target=P2
+plies=24 refuted move=e2 t=-12 spend=2 nodes=135959 hits=36533 reuse=32484 simplified=2218 race=3003 walls=26191 skipped=340616 pass=2882/2882 time=0.158
+plies=26 PROVEN move=- t=13 spend=2 nodes=280981 hits=48322 reuse=119534 simplified=2403 race=9373 walls=95347 skipped=1266531 pass=10708/10711 time=0.248

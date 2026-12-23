@@ -1,0 +1,15 @@
+{
+  "answers": 1,
+  "bits": 19,
+  "cycles": true,
+  "defer_mib": 192,
+  "fence": 13,
+  "limit": 16500000,
+  "records": 1247928,
+  "result": "POSITIONS 1/1 solved in 3911858 nodes, 1 searched, 0 reused",
+  "sha256": "938d24f10ecbb29f6f3ae7ae7b72f1c5af87f455ed0739a5edd2a302f3723ef9",
+  "sign": -1,
+  "slots": 48,
+  "target": 54,
+  "used_bytes": 205604
+}

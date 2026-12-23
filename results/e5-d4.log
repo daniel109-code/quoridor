@@ -1,0 +1,2 @@
+After d2 d6 d3 d5 c2h e5 d4 72 continuations checked. {'d5': 66, 'd3h': 2, 'd6': 1, 'e4': 1, 'c4': 1, 'e2h': 1}
+Exceptions to d5 [('c5h', 'd3h'), ('e5h', 'd3h'), ('c4h', 'e4'), ('d4h', 'c4'), ('d4v', 'e2h'), ('d5', 'd6')]

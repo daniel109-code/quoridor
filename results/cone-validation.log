@@ -1,0 +1,61 @@
+3-3-10: all 11 openings agree, root P2
+3-5-4: all 19 openings agree, root P2
+3-9-10: all 35 openings agree, root P1
+3-9-9: all 35 openings agree, root P1
+4-3-3: all 15 openings agree, root P1
+4-4-10: all 21 openings agree, root P1
+4-7-10: all 39 openings agree, root P1
+4-7-7: all 39 openings agree, root P1
+4-7-8: all 39 openings agree, root P1
+4-7-9: all 39 openings agree, root P1
+5-5-10: all 35 openings agree, root P1
+5-5-5: all 35 openings agree, root P1
+8-3-3: all 31 openings agree, root D
+build/auditcone checked 32 queries on 28 nonterminal positions, zone hits 0 broad checks 39
+2x3/0: 40 reachable positions, all 2 openings agree, P2 4
+build/auditcone checked 154 queries on 136 nonterminal positions, zone hits 16 broad checks 351
+2x3/1: 196 reachable positions, all 4 openings agree, P1 3
+build/auditcone checked 154 queries on 136 nonterminal positions, zone hits 23 broad checks 352
+2x3/2: 196 reachable positions, all 4 openings agree, P1 3
+build/auditcone checked 148 queries on 116 nonterminal positions, zone hits 1 broad checks 321
+2x5/0: 144 reachable positions, all 2 openings agree, P2 8
+build/auditcone checked 1962 queries on 1560 nonterminal positions, zone hits 840 broad checks 15408
+2x5/1: 2024 reachable positions, all 6 openings agree, P2 10
+build/auditcone checked 3226 queries on 2616 nonterminal positions, zone hits 1425 broad checks 28664
+2x5/2: 3536 reachable positions, all 6 openings agree, P2 10
+build/auditcone checked 3362 queries on 2752 nonterminal positions, zone hits 1650 broad checks 31259
+2x5/3: 3792 reachable positions, all 6 openings agree, P2 10
+build/auditcone checked 75 queries on 66 nonterminal positions, zone hits 0 broad checks 155
+3x3/0: 96 reachable positions, all 3 openings agree, P2 4
+build/auditcone checked 2509 queries on 2078 nonterminal positions, zone hits 770 broad checks 17386
+3x3/1: 2856 reachable positions, all 11 openings agree, P2 8
+build/auditcone checked 5434 queries on 4500 nonterminal positions, zone hits 1925 broad checks 37834
+3x3/2: 6218 reachable positions, all 11 openings agree, P2 12
+build/auditcone checked 5998 queries on 4988 nonterminal positions, zone hits 2660 broad checks 42060
+3x3/3: 6942 reachable positions, all 11 openings agree, P2 12
+build/auditcone checked 6002 queries on 4992 nonterminal positions, zone hits 2962 broad checks 42127
+3x3/4: 6950 reachable positions, all 11 openings agree, P2 12
+build/auditcone checked 136 queries on 120 nonterminal positions, zone hits 0 broad checks 424
+4x3/0: 176 reachable positions, all 3 openings agree, P2 4
+build/auditcone checked 10324 queries on 8628 nonterminal positions, zone hits 3301 broad checks 135741
+4x3/1: 11976 reachable positions, all 15 openings agree, P2 8
+build/auditcone checked 47832 queries on 39540 nonterminal positions, zone hits 20823 broad checks 810728
+4x3/2: 54620 reachable positions, all 15 openings agree, P2 10
+build/auditcone checked 183 queries on 150 nonterminal positions, zone hits 2 broad checks 552
+3x4/0: 198 reachable positions, all 3 openings agree, P1 5
+build/auditcone checked 14203 queries on 11148 nonterminal positions, zone hits 6573 broad checks 175636
+3x4/1: 14136 reachable positions, all 15 openings agree, P1 7
+build/auditcone checked 65182 queries on 50530 nonterminal positions, zone hits 37762 broad checks 959338
+3x4/2: 64014 reachable positions, all 15 openings agree, P1 13
+build/auditcone checked 345 queries on 270 nonterminal positions, zone hits 8 broad checks 1386
+3x5/0: 336 reachable positions, all 3 openings agree, P2 8
+build/auditcone checked 46974 queries on 35706 nonterminal positions, zone hits 26268 broad checks 810887
+3x5/1: 43244 reachable positions, all 19 openings agree, P2 12
+build/auditcone checked 332 queries on 272 nonterminal positions, zone hits 2 broad checks 1499
+4x4/0: 360 reachable positions, all 3 openings agree, P1 5
+build/auditcone checked 56122 queries on 44440 nonterminal positions, zone hits 27871 broad checks 1159064
+4x4/1: 56900 reachable positions, all 21 openings agree, P1 7
+build/auditcone checked 985 queries on 770 nonterminal positions, zone hits 15 broad checks 7888
+5x5/0: 960 reachable positions, all 3 openings agree, P2 8
+build/auditcone checked 520984 queries on 399914 nonterminal positions, zone hits 313868 broad checks 19882526
+5x5/1: 489540 reachable positions, all 35 openings agree, P2 12

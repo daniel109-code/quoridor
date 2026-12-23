@@ -1,0 +1,10 @@
+g++ -std=c++20 -O3 -march=native -Wall safewall.cpp -o build/safewall
+build/safewall
+3x3 all layouts 47 geometric candidates 104 guaranteed extension to 1 smallest with no component-preserving wall 2
+3x5 all layouts 1880 geometric candidates 8108 guaranteed extension to 3 smallest with no component-preserving wall 3
+4x4 all layouts 4715 geometric candidates 22974 guaranteed extension to 3 smallest with no component-preserving wall 3
+4x5 all layouts 70944 geometric candidates 453850 guaranteed extension to 4 smallest with no component-preserving wall 4
+4x6 all layouts 1080185 geometric candidates 8582577 guaranteed extension to 5 smallest with no component-preserving wall 5
+5x5 all layouts 2532560 geometric candidates 21250864 guaranteed extension to 5 smallest with no component-preserving wall 6
+9x9 sample layouts 10000 geometric candidates 772645 guaranteed extension to 21 minimum choices observed at 20 walls 28 extension steps 60019
+9x9 witness with 23 walls. All 55 geometric candidates disconnect previously joined squares.

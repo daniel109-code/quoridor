@@ -1,0 +1,11 @@
+19 games match the reachable graph including 258,198 states and 191 first moves.
+Checked 363 total allocations including 363 with exact distances. 7469 first moves, 7469 cross-checked in both engines, 679 compared with previous equal-stock results.
+14,182 checks of adjacent stocks across roots and common opening choices.
+3×3  121 determined, 121 exact lengths, 0 draws
+4×4  121 determined, 121 exact lengths, 0 draws
+5×5  121 determined, 121 exact lengths, 0 draws
+6×6  85 determined, 9 exact lengths, 0 draws
+7×7  85 determined, 9 exact lengths, 0 draws
+8×8  78 determined, 9 exact lengths, 0 draws
+9×9  90 determined, 9 exact lengths, 0 draws
+All three winner rules match all 363 small-board results.

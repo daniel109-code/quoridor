@@ -1,0 +1,34 @@
+compressed output 17 bytes from 4
+layer 16 layouts        1 stocks  2 bytes           4 rounds            4 elapsed 0.588s
+compressed output 110 bytes from 468
+layer 15 layouts       40 stocks  3 bytes         468 rounds          264 elapsed 0.588s
+compressed output 1502 bytes from 19816
+layer 14 layouts      688 stocks  4 bytes       19816 rounds         6700 elapsed 0.589s
+compressed output 22035 bytes from 419540
+layer 13 layouts     6454 stocks  5 bytes      419540 rounds        88170 elapsed 0.973s
+compressed output 199966 bytes from 5273256
+layer 12 layouts    35108 stocks  6 bytes     5273256 rounds       668970 elapsed 3.415s
+compressed output 1382429 bytes from 40310396
+layer 11 layouts   114950 stocks  7 bytes    40310396 rounds      3047572 elapsed 20.124s
+compressed output 7416890 bytes from 194497184
+layer 10 layouts   240241 stocks  8 bytes   194497184 rounds      8965397 elapsed 110.063s
+compressed output 29468957 bytes from 598651164
+layer  9 layouts   337282 stocks  9 bytes   598651164 rounds     17577770 elapsed 428.662s
+compressed output 75183715 bytes from 1161423300
+layer  8 layouts   329829 stocks 10 bytes  1161423300 rounds     23201653 elapsed 977.808s
+compressed output 117281306 bytes from 1401528832
+layer  7 layouts   229838 stocks 11 bytes  1401528832 rounds     20033526 elapsed 1584.355s
+compressed output 83837065 bytes from 883170260
+layer  6 layouts   115443 stocks 10 bytes   883170260 rounds      8662616 elapsed 2104.387s
+compressed output 33476256 bytes from 354302244
+layer  5 layouts    41812 stocks  9 bytes   354302244 rounds      2474613 elapsed 2359.008s
+compressed output 8084168 bytes from 91789760
+layer  4 layouts    10813 stocks  8 bytes    91789760 rounds       478452 elapsed 2435.465s
+compressed output 1199248 bytes from 15258544
+layer  3 layouts     1938 stocks  7 bytes    15258544 rounds        63858 elapsed 2449.552s
+compressed output 120017 bytes from 1605888
+layer  2 layouts      233 stocks  6 bytes     1605888 rounds         6080 elapsed 2450.774s
+compressed output 7941 bytes from 92160
+layer  1 layouts       16 stocks  5 bytes       92160 rounds          382 elapsed 2450.868s
+compressed output 618 bytes from 4608
+layer  0 layouts        1 stocks  4 bytes        4608 rounds           20 elapsed 2450.869s

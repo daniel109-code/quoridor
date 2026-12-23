@@ -1,0 +1,7 @@
+target_ply,prefix,P2_choice,P2_remaining,proved_sequence,reflected,checker,claim_number
+54,d2 d6 d3 d5 c3 d4 c2h,e4,23,d2 d6 d3 d5 c2h e5 c3 e4,0,results/coverage-7-7-5-54.e5.log,24669687
+54,d2 d6 d3 d5 e3 d4 d2h,c4,23,d2 d6 d3 d5 c2h e5 c3 e4,1,results/coverage-7-7-5-54.e5.log,24669687
+54,d2 d6 d3 d5 c3 d4 d2h,c4,23,d2 d6 d3 d5 c2h e5 e3 e4,1,results/coverage-7-7-5-54.e5.log,78542107
+54,d2 d6 d3 d5 e3 d4 c2h,e4,23,d2 d6 d3 d5 c2h e5 e3 e4,0,results/coverage-7-7-5-54.e5.log,78542107
+54,d2 d6 d3 d5 b2h d4 d2h,c4,23,d2 d6 d3 d5 c2h e5 e2h e4,1,results/coverage-7-7-5-54.e5.log,72870807
+54,d2 d6 d3 d5 e2h d4 c2h,e4,23,d2 d6 d3 d5 c2h e5 e2h e4,0,results/coverage-7-7-5-54.e5.log,72870807

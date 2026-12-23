@@ -1,0 +1,6 @@
+Linux x86_64
+portable/vector 9 9 3 2 18 18 --bits 20 --slots 32 --trim --order --local --loop --shift
+1 worker(s) × 3,569,228 nodes, all proved P2 by 36 plies
+  3.400 s wall, 2.031 s CPU, 1.050 million nodes/s total, 1.758 million nodes/CPU second
+2 worker(s) × 3,569,228 nodes, all proved P2 by 36 plies
+  4.601 s wall, 3.524 s CPU, 1.552 million nodes/s total, 2.026 million nodes/CPU second

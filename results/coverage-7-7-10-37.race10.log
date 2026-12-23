@@ -1,0 +1,37 @@
+AUDIT 7x7 stock=10 target=P1 turns=14 sign=-1 total=35 prefix=33,27,31,96,23,85,11,73,16,5,
+COVER 138 records=1243178 remaining=34 reply=174
+COVER 68 records=1303968 remaining=33 reply=174
+COVER 130 records=1549917 remaining=32 reply=174
+COVER 132 records=1552289 remaining=31 reply=174
+COVER 0 records=1580289 remaining=30 reply=174
+COVER 1 records=1610953 remaining=29 reply=174
+COVER 2 records=1612066 remaining=28 reply=174
+COVER 6 records=1619226 remaining=27 reply=174
+COVER 7 records=1636891 remaining=26 reply=174
+COVER 8 records=1640506 remaining=25 reply=174
+COVER 12 records=1646277 remaining=24 reply=174
+COVER 13 records=1654357 remaining=23 reply=174
+COVER 14 records=1660163 remaining=22 reply=174
+COVER 18 records=1662364 remaining=21 reply=174
+COVER 19 records=1673203 remaining=20 reply=174
+COVER 20 records=1679716 remaining=19 reply=174
+COVER 24 records=1681154 remaining=18 reply=174
+COVER 25 records=1690992 remaining=17 reply=174
+COVER 64 records=1703835 remaining=16 reply=174
+COVER 65 records=1713950 remaining=15 reply=174
+COVER 66 records=1718459 remaining=14 reply=174
+COVER 70 records=1725317 remaining=13 reply=174
+COVER 71 records=1729339 remaining=12 reply=174
+COVER 72 records=1734518 remaining=11 reply=174
+COVER 76 records=1737768 remaining=10 reply=174
+COVER 77 records=1739991 remaining=9 reply=174
+COVER 78 records=1741706 remaining=8 reply=174
+COVER 82 records=1743333 remaining=7 reply=174
+COVER 83 records=1744771 remaining=6 reply=174
+COVER 84 records=1746963 remaining=5 reply=174
+COVER 88 records=1748733 remaining=4 reply=174
+COVER 89 records=1750195 remaining=3 reply=174
+COVER 93 records=1750722 remaining=2 reply=174
+COVER 94 records=1750938 remaining=1 reply=174
+COVER 99 records=1855636 remaining=0 reply=174
+COVERED 35/35 missing=

@@ -1,0 +1,43 @@
+width=5 height=5 walls=10
+stocks 1 0
+root P1
+b1 P1
+d1 P1
+c2 P1
+a1h P1
+b1h P2
+c1h P2
+d1h P1
+a2h P1
+b2h P1
+c2h P1
+d2h P1
+a3h P1
+b3h P1
+c3h P1
+d3h P1
+a4h P1
+b4h P1
+c4h P1
+d4h P1
+a1v P1
+b1v P1
+c1v P1
+d1v P1
+a2v P1
+b2v P1
+c2v P1
+d2v P1
+a3v P1
+b3v P1
+c3v P1
+d3v P1
+a4v P1
+b4v P1
+c4v P1
+d4v P1
+stocks 0 1
+root P2
+b1 P2
+d1 P2
+c2 P2

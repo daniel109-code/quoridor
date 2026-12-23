@@ -1,0 +1,3 @@
+width=9 height=9 walls=0 target=P2
+plies=14 refuted move=e2 t=-7 spend=0 nodes=25 hits=0 reuse=0 simplified=0 race=3 walls=0 skipped=0 pass=0/0 time=0.037
+plies=16 PROVEN move=- t=8 spend=0 nodes=249 hits=93 reuse=0 simplified=0 race=26 walls=0 skipped=0 pass=0/0 time=0.037

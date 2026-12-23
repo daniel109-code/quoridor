@@ -1,0 +1,7 @@
+m 2 r 0 d 12 result 12 in nodes 337298 hits 152204 tested 3365 legal 3364 actions 292 cpu 0.0981
+ACCEPT_RESTRICTED 9x9 P1 uses at most 2 walls. P2 has 0 wall replies to pawn moves available. P1 wins by ply 23.
+Rules 18, P2 pawn replies 62, P2 wall replies 708, pawn races 750, race tests 47568, explicit goals 0.
+m 3 r 0 d 14 result 14 in nodes 1850036 hits 804227 tested 42096 legal 41912 actions 12183 cpu 0.6130
+ACCEPT_RESTRICTED 9x9 P1 uses at most 3 walls. P2 has 0 wall replies to pawn moves available. P1 wins by ply 27.
+Rules 1127, P2 pawn replies 3659, P2 wall replies 29712, pawn races 25674, race tests 1354438, explicit goals 0.
+Both policies regenerated. 12 altered policies rejected.

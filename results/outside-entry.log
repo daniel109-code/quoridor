@@ -1,0 +1,12 @@
+recipes/outside-c3h-60 replay 61 games
+POSITIONS 60/61 solved in 1281954 nodes, 52 searched, 9 reused confirmed 60 claims 108505 SHA256 d0b834be7a5674e81cb57b0b76656904f61730cc8881bc2d0bfa51911cf39353
+Matched the original proof digest and all query results.
+recipes/outside-b3-64-upper replay 1 games
+POSITIONS 1/1 solved in 140957 nodes, 1 searched, 0 reused confirmed 1 claims 33888 SHA256 2054d4a87326d25f98107f0f95c25af01322bc63ac1a73c93e55663f1bc586ff
+Matched the original proof digest and all query results.
+recipes/outside-b3-62-lower replay 1 games
+POSITIONS 1/1 solved in 546937 nodes, 1 searched, 0 reused confirmed 1 claims 87081 SHA256 d15f9444a8c6d60818d23730093efb68c1cc30e258cd4ec24c1d286dcf94b50a
+Matched the original proof digest and all query results.
+ACCEPT after d2 d6 c5v d5 d4h e5 d3 f5 f4h f6 c3 c3h P2 wins in exactly 52 more plies, on ply 64.
+Of 61 legal P1 responses, only b3 prevents a P2 win by ply 60. P2 plays a3h after b3.
+229474 checked claims

@@ -1,0 +1,20 @@
+[
+  {
+    "text": "This is Quoridor.",
+    "phonemes": "ðɪs ɪz kˈɔɹɪdˌɔːɹ.",
+    "path": "voices/cc15d953ecbb1c3e.wav",
+    "dt": 1.035
+  },
+  {
+    "text": "Grant Slatton published a table of smaller versions of the game. Six answers were missing.",
+    "phonemes": "ɡɹˈænt slˈætn pˈʌblɪʃt ə tˈeɪbəl ʌv smˈɔːləɹ vˈɜːʒənz ʌvðə ɡˈeɪm. sˈɪks ˈænsəɹz wɜː mˈɪsɪŋ.",
+    "path": "voices/c961c7c49f9392c3.wav",
+    "dt": 5.175
+  },
+  {
+    "text": "I filled all six. Then I tried a board just seven squares wide.",
+    "phonemes": "aɪ fˈɪld ˈɔːl sˈɪks. ðˈɛn aɪ tɹˈaɪd ə bˈɔːɹd ʤˈʌst sˈɛvən skwˈɛɹz wˈaɪd.",
+    "path": "voices/41479ef37b9ad179.wav",
+    "dt": 3.815
+  }
+]

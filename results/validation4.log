@@ -1,0 +1,92 @@
+g++ -std=c++20 -O3 -march=native -Wall -DVECTOR_BANK -DJOURNAL zone.cpp -o build/emitvec
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp exact.cpp -o build/exact
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp threshold.cpp -lzstd -o build/threshold
+g++ -std=c++20 -O3 -march=native -Wall seek.cpp -o build/seek
+g++ -std=c++20 -O3 -march=native -Wall zone.cpp -o build/zone
+g++ -std=c++20 -O3 -march=native -Wall -DJOURNAL zone.cpp -o build/emit
+g++ -std=c++20 -O3 -march=native -Wall audit.cpp -o build/audit
+g++ -std=c++20 -O3 -march=native -Wall -DVECTOR_BANK audit.cpp -o build/auditvec
+python3 validate.py --deep
+3-3-10: all 11 openings agree, root P2
+3-5-4: all 19 openings agree, root P2
+3-9-10: all 35 openings agree, root P1
+3-9-9: all 35 openings agree, root P1
+4-3-3: all 15 openings agree, root P1
+4-4-10: all 21 openings agree, root P1
+4-7-10: all 39 openings agree, root P1
+4-7-7: all 39 openings agree, root P1
+4-7-8: all 39 openings agree, root P1
+4-7-9: all 39 openings agree, root P1
+5-5-10: all 35 openings agree, root P1
+5-5-5: all 35 openings agree, root P1
+8-3-3: all 31 openings agree, root D
+build/audit checked 32 queries on 28 nonterminal positions, zone hits 0
+build/auditvec checked 32 queries on 28 nonterminal positions, zone hits 0
+2x3/0: 40 reachable positions, all 2 openings agree, P2 4
+build/audit checked 154 queries on 136 nonterminal positions, zone hits 20
+build/auditvec checked 154 queries on 136 nonterminal positions, zone hits 20
+2x3/1: 196 reachable positions, all 4 openings agree, P1 3
+build/audit checked 154 queries on 136 nonterminal positions, zone hits 43
+build/auditvec checked 154 queries on 136 nonterminal positions, zone hits 43
+2x3/2: 196 reachable positions, all 4 openings agree, P1 3
+build/audit checked 148 queries on 116 nonterminal positions, zone hits 2
+build/auditvec checked 148 queries on 116 nonterminal positions, zone hits 2
+2x5/0: 144 reachable positions, all 2 openings agree, P2 8
+build/audit checked 1962 queries on 1560 nonterminal positions, zone hits 1006
+build/auditvec checked 1962 queries on 1560 nonterminal positions, zone hits 1001
+2x5/1: 2024 reachable positions, all 6 openings agree, P2 10
+build/audit checked 3226 queries on 2616 nonterminal positions, zone hits 2043
+build/auditvec checked 3226 queries on 2616 nonterminal positions, zone hits 2048
+2x5/2: 3536 reachable positions, all 6 openings agree, P2 10
+build/audit checked 3362 queries on 2752 nonterminal positions, zone hits 2180
+build/auditvec checked 3362 queries on 2752 nonterminal positions, zone hits 2179
+2x5/3: 3792 reachable positions, all 6 openings agree, P2 10
+build/audit checked 75 queries on 66 nonterminal positions, zone hits 0
+build/auditvec checked 75 queries on 66 nonterminal positions, zone hits 0
+3x3/0: 96 reachable positions, all 3 openings agree, P2 4
+build/audit checked 2509 queries on 2078 nonterminal positions, zone hits 906
+build/auditvec checked 2509 queries on 2078 nonterminal positions, zone hits 904
+3x3/1: 2856 reachable positions, all 11 openings agree, P2 8
+build/audit checked 5434 queries on 4500 nonterminal positions, zone hits 2672
+build/auditvec checked 5434 queries on 4500 nonterminal positions, zone hits 2661
+3x3/2: 6218 reachable positions, all 11 openings agree, P2 12
+build/audit checked 5998 queries on 4988 nonterminal positions, zone hits 3613
+build/auditvec checked 5998 queries on 4988 nonterminal positions, zone hits 3624
+3x3/3: 6942 reachable positions, all 11 openings agree, P2 12
+build/audit checked 6002 queries on 4992 nonterminal positions, zone hits 3860
+build/auditvec checked 6002 queries on 4992 nonterminal positions, zone hits 3873
+3x3/4: 6950 reachable positions, all 11 openings agree, P2 12
+build/audit checked 136 queries on 120 nonterminal positions, zone hits 0
+build/auditvec checked 136 queries on 120 nonterminal positions, zone hits 0
+4x3/0: 176 reachable positions, all 3 openings agree, P2 4
+build/audit checked 10324 queries on 8628 nonterminal positions, zone hits 4434
+build/auditvec checked 10324 queries on 8628 nonterminal positions, zone hits 4410
+4x3/1: 11976 reachable positions, all 15 openings agree, P2 8
+build/audit checked 47832 queries on 39540 nonterminal positions, zone hits 26245
+build/auditvec checked 47832 queries on 39540 nonterminal positions, zone hits 26347
+4x3/2: 54620 reachable positions, all 15 openings agree, P2 10
+build/audit checked 183 queries on 150 nonterminal positions, zone hits 5
+build/auditvec checked 183 queries on 150 nonterminal positions, zone hits 5
+3x4/0: 198 reachable positions, all 3 openings agree, P1 5
+build/audit checked 14203 queries on 11148 nonterminal positions, zone hits 8184
+build/auditvec checked 14203 queries on 11148 nonterminal positions, zone hits 8166
+3x4/1: 14136 reachable positions, all 15 openings agree, P1 7
+build/audit checked 65182 queries on 50530 nonterminal positions, zone hits 44772
+build/auditvec checked 65182 queries on 50530 nonterminal positions, zone hits 45550
+3x4/2: 64014 reachable positions, all 15 openings agree, P1 13
+build/audit checked 345 queries on 270 nonterminal positions, zone hits 9
+build/auditvec checked 345 queries on 270 nonterminal positions, zone hits 9
+3x5/0: 336 reachable positions, all 3 openings agree, P2 8
+build/audit checked 46974 queries on 35706 nonterminal positions, zone hits 32673
+build/auditvec checked 46974 queries on 35706 nonterminal positions, zone hits 32576
+3x5/1: 43244 reachable positions, all 19 openings agree, P2 12
+build/audit checked 332 queries on 272 nonterminal positions, zone hits 5
+build/auditvec checked 332 queries on 272 nonterminal positions, zone hits 5
+4x4/0: 360 reachable positions, all 3 openings agree, P1 5
+build/audit checked 56122 queries on 44440 nonterminal positions, zone hits 35307
+build/auditvec checked 56122 queries on 44440 nonterminal positions, zone hits 35285
+4x4/1: 56900 reachable positions, all 21 openings agree, P1 7
+build/audit checked 985 queries on 770 nonterminal positions, zone hits 32
+build/auditvec checked 985 queries on 770 nonterminal positions, zone hits 32
+5x5/0: 960 reachable positions, all 3 openings agree, P2 8
+5x5/1: 489540 reachable positions, all 35 openings agree, P2 12

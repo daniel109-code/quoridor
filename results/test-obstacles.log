@@ -1,0 +1,28 @@
+g++ -std=c++20 -O3 -march=native -Wall auditobstacles.cpp -o build/auditobstacles
+python3 obstacles.py
+9x9 after 30 plies. P1 at e6 with no stock. P2 at d5 with two walls.
+Outcomes by P1 turns and walls used by P2 {(3, 0): 15, (3, 1): 608, (3, 2): 5660, (4, 1): 90, (4, 2): 3480, (5, 2): 300, (6, 2): 334}
+Worst line e7 d4 e8 d8h f8 f8h g8 d3 h8 d2 h9
+10487 histories, 9623 replies from 491 distinct P2 decisions.
+All replies covered. No jump occurred.
+unprotected n9 b1 example 0 4100000410000480 3400049004034814 x66 y41 us0 actual6 v4 z6 own5 rival4
+9x9 stock 1 placed 19 layouts 32. 302394 pairs and turns 88438 runner wins. Simple 29567 deadline 51849 union 51849 extra 22282 exact 18754. Unprotected 86717 of which 4074 incorrect timing or outcome. Max extra cost 20. PASS
+unprotected n9 b2 example 0 8020280048000012 40005280108d00 x57 y58 us0 actual6 v3 z10 own9 rival2
+9x9 example e6 d5. Simple cost 4, deadline cost 4, rival distances 4 and 4. Runner wins in exactly 6 turns.
+9x9 stock 2 placed 18 layouts 4. 39828 pairs and turns 5602 runner wins. Simple 2437 deadline 3366 union 3366 extra 929 exact 669. Unprotected 5348 of which 182 incorrect timing or outcome. Max extra cost 18. PASS
+unprotected n8 b1 example 0 10014a0008000 2330028 x42 y37 us1 actual6 v4 z5 own4 rival3
+8x8 stock 1 placed 13 layouts 32. 191932 pairs and turns 50885 runner wins. Simple 18689 deadline 30723 union 30723 extra 12034 exact 10188. Unprotected 49597 of which 1730 incorrect timing or outcome. Max extra cost 16. PASS
+unprotected n8 b2 example 0 100080121000 200804440024 x30 y39 us0 actual121 v9 z13 own10 rival3
+8x8 stock 2 placed 12 layouts 4. 23830 pairs and turns 3731 runner wins. Simple 1320 deadline 1896 union 1896 extra 576 exact 36. Unprotected 3426 of which 73 incorrect timing or outcome. Max extra cost 12. PASS
+unprotected n7 b1 example 0 52240208 80020 x4 y28 us1 actual12 v10 z16 own10 rival4
+7x7 stock 1 placed 9 layouts 32. 109658 pairs and turns 30415 runner wins. Simple 10029 deadline 17181 union 17181 extra 7152 exact 5416. Unprotected 28911 of which 1227 incorrect timing or outcome. Max extra cost 12. PASS
+unprotected n7 b2 example 0 240080410 880200000 x41 y34 us0 actual4 v1 z4 own4 rival2
+7x7 stock 2 placed 8 layouts 4. 13498 pairs and turns 2121 runner wins. Simple 1127 deadline 1579 union 1579 extra 452 exact 30. Unprotected 1955 of which 32 incorrect timing or outcome. Max extra cost 14. PASS
+unprotected n6 b1 example 1 504048 80800 x26 y21 us1 actual121 v4 z6 own4 rival3
+6x6 stock 1 placed 7 layouts 32. 53326 pairs and turns 14583 runner wins. Simple 4580 deadline 8077 union 8077 extra 3497 exact 1539. Unprotected 13836 of which 381 incorrect timing or outcome. Max extra cost 13. PASS
+unprotected n6 b2 example 0 401 1002280 x29 y23 us0 actual4 v1 z3 own3 rival2
+6x6 stock 2 placed 6 layouts 4. 6890 pairs and turns 1237 runner wins. Simple 496 deadline 835 union 835 extra 339 exact 26. Unprotected 1088 of which 6 incorrect timing or outcome. Max extra cost 14. PASS
+zstd -qdc certificates/9-9-10-39.obstacles.qb.zst | build/verify
+ACCEPT_BRANCH 9x9 stock=10 target=P1 turns_left=5 NO_WIN_WITHIN_BOUND records=16 line=0,205,7,204,141,203,150,194,159,185,168,176,177,167,8,15,16,23,24,31,32,39,40,47,65,70,81,86,97,102
+zstd -qdc certificates/9-9-10-41.obstacles.qb.zst | build/verify
+ACCEPT_BRANCH 9x9 stock=10 target=P1 turns_left=6 WIN records=51 line=0,205,7,204,141,203,150,194,159,185,168,176,177,167,8,15,16,23,24,31,32,39,40,47,65,70,81,86,97,102

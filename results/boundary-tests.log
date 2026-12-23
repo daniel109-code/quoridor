@@ -1,0 +1,10 @@
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v

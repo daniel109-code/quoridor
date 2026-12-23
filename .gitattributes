@@ -1,0 +1,13 @@
+* -text
+*.zst binary
+*.hints binary
+*.wav binary
+*.ttf binary
+*.jpg binary
+*.pdf binary
+*.op1 binary
+*.op2 binary
+*.pair binary
+results/** linguist-generated=true
+*.html linguist-generated=true
+film/voices/** linguist-generated=true

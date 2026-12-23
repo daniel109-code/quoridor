@@ -1,0 +1,12 @@
+ACCEPT 7x7 stock=1 target=P1 plies=13 NO_WIN_WITHIN_BOUND records=130 ab38c59455a92177d9eb76d679db95f0082231d9dd9f89ead0d396249a8c7bae
+ACCEPT 7x7 stock=1 target=P2 plies=16 WIN records=279 2497e9a1970bf761f9e8d5c9d698a53ef956e91dd0c3e4e4e64f0b4b47245924
+ACCEPT 7x7 stock=1 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=61 c64bb88d4b5b5c37d9f9b7a9e2a8a5decd6ce13d4930e85397c0192d25dd07e4
+ACCEPT 7x7 stock=2 target=P1 plies=19 NO_WIN_WITHIN_BOUND records=2586 6cfb957fb45f909d276a1fa78cf59263db9f7986bf875abc449120bca31d8464
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=2957 d1e8c40dc00a7252025479df3f03b16ef3c054581759f811b5e3bce8dc5ed864
+ACCEPT 7x7 stock=2 target=P2 plies=20 NO_WIN_WITHIN_BOUND records=2174 e02fb20227538c49e427b511e448e975640b524326e9379b9876eb98699fef65
+ACCEPT 7x7 stock=3 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=52861 985fe2619d032f7ea7b0cdf493c1af02263ae01a43df99ae8ab9f0a319ba8da2
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=126637 991648a2235c7df95071235244995ff4a81887aeac229f44271fb09aac363f4f
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=40689 00f4558147c5e0c180bdfc0ac41ec8b6315bfc935857e92f350bcabb875e3cf3
+A deliberately wrong exclusion left d2 missing and the checker reported an incomplete proof.
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=2957 d1e8c40dc00a7252025479df3f03b16ef3c054581759f811b5e3bce8dc5ed864
+All checks passed.

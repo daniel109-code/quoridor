@@ -1,0 +1,34 @@
+REQUESTS 7x7 stock=5 target=P2 sign=1 total=2270
+FOUND 2020 records=9954 bound=22 reply=166
+FOUND 1728 records=641941 bound=23 reply=166
+FOUND 1872 records=642653 bound=26 reply=166
+FOUND 1152 records=644719 bound=27 reply=159
+FOUND 2048 records=654652 bound=26 reply=166
+FOUND 2264 records=11850458 bound=25 reply=167
+FOUND 2074 records=23168470 bound=26 reply=166
+FOUND 1782 records=23358884 bound=26 reply=166
+FOUND 1926 records=24026505 bound=26 reply=166
+FOUND 1206 records=24029495 bound=27 reply=159
+FOUND 2078 records=24033534 bound=26 reply=166
+FOUND 1786 records=24033915 bound=24 reply=166
+FOUND 1930 records=35705790 bound=26 reply=166
+FOUND 1210 records=35706009 bound=27 reply=159
+FOUND 2266 records=36109926 bound=25 reply=165
+FOUND 2254 records=37504520 bound=25 reply=165
+FOUND 2269 records=37955905 bound=25 reply=165
+FOUND 2262 records=38079889 bound=25 reply=165
+FOUND 2092 records=38287839 bound=26 reply=166
+FOUND 2246 records=38608188 bound=25 reply=165
+FOUND 2250 records=38608192 bound=3 reply=165
+FOUND 1800 records=38628415 bound=26 reply=166
+FOUND 2017 records=39063710 bound=25 reply=165
+FOUND 2237 records=41679263 bound=25 reply=165
+FOUND 2258 records=43486974 bound=25 reply=165
+FOUND 1944 records=43575739 bound=26 reply=166
+FOUND 1224 records=44009458 bound=27 reply=159
+FOUND 2102 records=55991728 bound=26 reply=166
+FOUND 2150 records=68697881 bound=26 reply=166
+FOUND 1858 records=70854663 bound=26 reply=166
+FOUND 2002 records=70859463 bound=26 reply=166
+FOUND 1282 records=70887634 bound=27 reply=159
+MATCHED 32/2270

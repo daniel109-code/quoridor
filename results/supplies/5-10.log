@@ -1,0 +1,21 @@
+layer 10 layouts   197723 stocks  1 bytes    28354908 rounds      1006809 elapsed 5.232s
+compressed output 18839309 bytes from 143588088
+layer  9 layouts   286792 stocks  2 bytes   143588088 rounds      3426972 elapsed 36.326s
+compressed output 52135060 bytes from 337885776
+layer  8 layouts   289808 stocks  3 bytes   337885776 rounds      5899042 elapsed 115.367s
+compressed output 79420773 bytes from 441838384
+layer  7 layouts   208240 stocks  4 bytes   441838384 rounds      5900370 elapsed 238.991s
+compressed output 72252197 bytes from 347844910
+layer  6 layouts   107617 stocks  5 bytes   347844910 rounds      3701842 elapsed 337.708s
+compressed output 41107260 bytes from 173342832
+layer  5 layouts    39900 stocks  6 bytes   173342832 rounds      1523321 elapsed 391.057s
+compressed output 14993607 bytes from 56618198
+layer  4 layouts    10536 stocks  7 bytes    56618198 rounds       431010 elapsed 411.316s
+compressed output 3506778 bytes from 12061312
+layer  3 layouts     1912 stocks  8 bytes    12061312 rounds        83382 elapsed 414.923s
+compressed output 526905 bytes from 1679040
+layer  2 layouts      234 stocks  9 bytes     1679040 rounds        10987 elapsed 415.194s
+compressed output 43486 bytes from 128000
+layer  1 layouts       16 stocks 10 bytes      128000 rounds          820 elapsed 415.209s
+compressed output 3263 bytes from 8800
+layer  0 layouts        1 stocks 11 bytes        8800 rounds           54 elapsed 415.209s

@@ -1,0 +1,298 @@
+DRAFT only. Earlier receipts are used to estimate coverage.
+DRAFT. The four-turn result is being assumed for scheduling only.
+7-7-5-60.back 22912920 claims, P2 plays d4
+7-7-5-60.turn 42130082 claims, P2 plays d3
+7-7-5-60.over-c1h 1222904 claims, P2 plays f3
+7-7-5-60.over-d1h 1216910 claims, P2 plays c3
+centerChildren-000.qb.zst 588216 claims, 44 cases
+centerChildren-001.qb.zst 512892 claims, 50 cases
+centerChildren-002.qb.zst 252899 claims, 39 cases
+centerChildrenMore-000.qb.zst 2129650 claims, 2 cases
+centerChildrenMore-001.qb.zst 51711 claims, 1 cases
+centerChildrenMore-002.qb.zst 287776 claims, 2 cases
+centerChildrenMore-003.qb.zst 356806 claims, 1 cases
+centerD-000.qb.zst 1173284 claims, 3 cases
+centerD-001.qb.zst 1383475 claims, 2 cases
+centerD-002.qb.zst 561711 claims, 1 cases
+centerD-003.qb.zst 86121 claims, 1 cases
+extraD-000.qb.zst 29097 claims, 46 cases
+extraD-001.qb.zst 204216 claims, 46 cases
+extraD-002.qb.zst 271626 claims, 45 cases
+extraD-003.qb.zst 261395 claims, 48 cases
+extraD-004.qb.zst 43197 claims, 12 cases
+extraDend-000.qb.zst 1153034 claims, 3 cases
+extraDfast-000.qb.zst 696177 claims, 1 cases
+extraDg3-000.qb.zst 245197 claims, 1 cases
+extraDmore-000.qb.zst 691537 claims, 2 cases
+extraDmore-001.qb.zst 1702184 claims, 3 cases
+extraDmore-002.qb.zst 440683 claims, 1 cases
+first7-000.qb.zst 1126795 claims, 31 cases
+first7-001.qb.zst 1240157 claims, 28 cases
+first7-002.qb.zst 2581295 claims, 28 cases
+first7-003.qb.zst 2533849 claims, 24 cases
+first7-004.qb.zst 1835506 claims, 30 cases
+first7-005.qb.zst 1612361 claims, 27 cases
+first7-006.qb.zst 3395069 claims, 19 cases
+first7-007.qb.zst 2904467 claims, 20 cases
+first7-008.qb.zst 2322327 claims, 17 cases
+first7-009.qb.zst 2822588 claims, 26 cases
+secondA-000.qb.zst 638037 claims, 103 cases
+secondA-001.qb.zst 176269 claims, 96 cases
+secondAextra-000.qb.zst 284647 claims, 1 cases
+secondAmore-000.qb.zst 1626185 claims, 10 cases
+secondAmore-001.qb.zst 1077005 claims, 9 cases
+secondB-000.qb.zst 282276 claims, 80 cases
+secondB-001.qb.zst 776560 claims, 71 cases
+secondB-002.qb.zst 537049 claims, 69 cases
+secondB-003.qb.zst 794259 claims, 79 cases
+secondB-004.qb.zst 221770 claims, 70 cases
+secondBCfinal-000.qb.zst 4205867 claims, 3 cases
+secondBCfinal-001.qb.zst 2598465 claims, 2 cases
+secondBCfinal-002.qb.zst 2305698 claims, 3 cases
+secondBCfinal-003.qb.zst 770488 claims, 2 cases
+secondBmore-000.qb.zst 1654576 claims, 10 cases
+secondBmore-001.qb.zst 2017105 claims, 7 cases
+secondBmore-002.qb.zst 969535 claims, 6 cases
+secondBmore-003.qb.zst 1105574 claims, 7 cases
+secondBmore-004.qb.zst 55875 claims, 1 cases
+secondC2-000.qb.zst 755274 claims, 78 cases
+secondC2-001.qb.zst 255688 claims, 77 cases
+secondC2-002.qb.zst 460193 claims, 67 cases
+secondC2-003.qb.zst 463682 claims, 75 cases
+secondC2-004.qb.zst 92193 claims, 60 cases
+secondCmore-000.qb.zst 1561628 claims, 9 cases
+secondCmore-001.qb.zst 1401512 claims, 7 cases
+secondD-000.qb.zst 629870 claims, 69 cases
+secondD-001.qb.zst 690315 claims, 73 cases
+secondD-002.qb.zst 677145 claims, 72 cases
+secondD-003.qb.zst 1003026 claims, 64 cases
+secondD-004.qb.zst 855874 claims, 65 cases
+secondD-005.qb.zst 958357 claims, 74 cases
+secondD-006.qb.zst 1042165 claims, 67 cases
+secondD-007.qb.zst 285194 claims, 75 cases
+secondD-008.qb.zst 788492 claims, 61 cases
+secondD-009.qb.zst 823180 claims, 62 cases
+secondD-010.qb.zst 228288 claims, 30 cases
+secondDf-000.qb.zst 3013147 claims, 3 cases
+secondDf-001.qb.zst 2288482 claims, 3 cases
+secondDf-002.qb.zst 1883035 claims, 2 cases
+secondDf-003.qb.zst 4591471 claims, 2 cases
+secondDf-004.qb.zst 2514637 claims, 3 cases
+secondDf-005.qb.zst 49747 claims, 2 cases
+secondDf-006.qb.zst 2932199 claims, 3 cases
+secondDlast-000.qb.zst 749879 claims, 3 cases
+secondDlast-001.qb.zst 736084 claims, 3 cases
+secondDlast-002.qb.zst 925244 claims, 3 cases
+secondDlast-003.qb.zst 406818 claims, 2 cases
+secondDmore-000.qb.zst 2179461 claims, 10 cases
+secondDmore-001.qb.zst 1629257 claims, 7 cases
+secondDmore-002.qb.zst 1024058 claims, 5 cases
+secondDmore-003.qb.zst 1507193 claims, 6 cases
+secondDmore-004.qb.zst 1465839 claims, 6 cases
+secondDmore-005.qb.zst 334004 claims, 3 cases
+secondDmore-006.qb.zst 1579254 claims, 8 cases
+secondDmore-007.qb.zst 2215790 claims, 9 cases
+secondDmore-008.qb.zst 1457318 claims, 8 cases
+secondDmore-009.qb.zst 1082887 claims, 7 cases
+third7-000.qb.zst 220741 claims, 49 cases
+third7-001.qb.zst 193041 claims, 49 cases
+third7-002.qb.zst 120778 claims, 46 cases
+third7-003.qb.zst 225652 claims, 32 cases
+third7deep-000.qb.zst 2189857 claims, 1 cases
+third7deep-001.qb.zst 2193976 claims, 1 cases
+third7more-000.qb.zst 531235 claims, 2 cases
+third7more-001.qb.zst 2123013 claims, 2 cases
+third7more-002.qb.zst 2748282 claims, 2 cases
+third7more-003.qb.zst 151261 claims, 1 cases
+third7more-004.qb.zst 174990 claims, 1 cases
+third7more-005.qb.zst 372997 claims, 1 cases
+First walls on turn seven covered 360 of 360
+Distinct positions 7097 expanded replies 7862 classes {'direct': 2614, 'earlier': 3393, 'all': 110, 'P2': 37, 'goal': 943}
+Selected moves {(7, 'd3'): 91, (7, 'e4'): 5, (7, 'c4'): 4, (9, 'b3'): 2, (9, 'e3'): 2, (9, 'c3'): 1, (9, 'd2'): 1, (7, 'e3'): 2, (9, 'f3'): 1, (7, 'd2'): 1}
+Open leaves 0 {}
+Reused 147 P2 choices and 35 third pawn moves from three turns
+7-7-5-54.c4h 8636633 claims, P2 plays e5
+7-7-5-54.e5 80871525 claims, P2 plays e5
+7-7-5-60.c1h-e5 49408076 claims, P2 plays e5
+7-7-5-60.c1v-hold-d6h 4945235 claims, P2 plays d6h
+Recipe recipes/a3v-close 4023534 claims 250 positions
+Recipe recipes/alternative-c1 6616433 claims 351 positions
+Recipe recipes/b2h-e4-more 17948052 claims 21 positions
+Recipe recipes/c1-close 5355615 claims 6 positions
+Recipe recipes/c1-direct 67410162 claims 223 positions
+Recipe recipes/c1-extra 13284820 claims 192 positions
+Recipe recipes/c1-shared 73955787 claims 103 positions
+Recipe recipes/c2v-next 13385518 claims 38 positions
+Recipe recipes/c2v-redo 9596200 claims 389 positions
+Recipe recipes/center-choice 13689788 claims 311 positions
+Recipe recipes/center-count 6716606 claims 4 positions
+Recipe recipes/center-cross 50791358 claims 2192 positions
+Recipe recipes/center-diagonal 20921318 claims 787 positions
+Recipe recipes/center-diagonal-late 7458196 claims 15 positions
+Recipe recipes/center-extra 23052651 claims 3786 positions
+Recipe recipes/center-field 8693849 claims 1644 positions
+Recipe recipes/center-follow 6422734 claims 1693 positions
+Recipe recipes/center-front 19092132 claims 2223 positions
+Recipe recipes/center-jump 22243507 claims 8 positions
+Recipe recipes/center-late 11263557 claims 1400 positions
+Recipe recipes/center-narrow 18530739 claims 66 positions
+Recipe recipes/center-path 23510944 claims 30 positions
+Recipe recipes/center-pivot 32924608 claims 267 positions
+Recipe recipes/center-pivot-late 388280 claims 3 positions
+Recipe recipes/center-race 20950393 claims 8 positions
+Recipe recipes/center-response 10414265 claims 1736 positions
+Recipe recipes/center-shared 18159987 claims 29 positions
+Recipe recipes/center-switch 651153 claims 658 positions
+Recipe recipes/center-tighten 10045345 claims 1004 positions
+Recipe recipes/center-wings 13180921 claims 1115 positions
+Recipe recipes/double-01 41730926 claims 934 positions
+Recipe recipes/double-02 61397694 claims 250 positions
+Recipe recipes/double-03 21012775 claims 1037 positions
+Recipe recipes/double-04 41209387 claims 165 positions
+Recipe recipes/double-05 7666477 claims 177 positions
+Recipe recipes/double-06 9900280 claims 3433 positions
+Recipe recipes/double-07 39060479 claims 147 positions
+Recipe recipes/double-08 21054173 claims 5633 positions
+Recipe recipes/double-09 8646656 claims 60 positions
+Recipe recipes/double-10 4753192 claims 18 positions
+Recipe recipes/double-advance 5004155 claims 519 positions
+Recipe recipes/double-again 4518253 claims 13 positions
+Recipe recipes/double-gaps 7046252 claims 19 positions
+Recipe recipes/double-options 12131596 claims 819 positions
+Recipe recipes/double-pass 12393552 claims 53 positions
+Recipe recipes/double-redirect 1857730 claims 540 positions
+Recipe recipes/double-remain 3943792 claims 17 positions
+Recipe recipes/double-response 135269 claims 14 positions
+Recipe recipes/double-retry 2225648 claims 489 positions
+Recipe recipes/double-stay 3307515 claims 5 positions
+Recipe recipes/double-switch 180976 claims 560 positions
+Recipe recipes/double-turn 1093596 claims 130 positions
+Recipe recipes/early-again 11166593 claims 43 positions
+Recipe recipes/early-balance 14040450 claims 327 positions
+Recipe recipes/early-branch 7925689 claims 747 positions
+Recipe recipes/early-e5 8041420 claims 862 positions
+Recipe recipes/early-follow 33957225 claims 93 positions
+Recipe recipes/early-path 10386466 claims 11 positions
+Recipe recipes/early-pivot 10728718 claims 1402 positions
+Recipe recipes/jump-entries 345512 claims 125 positions
+Recipe recipes/jump-last 297718 claims 1 positions
+Recipe recipes/opening-edge 18226637 claims 2 positions
+Recipe recipes/outside-c3h 98250 claims 61 positions
+Recipe recipes/rush-before 3954175 claims 3 positions
+Recipe recipes/rush-block 866164 claims 1843 positions
+Recipe recipes/rush-close 6517291 claims 7 positions
+Recipe recipes/rush-cross 4197572 claims 125 positions
+Recipe recipes/rush-jump 8475049 claims 3 positions
+Recipe recipes/rush-right 6360164 claims 5 positions
+Recipe recipes/rush-stops 2464882 claims 27 positions
+Recipe recipes/rush-switch 2428228 claims 63 positions
+Recipe recipes/second-close 8392394 claims 810 positions
+Recipe recipes/second-more 17872619 claims 21 positions
+Recipe recipes/side-advance 10678628 claims 36 positions
+Recipe recipes/side-answers 3332011 claims 428 positions
+Recipe recipes/side-forward 3857272 claims 11 positions
+Recipe recipes/side-last 5662423 claims 40 positions
+Recipe recipes/side-mined 10749019 claims 6 positions
+Recipe recipes/side-next 1038594 claims 309 positions
+Recipe recipes/side-pivot 2801225 claims 1241 positions
+Recipe recipes/side-redirect 7822296 claims 472 positions
+Recipe recipes/side-return 1829394 claims 16 positions
+Recipe recipes/side-shared 2096788 claims 341 positions
+Recipe recipes/side-stop 6987683 claims 3 positions
+Recipe recipes/side-switch 6603214 claims 1213 positions
+Recipe recipes/side-tips 208852 claims 9 positions
+Recipe recipes/side-trails 5745337 claims 542 positions
+Recipe recipes/side-walls 6822396 claims 29 positions
+Recipe recipes/sooner-deep 18536195 claims 1111 positions
+Recipe recipes/sooner-more 34541446 claims 42 positions
+Recipe recipes/turn-right 13749592 claims 409 positions
+Recipe recipes/two-side-01 23431434 claims 30 positions
+Recipe recipes/two-side-02 6280079 claims 1197 positions
+Recipe recipes/two-side-03 18437311 claims 2861 positions
+Recipe recipes/two-side-04 45254244 claims 744 positions
+Recipe recipes/two-side-05 52191162 claims 114 positions
+Recipe recipes/two-side-06 6791375 claims 1671 positions
+Recipe recipes/two-side-07 14487046 claims 92 positions
+Recipe recipes/two-side-08 4198851 claims 1083 positions
+Recipe recipes/two-side-09 18220802 claims 20 positions
+Recipe recipes/two-side-10 10498583 claims 26 positions
+Recipe recipes/two-side-11 1914904 claims 506 positions
+Recipe recipes/wall-pivot 26489926 claims 6 positions
+Additional streams 213 claims 1736672649
+P1 c1 covered pending positions 0
+P1 d2 missing pending positions 1
+P1 e1 covered pending positions 1
+P1 a1h covered pending positions 1
+P1 a1v covered pending positions 1
+P1 a2h covered pending positions 1
+P1 a2v covered pending positions 1
+P1 a3h covered pending positions 1
+P1 a3v covered pending positions 1
+P1 a4h covered pending positions 1
+P1 a4v covered pending positions 1
+P1 a5h covered pending positions 1
+P1 a5v covered pending positions 1
+P1 a6h covered pending positions 1
+P1 a6v covered pending positions 1
+P1 b1h covered pending positions 1
+P1 b1v covered pending positions 1
+P1 b2h missing pending positions 1
+P1 b2v covered pending positions 1
+P1 b3h covered pending positions 1
+P1 b3v covered pending positions 1
+P1 b4h covered pending positions 1
+P1 b4v covered pending positions 1
+P1 b5h covered pending positions 1
+P1 b5v covered pending positions 1
+P1 b6h covered pending positions 1
+P1 b6v covered pending positions 1
+P1 c1h covered pending positions 1
+P1 c1v covered pending positions 1
+P1 c2h covered pending positions 1
+P1 c2v covered pending positions 1
+P1 c3h covered pending positions 1
+P1 c3v covered pending positions 1
+P1 c4h covered pending positions 1
+P1 c4v covered pending positions 1
+P1 c5h covered pending positions 1
+P1 c5v covered pending positions 1
+P1 c6h covered pending positions 1
+P1 c6v covered pending positions 1
+P1 d1h covered pending positions 1
+P1 d1v covered pending positions 1
+P1 d2h covered pending positions 1
+P1 d2v covered pending positions 1
+P1 d3h covered pending positions 1
+P1 d3v covered pending positions 1
+P1 d4h covered pending positions 1
+P1 d4v covered pending positions 1
+P1 d5h covered pending positions 1
+P1 d5v covered pending positions 1
+P1 d6h covered pending positions 1
+P1 d6v covered pending positions 1
+P1 e1h covered pending positions 1
+P1 e1v covered pending positions 1
+P1 e2h missing pending positions 1
+P1 e2v covered pending positions 1
+P1 e3h covered pending positions 1
+P1 e3v covered pending positions 1
+P1 e4h covered pending positions 1
+P1 e4v covered pending positions 1
+P1 e5h covered pending positions 1
+P1 e5v covered pending positions 1
+P1 e6h covered pending positions 1
+P1 e6v covered pending positions 1
+P1 f1h covered pending positions 1
+P1 f1v covered pending positions 1
+P1 f2h covered pending positions 1
+P1 f2v covered pending positions 1
+P1 f3h covered pending positions 1
+P1 f3v covered pending positions 1
+P1 f4h covered pending positions 1
+P1 f4v covered pending positions 1
+P1 f5h covered pending positions 1
+P1 f5v covered pending positions 1
+P1 f6h covered pending positions 1
+P1 f6v covered pending positions 1
+Distinct positions 59025 expansions 101179 sources {'direct': 20298, 'earlier': 9930, 'P2': 1497, 'all': 1462, 'goal': 25833, 'missing': 1, 'incomplete': 4}
+First moves covered 72 of 75 tested out of 75 legal openings. Open leaves 1

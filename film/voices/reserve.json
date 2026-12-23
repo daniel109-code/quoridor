@@ -1,0 +1,20 @@
+[
+  {
+    "text": "The defender shuttles. Placing a wall or doubling back costs the turn you saved.",
+    "phonemes": "ðə dᵻfˈɛndəɹ ʃˈʌɾəlz. plˈeɪsɪŋ ə wˈɔːl ɔːɹ dˈʌblɪŋ bˈæk kˈɔsts ðə tˈɜːn juː sˈeɪvd.",
+    "path": "voices/4ee146a1418832ed.wav",
+    "dt": 4.67
+  },
+  {
+    "text": "That limits forced savings to one turn.",
+    "phonemes": "ðæt lˈɪmɪts fˈɔːɹst sˈeɪvɪŋz tə wˈʌn tˈɜːn.",
+    "path": "voices/05480ffb3843ac4d.wav",
+    "dt": 2.06
+  },
+  {
+    "text": "With two defending walls left on nine by nine, even that requires an immediate, useful jump.",
+    "phonemes": "wɪð tˈuː dᵻfˈɛndɪŋ wˈɔːlz lˈɛft ˌɔn nˈaɪn baɪ nˈaɪn, ˈiːvən ðæt ɹᵻkwˈaɪəɹz ən ɪmˈiːdɪət, jˈuːsfəl ʤˈʌmp.",
+    "path": "voices/b9d9796367e952bc.wav",
+    "dt": 6.145
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "text": "For bigger boards, I changed the question. What does a winning plan actually depend on?",
+    "phonemes": "fɔːɹ bˈɪɡəɹ bˈɔːɹdz, aɪ ʧˈeɪnʤd ðə kwˈɛsʧən. wˌʌt dˈʌz ə wˈɪnɪŋ plˈæn ˈækʧuːəli dᵻpˈɛnd ˈɔn?",
+    "path": "voices/c9f9ba8d39a520f9.wav",
+    "dt": 4.975
+  },
+  {
+    "text": "Only two walls can block this step.",
+    "phonemes": "ˈoʊnli tˈuː wˈɔːlz kæn blˈɑːk ðɪs stˈɛp.",
+    "path": "voices/b2bc07771769f6a9.wav",
+    "dt": 1.875
+  },
+  {
+    "text": "Can I ignore distant walls for the whole plan?",
+    "phonemes": "kæn aɪ ɪɡnˈɔːɹ dˈɪstənt wˈɔːlz fəɹðə hˈoʊl plˈæn?",
+    "path": "voices/918a38788385fe65.wav",
+    "dt": 2.45
+  }
+]

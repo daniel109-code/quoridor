@@ -1,0 +1,31 @@
+1 You're Orange. You're racing|to the bottom of this board.
+23 For Green, I have to answer|every legal reply.
+26 Standard Quoridor has|nine rows, nine columns,
+33 whenever different patterns left|the same information along the boundary.
+35 eliminated about one position|per million.
+37 Flood green ink down|from the goal, through open gaps.
+46 Mark positions where Green|can win immediately.
+63 Adding walls to both sides|is different.
+72 squeezed repeated answers|into short runs.
+73 Different cores handled separate blocks.
+76 Both programs agreed on every|opening move in Slatton's table.
+85 What does a winning plan|actually depend on?
+92 then tested which requirements|I could drop.
+100 checking the last eight bits|only for survivors.
+107 For instance, with one unknown wall|and two detours,
+108 only placements cutting both|can destroy both options.
+115 That gave over 20,000|wrong answers in one sample.
+120 sharing work wherever|shortest paths merged.
+124 I proved that once your opponent|runs out of walls,
+125 a three-step lead guarantees victory|if you move next.
+134 Placing a wall or doubling back|costs the turn you saved.
+137 even that requires|an immediate, useful jump.
+141 I could certify|protected routes like this one.
+172 Trying previously successful walls first
+205 Suppose Green walks five times|before placing one.
+208 Orange could finish immediately|in all but 15.
+210 Here, Orange could win by 60|against 60 of 61 replies.
+215 From the start, I directly checked|Orange wins by 60
+219 Three starts led to this same|unresolved puzzle,
+221 Who wins 7×7 with five walls each?|Still open.
+235 And sometimes, one little step|was enough to break the whole thing.

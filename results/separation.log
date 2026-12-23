@@ -1,0 +1,36 @@
+After d1 e8 e1 e7 e2 e6 e3 e5 e4 d5 e5 f5 a2v g3v e1h f1v a5h h4h b7h b3h c8h g6v f6v a8h e7h g8h e2v b6h e4h a4v a7v h2h
+P1 shortest-path squares d5 e5 d6 e6 d7 e7 d8 e8 e9
+P2 shortest-path squares g1 g2 g3 g4 f5 g5
+P1 on e5, P2 on f5, P1 to move. Distances 6 and 5.
+P1 wins in 11 plies.
+  d5 gives P2 in 10 plies including the move.
+  g5 gives P1 in 11 plies including the move.
+  e6 gives P2 in 10 plies including the move.
+  One optimal line is g5 e5 g6 d5 g7 d4 g8 d3 f8 d2 f9
+Checked replay of 43 plies.
+After e2 e8 e3 e7 e4 e6 e5 d6 e6 f6 e5 a2v g3v e1h f1v a5h h4h b7h b3h c8h g6v f6v a8h e7h g8h e2v b6h e4h a4v a7v h2h
+P1 shortest-path squares d5 e5 d6 e6 d7 e7 d8 e8 e9
+P2 shortest-path squares g1 g2 g3 g4 f5 g5 f6
+P1 on e5, P2 on f6, P2 to move. Distances 6 and 6.
+P1 wins in 12 plies.
+  f5 gives P1 in 12 plies including the move.
+  e6 gives P1 in 12 plies including the move.
+  f7 gives P1 in 12 plies including the move.
+  One optimal line is f5 g5 e5 g6 d5 g7 d4 g8 d3 f8 d2 f9
+Checked replay of 43 plies.
+After f1 e8 f2 e7 f3 e6 f4 e5 f5 g5 f6 f5 a2v g3v e1h f1v a5h h4h b7h b3h c8h g6v f6v a8h e7h g8h e2v b6h e4h a4v a7v h2h
+P1 shortest-path squares d6 e6 f6 d7 e7 f7 d8 e8 e9
+P2 shortest-path squares g1 g2 g3 g4 f5 g5
+P1 on f6, P2 on f5, P1 to move. Distances 6 and 5.
+P1 wins in 11 plies.
+  e5 gives P2 in 10 plies including the move.
+  g5 gives P1 in 11 plies including the move.
+  e6 gives P2 in 10 plies including the move.
+  f7 gives P2 in 10 plies including the move.
+  One optimal line is g5 e5 g6 d5 g7 d4 g8 d3 f8 d2 f9
+Checked replay of 43 plies.
+128 layouts, 1210326 legal nonterminal positions, 5 drawn.
+Naive race verdict wrong 20799 times, including 15 of 807534 with disjoint shortest paths.
+Contact test decided 1184706 including 82359 ties and 807305 with disjoint shortest paths.
+With both distances above four, decided 489647 of 514980 including 264954 beyond both earlier criteria.
+PASS every covered outcome and time bound agrees with retrograde play.

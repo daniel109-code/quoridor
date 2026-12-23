@@ -1,0 +1,22 @@
+recipes/rush-cross replay 135 games
+POSITIONS 125/135 solved in 34879787 nodes, 135 searched, 0 reused confirmed 125 claims 4197572 SHA256 bfe743f58a1960b0ad82cfab1afad7b26ba6fefe501954596e630e3c2cfac677
+Matched the original proof digest and all query results.
+Recipe recipes/rush-cross 4197572 claims 125 positions
+recipes/rush-close replay 10 games
+POSITIONS 7/10 solved in 55806134 nodes, 10 searched, 0 reused confirmed 7 claims 6517291 SHA256 382ead59358da83e4a8fa3a2e5aa82e2f1a776b8fcca5ab9b9aecbd99bab99ee
+Matched the original proof digest and all query results.
+Recipe recipes/rush-close 6517291 claims 7 positions
+recipes/rush-switch replay 67 games
+POSITIONS 63/67 solved in 17734695 nodes, 66 searched, 1 reused confirmed 63 claims 2428228 SHA256 03af081bb036b2890dcaabd200c638b81499c80197ed1ddaef63b1fd2087923b
+Matched the original proof digest and all query results.
+Recipe recipes/rush-switch 2428228 claims 63 positions
+recipes/rush-right replay 5 games
+POSITIONS 5/5 solved in 49979830 nodes, 5 searched, 0 reused confirmed 5 claims 6360164 SHA256 8bfa83d238b34f7fddde23529e4a7a7957612afcd9775e5ca2ee2c06a09b2993
+Matched the original proof digest and all query results.
+Recipe recipes/rush-right 6360164 claims 5 positions
+Start d2 d6 d3 d5 f1h d4 d5 d5h P1 choices 68 of 68 all open
+Start d2 d6 d3 d5 b1h d4 d5 d5h P1 choices 67 of 67 all open
+Additional files 4 and claims 19503255
+Positions 134 expanded replies 0 evidence {'direct': 134}
+Open leaves 0
+ACCEPT P2 win by ply 60 after each opening listed.

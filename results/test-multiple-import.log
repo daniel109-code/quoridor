@@ -1,0 +1,12 @@
+mkdir -p build/seven
+g++ -std=c++20 -O3 -march=native -Wall -DFIXED_SEVEN -DVECTOR_BANK -DJOURNAL -DTAPE zone.cpp -o build/seven/stream
+mkdir -p build/seven
+g++ -std=c++20 -O3 -march=native -Wall -DFIXED_SEVEN -DVECTOR_BANK -DJOURNAL -DTAPE -DSPREAD zone.cpp -o build/seven/streamwide
+python3 test_import.py --bin build/seven --verify build/verifyboth
+broad multiple stdin imports equal file imports, five malformed combinations rejected
+broad base visit count 180 records 157 new visits per order 1, three orders verified
+broad multiple sources, smaller denial bound and two non-applicable claims checked, 10 malformed or incompatible inputs rejected and invalid game claim caught
+single multiple stdin imports equal file imports, five malformed combinations rejected
+single base visit count 348 records 272 new visits per order 1, three orders verified
+single multiple sources, smaller denial bound and two non-applicable claims checked, 10 malformed or incompatible inputs rejected and invalid game claim caught
+All checks passed.

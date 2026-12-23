@@ -1,0 +1,42 @@
+Which Move Wins? The Race to Solve Quoridor
+
+You’re Orange. Do you race forward, or build a wall behind you? One move gives away a win.
+
+The investigation starts with six missing answers in Grant Slatton’s table. Follow the pawns to see how to work backward, reuse one proof on different boards and spot a jump that beats the shorter route. The ending shows exactly what was checked on 7×7 and why the five-wall opening remains unresolved here.
+
+A turn means one action by one player. “My work” refers to the implementations, arguments and experiments developed or adapted for this investigation. Earlier results and methods are credited in the video and the sources below.
+
+00:00 Which move wins?
+00:22 How to play and what a proof needs
+00:58 Where 44,000 years came from
+01:24 What Grant Slatton already knew
+01:48 Solving games backwards
+02:36 Fitting trillions of positions on disk
+03:01 The six missing results
+03:24 One proof for many boards
+04:42 Why the shorter path can lose
+06:05 A wall that blocks a wall
+07:23 Checking every required reply
+07:37 The answer to the opening puzzle
+08:13 What changes with a fifth wall
+08:55 Where the proof stopped
+09:26 How long could a win take?
+
+Sources and earlier work
+
+Grant Slatton, Solving Quoridor
+https://grantslatton.com/solving-quoridor
+Grant Slatton’s solver
+https://github.com/grantslatton/quoridor-solving
+jh85 / smallgames
+https://github.com/jh85/smallgames/tree/main/quoridor
+Not-Ethan / barricades
+https://github.com/Not-Ethan/barricades
+napolocreed / quoridor_3x9
+https://github.com/napolocreed/quoridor_3x9
+1GeV / quoridor-research
+https://github.com/1GeV/quoridor-research
+1GeV’s formal argument in Lean
+https://github.com/1GeV/quoridor-research/blob/main/research/ongoing/PhaseHorizon.lean
+
+The investigation and video were produced with AI assistance. The animation uses original diagrams and a custom renderer. Narration was synthesized locally with Kokoro-82M. Music and sound effects were composed for this video.

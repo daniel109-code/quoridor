@@ -1,0 +1,9 @@
+width=7 height=7 walls=4 target=P2
+plies=42 PROVEN move=- t=21 spend=4 nodes=40946165 hits=4830772 reuse=15909694 simplified=17534 race=306787 walls=9077346 skipped=154463319 pass=2705414/2711836 time=265.145
+shift 2246457/2567738 pairs 0 failed 0
+shared wall replies 3416769
+shared wall covers 23150462/9189991 in 2130710
+advice 76434 retried 30
+removed route blockers 1298826 redundant step blockers 313537
+shared pawn replies 4308596
+tape claims 4498052 live slots 1282015

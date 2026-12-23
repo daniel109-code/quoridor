@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Could I settle races by counting steps? That gave over twenty thousand wrong answers in one sample.",
+    "phonemes": "kʊd aɪ sˈɛɾəl ɹˈeɪsᵻz baɪ kˈaʊntɪŋ stˈɛps? ðæt ɡˈeɪv ˌoʊvəɹ twˈɛnti θˈaʊzənd ɹˈɔŋ ˈænsəɹz ɪn wˈʌn sˈæmpəl.",
+    "path": "voices/160357f9356ec531.wav",
+    "dt": 6.11
+  },
+  {
+    "text": "Green needs eight steps. Orange needs five.",
+    "phonemes": "ɡɹˈiːn nˈiːdz ˈeɪt stˈɛps. ˈɔɹɪnʤ nˈiːdz fˈaɪv.",
+    "path": "voices/e94d7af09e566654.wav",
+    "dt": 2.865
+  },
+  {
+    "text": "Green wins. Only this sideways jump works.",
+    "phonemes": "ɡɹˈiːn wˈɪnz. ˈoʊnli ðɪs sˈaɪdweɪz ʤˈʌmp wˈɜːks.",
+    "path": "voices/459f40952e7dd938.wav",
+    "dt": 2.8
+  }
+]

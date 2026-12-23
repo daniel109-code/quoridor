@@ -1,0 +1,12 @@
+7x7 five each, P2 central response until the first P1 wall, legal positions only
+Distinct first wall positions 1800 immediate wins 665 must check directly 188 can try to advance 947
+Ply 1 {'can advance': 35, 'goals': 0, 'next pawn reused': 103, 'next wall obligations': 2392, 'blocked': 1} distinct next walls 1245
+Ply 3 {'can advance': 105, 'goals': 0, 'next pawn reused': 342, 'next wall obligations': 7176, 'blocked': 3} distinct next walls 3705
+Ply 5 {'can advance': 176, 'goals': 0, 'next pawn reused': 584, 'next wall obligations': 12024, 'blocked': 6, 'contact or jump': 34} distinct next walls 6231
+Ply 7 {'can advance': 248, 'goals': 2390, 'next pawn reused': 629, 'next wall obligations': 14682, 'blocked': 10, 'contact or jump': 102} distinct next walls 7648
+Ply 9 {'can advance': 383, 'goals': 26128, 'next pawn reused': 30, 'next wall obligations': 1337, 'blocked': 15, 'contact or jump': 2} distinct next walls 743
+Ply 11 {'blocked': 15} distinct next walls 0
+Total next pawn reuses 1688
+Additional winning moves 28518
+Double wall sequences 37611 distinct end positions 19572
+This reduction still requires solving its subgames.

@@ -1,0 +1,15 @@
+sources 62 moves 149
+DRAFT. Search results assumed for planning.
+Start d2 d6 d3 d5 b2h c5h c3 d4 covered 66 of 67 gaps c4
+Start d2 d6 d3 d5 b2h c5h d4 d3 covered 67 of 68 gaps d2h
+Start d2 d6 d3 d5 b2h c5h d2h d4 covered 63 of 64 gaps d5
+Start d2 d6 d3 d5 b2h c5h e3 d4 covered 68 of 68 gaps
+Start d2 d6 d3 d5 b2h c5h covered 65 of 68 gaps c3 d4 d2h
+Distinct missing 11 steps {'all': 46, 'choice': 44, 'proof': 2810, 'open': 22, 'goal': 2}
+DRAFT. Search results assumed for planning.
+Start d2 d6 d3 d5 b2h c5h c3 d4 covered 66 of 67 gaps c4
+Start d2 d6 d3 d5 b2h c5h d4 d3 covered 67 of 68 gaps d2h
+Start d2 d6 d3 d5 b2h c5h d2h d4 covered 63 of 64 gaps d5
+Start d2 d6 d3 d5 b2h c5h e3 d4 covered 68 of 68 gaps
+Start d2 d6 d3 d5 b2h c5h covered 65 of 68 gaps c3 d4 d2h
+Distinct missing 11 steps {'all': 46, 'choice': 44, 'proof': 2810, 'open': 22, 'goal': 2}

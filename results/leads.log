@@ -1,0 +1,93 @@
+lead 6x6 P1=1 extra=0 P1 turns=6 result=6 required=0 action=d2 nodes=95 cpu=0.000
+tape claims 84 live slots 60
+mark: 84 of 84 records kept (100.00%)
+copy: 84 of 84 records kept (100.00%)
+ACCEPT_LEAD 6x6 stock=1 target=P1 lead=0 plies=11 WIN records=84
+Both strategies meet at ply 11. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 6x6 P1=2 extra=0 P1 turns=9 result=9 required=2 action=d2 nodes=3023 cpu=0.003
+tape claims 1005 live slots 767
+mark: 881 of 1005 records kept (87.66%)
+copy: 881 of 1005 records kept (87.66%)
+ACCEPT_LEAD 6x6 stock=2 target=P1 lead=0 plies=17 WIN records=881
+Both strategies meet at ply 17. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 6x6 P1=3 extra=1 P1 turns=14 result=-14 required=3 action=- nodes=42800 cpu=0.042
+tape claims 18389 live slots 15321
+mark: 13632 of 18389 records kept (74.13%)
+copy: 13632 of 18389 records kept (74.13%)
+ACCEPT_LEAD 6x6 stock=3 target=P1 lead=1 plies=27 NO_WIN_WITHIN_BOUND records=13632
+lead 6x6 P1=3 extra=2 P1 turns=14 result=14 required=3 action=d2 nodes=321068 cpu=0.285
+tape claims 60258 live slots 43808
+mark: 25721 of 60258 records kept (42.68%)
+copy: 25721 of 60258 records kept (42.68%)
+ACCEPT_LEAD 6x6 stock=3 target=P1 lead=2 plies=27 WIN records=25721
+Both strategies meet at ply 27. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 7x7 P1=1 extra=0 P2 turns=8 result=8 required=1 action=- nodes=275 cpu=0.001
+tape claims 208 live slots 177
+mark: 208 of 208 records kept (100.00%)
+copy: 208 of 208 records kept (100.00%)
+ACCEPT_LEAD 7x7 stock=1 target=P2 lead=0 plies=16 WIN records=208
+Both strategies meet at ply 16. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 7x7 P1=2 extra=0 P2 turns=11 result=11 required=2 action=- nodes=5299 cpu=0.005
+tape claims 3123 live slots 2672
+mark: 3039 of 3123 records kept (97.31%)
+copy: 3039 of 3123 records kept (97.31%)
+ACCEPT_LEAD 7x7 stock=2 target=P2 lead=0 plies=22 WIN records=3039
+Both strategies meet at ply 22. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 7x7 P1=3 extra=1 P2 turns=15 result=-15 required=3 action=d2 nodes=174307 cpu=0.198
+tape claims 68837 live slots 56403
+mark: 27347 of 68837 records kept (39.73%)
+copy: 27347 of 68837 records kept (39.73%)
+ACCEPT_LEAD 7x7 stock=3 target=P2 lead=1 plies=30 NO_WIN_WITHIN_BOUND records=27347
+lead 7x7 P1=3 extra=2 P2 turns=15 result=15 required=3 action=- nodes=754429 cpu=0.790
+tape claims 134344 live slots 88702
+mark: 69550 of 134344 records kept (51.77%)
+copy: 69550 of 134344 records kept (51.77%)
+ACCEPT_LEAD 7x7 stock=3 target=P2 lead=2 plies=30 WIN records=69550
+Both strategies meet at ply 30. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 8x8 P1=1 extra=0 P1 turns=8 result=8 required=0 action=e2 nodes=201 cpu=0.000
+tape claims 170 live slots 140
+mark: 170 of 170 records kept (100.00%)
+copy: 170 of 170 records kept (100.00%)
+ACCEPT_LEAD 8x8 stock=1 target=P1 lead=0 plies=15 WIN records=170
+Both strategies meet at ply 15. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 8x8 P1=2 extra=0 P1 turns=11 result=11 required=2 action=e2 nodes=7216 cpu=0.006
+tape claims 2651 live slots 2314
+mark: 2592 of 2651 records kept (97.77%)
+copy: 2592 of 2651 records kept (97.77%)
+ACCEPT_LEAD 8x8 stock=2 target=P1 lead=0 plies=21 WIN records=2592
+Both strategies meet at ply 21. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 8x8 P1=3 extra=0 P1 turns=18 result=-18 required=3 action=- nodes=69178 cpu=0.054
+tape claims 26874 live slots 23328
+mark: 16771 of 26874 records kept (62.41%)
+copy: 16771 of 26874 records kept (62.41%)
+ACCEPT_LEAD 8x8 stock=3 target=P1 lead=0 plies=35 NO_WIN_WITHIN_BOUND records=16771
+lead 8x8 P1=3 extra=1 P1 turns=18 result=18 required=3 action=e2 nodes=323470 cpu=0.321
+tape claims 54871 live slots 48935
+mark: 33126 of 54871 records kept (60.37%)
+copy: 33126 of 54871 records kept (60.37%)
+ACCEPT_LEAD 8x8 stock=3 target=P1 lead=1 plies=35 WIN records=33126
+Both strategies meet at ply 35. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 9x9 P1=1 extra=0 P2 turns=10 result=10 required=1 action=- nodes=439 cpu=0.001
+tape claims 336 live slots 298
+mark: 336 of 336 records kept (100.00%)
+copy: 336 of 336 records kept (100.00%)
+ACCEPT_LEAD 9x9 stock=1 target=P2 lead=0 plies=20 WIN records=336
+Both strategies meet at ply 20. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 9x9 P1=2 extra=0 P2 turns=13 result=13 required=2 action=- nodes=11101 cpu=0.009
+tape claims 6191 live slots 5539
+mark: 6133 of 6191 records kept (99.06%)
+copy: 6133 of 6191 records kept (99.06%)
+ACCEPT_LEAD 9x9 stock=2 target=P2 lead=0 plies=26 WIN records=6133
+Both strategies meet at ply 26. Reflections 0, shifts 0, routes 1, distance arguments 0.
+lead 9x9 P1=3 extra=0 P2 turns=18 result=-18 required=3 action=e2 nodes=35508 cpu=0.033
+tape claims 12502 live slots 10415
+mark: 3206 of 12502 records kept (25.64%)
+copy: 3206 of 12502 records kept (25.64%)
+ACCEPT_LEAD 9x9 stock=3 target=P2 lead=0 plies=36 NO_WIN_WITHIN_BOUND records=3206
+lead 9x9 P1=3 extra=1 P2 turns=18 result=18 required=3 action=- nodes=699309 cpu=0.699
+tape claims 170880 live slots 131938
+mark: 122542 of 170880 records kept (71.71%)
+copy: 122542 of 170880 records kept (71.71%)
+ACCEPT_LEAD 9x9 stock=3 target=P2 lead=1 plies=36 WIN records=122542
+Both strategies meet at ply 36. Reflections 0, shifts 0, routes 1, distance arguments 0.
+12 minimal wall leads, 16 claims checked.

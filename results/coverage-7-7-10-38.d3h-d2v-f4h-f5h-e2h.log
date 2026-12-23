@@ -1,0 +1,34 @@
+AUDIT 7x7 stock=10 target=P2 turns=15 sign=-1 total=33 prefix=3,21,66,78,35,91,17,11,28,
+COVER 0 records=47260 remaining=32 reply=69
+COVER 1 records=47289 remaining=31 reply=69
+COVER 6 records=48276 remaining=30 reply=0
+COVER 7 records=48284 remaining=29 reply=69
+COVER 8 records=48844 remaining=28 reply=69
+COVER 12 records=48862 remaining=27 reply=69
+COVER 13 records=48867 remaining=26 reply=69
+COVER 18 records=48876 remaining=25 reply=69
+COVER 19 records=48880 remaining=24 reply=69
+COVER 24 records=49144 remaining=23 reply=69
+COVER 25 records=49150 remaining=22 reply=69
+COVER 26 records=52583 remaining=21 reply=172
+COVER 30 records=52623 remaining=20 reply=69
+COVER 31 records=52631 remaining=19 reply=69
+COVER 32 records=53662 remaining=18 reply=172
+COVER 64 records=53671 remaining=17 reply=69
+COVER 65 records=53679 remaining=16 reply=69
+COVER 69 records=53681 remaining=15 reply=73
+COVER 70 records=53690 remaining=14 reply=69
+COVER 71 records=53698 remaining=13 reply=69
+COVER 73 records=53699 remaining=12 reply=69
+COVER 79 records=53699 remaining=11 reply=69
+COVER 76 records=53714 remaining=10 reply=69
+COVER 77 records=53729 remaining=9 reply=69
+COVER 82 records=53740 remaining=8 reply=69
+COVER 83 records=53749 remaining=7 reply=69
+COVER 88 records=53757 remaining=6 reply=69
+COVER 89 records=53763 remaining=5 reply=69
+COVER 90 records=53771 remaining=4 reply=69
+COVER 94 records=53786 remaining=3 reply=69
+COVER 95 records=54032 remaining=2 reply=69
+COVER 96 records=54173 remaining=1 reply=69
+COVERED 32/33 missing=132,

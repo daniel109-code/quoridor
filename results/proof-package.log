@@ -1,0 +1,341 @@
+ACCEPT 6x6 stock=0 target=P1 plies=7 NO_WIN_WITHIN_BOUND records=7
+ACCEPT 6x6 stock=0 target=P1 plies=9 WIN records=15
+ACCEPT 6x6 stock=1 target=P1 plies=9 NO_WIN_WITHIN_BOUND records=60
+ACCEPT 6x6 stock=1 target=P1 plies=11 WIN records=124
+ACCEPT 6x6 stock=2 target=P1 plies=15 NO_WIN_WITHIN_BOUND records=2674
+ACCEPT 6x6 stock=2 target=P1 plies=17 WIN records=1220
+ACCEPT 6x6 stock=3 target=P1 plies=25 NO_WIN_WITHIN_BOUND records=44637
+ACCEPT 6x6 stock=3 target=P1 plies=27 WIN records=26844
+ACCEPT 7x7 stock=0 target=P2 plies=10 NO_WIN_WITHIN_BOUND records=10
+ACCEPT 7x7 stock=0 target=P2 plies=12 WIN records=20
+ACCEPT 7x7 stock=1 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=212
+ACCEPT 7x7 stock=1 target=P2 plies=16 WIN records=344
+ACCEPT 7x7 stock=2 target=P2 plies=20 NO_WIN_WITHIN_BOUND records=3118
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=3472
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=19942
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=57069
+ACCEPT 8x8 stock=0 target=P1 plies=11 NO_WIN_WITHIN_BOUND records=11
+ACCEPT 8x8 stock=0 target=P1 plies=13 WIN records=21
+ACCEPT 8x8 stock=1 target=P1 plies=13 NO_WIN_WITHIN_BOUND records=82
+ACCEPT 8x8 stock=1 target=P1 plies=15 WIN records=233
+ACCEPT 8x8 stock=2 target=P1 plies=19 NO_WIN_WITHIN_BOUND records=6335
+ACCEPT 8x8 stock=2 target=P1 plies=21 WIN records=3477
+ACCEPT 8x8 stock=3 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=122444
+ACCEPT 8x8 stock=3 target=P1 plies=35 WIN records=40851
+ACCEPT 9x9 stock=0 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=14
+ACCEPT 9x9 stock=0 target=P2 plies=16 WIN records=27
+ACCEPT 9x9 stock=1 target=P2 plies=18 NO_WIN_WITHIN_BOUND records=305
+ACCEPT 9x9 stock=1 target=P2 plies=20 WIN records=557
+ACCEPT 9x9 stock=2 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=7138
+ACCEPT 9x9 stock=2 target=P2 plies=26 WIN records=7520
+ACCEPT 9x9 stock=3 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=90808
+ACCEPT 9x9 stock=3 target=P2 plies=36 WIN records=130863
+6x6 with 0 walls each, P1 in 9 plies
+6x6 with 1 walls each, P1 in 11 plies
+6x6 with 2 walls each, P1 in 17 plies
+6x6 with 3 walls each, P1 in 27 plies
+7x7 with 0 walls each, P2 in 12 plies
+7x7 with 1 walls each, P2 in 16 plies
+7x7 with 2 walls each, P2 in 22 plies
+7x7 with 3 walls each, P2 in 30 plies
+8x8 with 0 walls each, P1 in 13 plies
+8x8 with 1 walls each, P1 in 15 plies
+8x8 with 2 walls each, P1 in 21 plies
+8x8 with 3 walls each, P1 in 35 plies
+9x9 with 0 walls each, P2 in 16 plies
+9x9 with 1 walls each, P2 in 20 plies
+9x9 with 2 walls each, P2 in 26 plies
+9x9 with 3 walls each, P2 in 36 plies
+All 16 exact results checked.
+11 valid examples accepted and 46 invalid examples rejected by 1 checker builds
+mkdir -p portable
+g++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas -DVECTOR_BANK -DPORTABLE_BANK -DSPREAD -DTAPE -DJOURNAL zone.cpp -o portable/streamwide
+g++ -std=c++20 -O3 -Wall -Wno-unknown-pragmas verify.cpp -o portable/verify
+width=6 height=6 walls=0 target=P1
+plies=7 refuted move=- t=-4 spend=0 nodes=11 hits=0 reuse=0 simplified=0 race=0 walls=0 skipped=0 pass=0/0 time=0.106
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 2
+tape claims 7 live slots 6
+ACCEPT 6x6 stock=0 target=P1 plies=7 NO_WIN_WITHIN_BOUND records=7
+width=6 height=6 walls=0 target=P1
+plies=9 PROVEN move=d2 t=5 spend=0 nodes=15 hits=0 reuse=0 simplified=0 race=1 walls=0 skipped=0 pass=0/0 time=0.112
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 9
+tape claims 15 live slots 11
+ACCEPT 6x6 stock=0 target=P1 plies=9 WIN records=15
+width=6 height=6 walls=1 target=P1
+plies=9 refuted move=- t=-5 spend=1 nodes=82 hits=2 reuse=1 simplified=0 race=5 walls=13 skipped=130 pass=3/3 time=0.130
+shift 1/1 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 2
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 16
+tape claims 60 live slots 55
+ACCEPT 6x6 stock=1 target=P1 plies=9 NO_WIN_WITHIN_BOUND records=60
+width=6 height=6 walls=1 target=P1
+plies=11 PROVEN move=d2 t=6 spend=0 nodes=158 hits=9 reuse=12 simplified=0 race=22 walls=30 skipped=364 pass=8/8 time=0.121
+shift 6/6 pairs 0 failed 0
+shared wall replies 18
+shared wall covers 0/0 in 5
+removed route blockers 6 redundant step blockers 5
+shared pawn replies 61
+tape claims 124 live slots 95
+ACCEPT 6x6 stock=1 target=P1 plies=11 WIN records=124
+width=6 height=6 walls=2 target=P1
+plies=15 refuted move=- t=-8 spend=2 nodes=7623 hits=901 reuse=1722 simplified=23 race=306 walls=1652 skipped=18733 pass=430/431 time=0.184
+shift 468/471 pairs 0 failed 0
+shared wall replies 503
+shared wall covers 984/860 in 260
+removed route blockers 227 redundant step blockers 108
+shared pawn replies 1414
+tape claims 4233 live slots 3739
+ACCEPT 6x6 stock=2 target=P1 plies=15 NO_WIN_WITHIN_BOUND records=4233
+width=6 height=6 walls=2 target=P1
+plies=17 PROVEN move=d2 t=9 spend=2 nodes=6384 hits=787 reuse=1302 simplified=0 race=352 walls=1497 skipped=15603 pass=354/356 time=0.155
+shift 542/549 pairs 0 failed 0
+shared wall replies 617
+shared wall covers 468/343 in 174
+removed route blockers 325 redundant step blockers 121
+shared pawn replies 1791
+tape claims 1402 live slots 1038
+ACCEPT 6x6 stock=2 target=P1 plies=17 WIN records=1402
+width=6 height=6 walls=3 target=P1
+plies=25 refuted move=- t=-13 spend=3 nodes=100157 hits=14618 reuse=26169 simplified=35 race=1767 walls=23273 skipped=312666 pass=7096/7153 time=0.716
+shift 5857/5961 pairs 0 failed 0
+shared wall replies 5141
+shared wall covers 14168/7814 in 2689
+removed route blockers 3884 redundant step blockers 1477
+shared pawn replies 21518
+tape claims 48874 live slots 42484
+ACCEPT 6x6 stock=3 target=P1 plies=25 NO_WIN_WITHIN_BOUND records=48874
+width=6 height=6 walls=3 target=P1
+plies=27 PROVEN move=d2 t=14 spend=3 nodes=688290 hits=84284 reuse=218637 simplified=529 race=9018 walls=166879 skipped=1772317 pass=43981/44179 time=2.709
+shift 42309/44206 pairs 0 failed 0
+shared wall replies 47643
+shared wall covers 161030/78575 in 28156
+removed route blockers 24849 redundant step blockers 7515
+shared pawn replies 99341
+tape claims 81240 live slots 55440
+ACCEPT 6x6 stock=3 target=P1 plies=27 WIN records=81240
+width=7 height=7 walls=0 target=P2
+plies=10 refuted move=d2 t=-5 spend=0 nodes=13 hits=0 reuse=0 simplified=0 race=1 walls=0 skipped=0 pass=0/0 time=0.104
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 3
+tape claims 10 live slots 9
+ACCEPT 7x7 stock=0 target=P2 plies=10 NO_WIN_WITHIN_BOUND records=10
+width=7 height=7 walls=0 target=P2
+plies=12 PROVEN move=- t=6 spend=0 nodes=20 hits=0 reuse=0 simplified=0 race=3 walls=0 skipped=0 pass=0/0 time=0.307
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 13
+tape claims 20 live slots 16
+ACCEPT 7x7 stock=0 target=P2 plies=12 WIN records=20
+width=7 height=7 walls=1 target=P2
+plies=14 refuted move=d2 t=-7 spend=1 nodes=289 hits=24 reuse=17 simplified=0 race=35 walls=45 skipped=389 pass=7/8 time=0.187
+shift 9/9 pairs 0 failed 0
+shared wall replies 72
+shared wall covers 1/1 in 8
+removed route blockers 3 redundant step blockers 1
+shared pawn replies 81
+tape claims 212 live slots 185
+ACCEPT 7x7 stock=1 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=212
+width=7 height=7 walls=1 target=P2
+plies=16 PROVEN move=- t=8 spend=1 nodes=476 hits=44 reuse=57 simplified=0 race=75 walls=85 skipped=850 pass=13/15 time=0.125
+shift 19/19 pairs 0 failed 0
+shared wall replies 32
+shared wall covers 0/0 in 11
+removed route blockers 10 redundant step blockers 6
+shared pawn replies 190
+tape claims 344 live slots 286
+ACCEPT 7x7 stock=1 target=P2 plies=16 WIN records=344
+width=7 height=7 walls=2 target=P2
+plies=20 refuted move=d2 t=-10 spend=2 nodes=5423 hits=667 reuse=1171 simplified=0 race=450 walls=1257 skipped=18832 pass=289/289 time=0.230
+shift 381/383 pairs 0 failed 0
+shared wall replies 500
+shared wall covers 597/421 in 181
+removed route blockers 397 redundant step blockers 98
+shared pawn replies 1516
+tape claims 3143 live slots 2689
+ACCEPT 7x7 stock=2 target=P2 plies=20 NO_WIN_WITHIN_BOUND records=3143
+width=7 height=7 walls=2 target=P2
+plies=22 PROVEN move=- t=11 spend=2 nodes=9241 hits=906 reuse=2136 simplified=0 race=874 walls=2300 skipped=28239 pass=436/438 time=0.182
+shift 874/879 pairs 0 failed 0
+shared wall replies 947
+shared wall covers 774/365 in 245
+removed route blockers 959 redundant step blockers 168
+shared pawn replies 3337
+tape claims 3620 live slots 3074
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=3620
+width=7 height=7 walls=3 target=P2
+plies=28 refuted move=d2 t=-14 spend=3 nodes=54912 hits=7655 reuse=12222 simplified=9 race=1708 walls=12034 skipped=214870 pass=3361/3366 time=0.565
+shift 4217/4297 pairs 0 failed 0
+shared wall replies 5682
+shared wall covers 11295/4164 in 1276
+removed route blockers 3739 redundant step blockers 670
+shared pawn replies 15306
+tape claims 28945 live slots 25278
+ACCEPT 7x7 stock=3 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=28945
+width=7 height=7 walls=3 target=P2
+plies=30 PROVEN move=- t=15 spend=3 nodes=1423074 hits=177537 reuse=500601 simplified=1217 race=20196 walls=312985 skipped=4881505 pass=84533/84678 time=5.698
+shift 92025/101113 pairs 0 failed 0
+shared wall replies 147317
+shared wall covers 666216/212486 in 61202
+removed route blockers 58989 redundant step blockers 11337
+shared pawn replies 222803
+tape claims 140412 live slots 92978
+ACCEPT 7x7 stock=3 target=P2 plies=30 WIN records=140412
+width=8 height=8 walls=0 target=P1
+plies=11 refuted move=- t=-6 spend=0 nodes=14 hits=0 reuse=0 simplified=0 race=1 walls=0 skipped=0 pass=0/0 time=0.198
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 3
+tape claims 11 live slots 10
+ACCEPT 8x8 stock=0 target=P1 plies=11 NO_WIN_WITHIN_BOUND records=11
+width=8 height=8 walls=0 target=P1
+plies=13 PROVEN move=e2 t=7 spend=0 nodes=21 hits=0 reuse=0 simplified=0 race=3 walls=0 skipped=0 pass=0/0 time=0.119
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 13
+tape claims 21 live slots 17
+ACCEPT 8x8 stock=0 target=P1 plies=13 WIN records=21
+width=8 height=8 walls=1 target=P1
+plies=13 refuted move=- t=-7 spend=1 nodes=120 hits=6 reuse=1 simplified=0 race=13 walls=19 skipped=266 pass=3/3 time=0.396
+shift 3/3 pairs 0 failed 0
+shared wall replies 2
+shared wall covers 0/0 in 3
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 27
+tape claims 82 live slots 79
+ACCEPT 8x8 stock=1 target=P1 plies=13 NO_WIN_WITHIN_BOUND records=82
+width=8 height=8 walls=1 target=P1
+plies=15 PROVEN move=e2 t=8 spend=0 nodes=313 hits=32 reuse=28 simplified=0 race=57 walls=64 skipped=1102 pass=12/12 time=0.067
+shift 17/17 pairs 0 failed 0
+shared wall replies 44
+shared wall covers 0/0 in 9
+removed route blockers 8 redundant step blockers 8
+shared pawn replies 119
+tape claims 233 live slots 198
+ACCEPT 8x8 stock=1 target=P1 plies=15 WIN records=233
+width=8 height=8 walls=2 target=P1
+plies=19 refuted move=- t=-10 spend=2 nodes=11937 hits=1632 reuse=3289 simplified=2 race=532 walls=2558 skipped=43003 pass=486/487 time=0.149
+shift 884/897 pairs 0 failed 0
+shared wall replies 867
+shared wall covers 2374/1573 in 384
+removed route blockers 292 redundant step blockers 82
+shared pawn replies 2337
+tape claims 6413 live slots 6039
+ACCEPT 8x8 stock=2 target=P1 plies=19 NO_WIN_WITHIN_BOUND records=6413
+width=8 height=8 walls=2 target=P1
+plies=21 PROVEN move=e2 t=11 spend=2 nodes=14768 hits=1697 reuse=3644 simplified=0 race=949 walls=3881 skipped=49998 pass=559/559 time=0.101
+shift 1755/1793 pairs 0 failed 0
+shared wall replies 1627
+shared wall covers 1286/507 in 368
+removed route blockers 781 redundant step blockers 165
+shared pawn replies 4904
+tape claims 3764 live slots 3233
+ACCEPT 8x8 stock=2 target=P1 plies=21 WIN records=3764
+width=8 height=8 walls=3 target=P1
+plies=33 refuted move=- t=-17 spend=3 nodes=430030 hits=63208 reuse=149573 simplified=252 race=8516 walls=99647 skipped=1985283 pass=23710/23720 time=1.968
+shift 35125/37056 pairs 0 failed 0
+shared wall replies 52895
+shared wall covers 200925/66363 in 17587
+removed route blockers 20612 redundant step blockers 3971
+shared pawn replies 89635
+tape claims 180368 live slots 158461
+ACCEPT 8x8 stock=3 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=180368
+width=8 height=8 walls=3 target=P1
+plies=35 PROVEN move=e2 t=18 spend=3 nodes=624093 hits=88446 reuse=218500 simplified=374 race=11655 walls=147759 skipped=2727295 pass=33382/33401 time=1.033
+shift 48335/52713 pairs 0 failed 0
+shared wall replies 78393
+shared wall covers 316752/108358 in 26702
+removed route blockers 30250 redundant step blockers 4851
+shared pawn replies 101022
+tape claims 74644 live slots 65561
+ACCEPT 8x8 stock=3 target=P1 plies=35 WIN records=74644
+width=9 height=9 walls=0 target=P2
+plies=14 refuted move=e2 t=-7 spend=0 nodes=21 hits=0 reuse=0 simplified=0 race=1 walls=0 skipped=0 pass=0/0 time=0.085
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 4
+tape claims 14 live slots 13
+ACCEPT 9x9 stock=0 target=P2 plies=14 NO_WIN_WITHIN_BOUND records=14
+width=9 height=9 walls=0 target=P2
+plies=16 PROVEN move=- t=8 spend=0 nodes=28 hits=1 reuse=0 simplified=0 race=4 walls=0 skipped=0 pass=0/0 time=0.047
+shift 0/0 pairs 0 failed 0
+shared wall replies 0
+shared wall covers 0/0 in 0
+removed route blockers 0 redundant step blockers 0
+shared pawn replies 20
+tape claims 27 live slots 23
+ACCEPT 9x9 stock=0 target=P2 plies=16 WIN records=27
+width=9 height=9 walls=1 target=P2
+plies=18 refuted move=e2 t=-9 spend=1 nodes=422 hits=31 reuse=25 simplified=0 race=62 walls=66 skipped=839 pass=8/9 time=0.091
+shift 16/16 pairs 0 failed 0
+shared wall replies 133
+shared wall covers 1/1 in 8
+removed route blockers 4 redundant step blockers 2
+shared pawn replies 108
+tape claims 305 live slots 280
+ACCEPT 9x9 stock=1 target=P2 plies=18 NO_WIN_WITHIN_BOUND records=305
+width=9 height=9 walls=1 target=P2
+plies=20 PROVEN move=- t=10 spend=1 nodes=778 hits=78 reuse=95 simplified=0 race=135 walls=146 skipped=2154 pass=18/20 time=0.099
+shift 41/41 pairs 0 failed 0
+shared wall replies 68
+shared wall covers 7/2 in 17
+removed route blockers 14 redundant step blockers 12
+shared pawn replies 333
+tape claims 557 live slots 489
+ACCEPT 9x9 stock=1 target=P2 plies=20 WIN records=557
+width=9 height=9 walls=2 target=P2
+plies=24 refuted move=e2 t=-12 spend=2 nodes=13783 hits=1987 reuse=3544 simplified=0 race=970 walls=2981 skipped=58399 pass=495/495 time=1.128
+shift 1101/1109 pairs 0 failed 0
+shared wall replies 1270
+shared wall covers 2152/1445 in 424
+removed route blockers 763 redundant step blockers 151
+shared pawn replies 3466
+tape claims 7204 live slots 6669
+ACCEPT 9x9 stock=2 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=7204
+width=9 height=9 walls=2 target=P2
+plies=26 PROVEN move=- t=13 spend=2 nodes=21925 hits=2508 reuse=5877 simplified=0 race=1883 walls=5880 skipped=105860 pass=903/906 time=0.480
+shift 2461/2496 pairs 0 failed 0
+shared wall replies 3098
+shared wall covers 3594/1544 in 700
+removed route blockers 1714 redundant step blockers 325
+shared pawn replies 8530
+tape claims 7852 live slots 7023
+ACCEPT 9x9 stock=2 target=P2 plies=26 WIN records=7852
+width=9 height=9 walls=3 target=P2
+plies=34 refuted move=e2 t=-17 spend=3 nodes=402778 hits=49324 reuse=138491 simplified=107 race=12481 walls=92315 skipped=2706847 pass=23864/23871 time=4.390
+shift 37520/39872 pairs 0 failed 0
+shared wall replies 65336
+shared wall covers 211916/63216 in 18514
+removed route blockers 32020 redundant step blockers 4005
+shared pawn replies 102808
+tape claims 169095 live slots 147837
+ACCEPT 9x9 stock=3 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=169095
+width=9 height=9 walls=3 target=P2
+plies=36 PROVEN move=- t=18 spend=3 nodes=876180 hits=101453 reuse=317736 simplified=258 race=22750 walls=206897 skipped=5873018 pass=52516/52539 time=5.245
+shift 80479/86677 pairs 0 failed 0
+shared wall replies 145381
+shared wall covers 538333/146255 in 41318
+removed route blockers 64083 redundant step blockers 6249
+shared pawn replies 219635
+tape claims 170665 live slots 141535
+ACCEPT 9x9 stock=3 target=P2 plies=36 WIN records=170665

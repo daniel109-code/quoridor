@@ -1,0 +1,3 @@
+g++ -std=c++20 -O3 -march=native -Wall auditprefix.cpp -o build/auditprefix
+python3 test_split.py
+84 starts, 2562 first moves and 167468 two-ply lines agree for both targets.

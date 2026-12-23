@@ -1,0 +1,6 @@
+P2 distance from e3 before either wall, with f2h and with f2v (3, 12, 3)
+baseline checked 0 of 6 in 7500000 visits c6da1499431913bb4f19f39aa9e7452f9d1457c4da3010e638d2e98d75213656
+manual checked 5 of 6 in 1869621 visits 95d59ff3c7c6943e9fdb710dec1a970659eaca1c0779704462e2448002c7f29b
+automatic checked 5 of 6 in 1869621 visits 95d59ff3c7c6943e9fdb710dec1a970659eaca1c0779704462e2448002c7f29b
+replay checked 6 of 6 in 553160 visits 89779ce32546f0d552553affd992266154bcd98be91827ee2dc0ce4f67e9a1a2
+Identical manual and automatic streams. Five invalid configurations rejected.

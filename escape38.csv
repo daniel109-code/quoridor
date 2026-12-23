@@ -1,0 +1,75 @@
+opening,turn,move,P2 wins by 38,answer,claim,file
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a1h,yes,f3v,6257765,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a1v,yes,e7,6879180,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a2h,yes,f3v,4644971,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a2v,yes,e7,6207605,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a3h,yes,e7,2334844,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a3v,yes,e7,5863485,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a4h,yes,e7,2071228,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a4v,yes,e7,5510289,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a5h,yes,f3v,3643655,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a5v,yes,e7,4826622,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a6h,yes,e7,1311303,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,a6v,yes,e7,4199617,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b1h,yes,e7,3628119,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b1v,yes,f3v,8137019,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b2h,yes,e7,2811078,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b2v,yes,e7,6447017,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b3h,yes,e7,2348453,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b3v,yes,e7,6084203,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b4h,yes,e7,2091225,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b4v,yes,e7,5627393,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b5h,yes,e7,1684829,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b5v,yes,e7,5197778,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b6h,yes,e7,1333554,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,b6v,yes,e7,4428911,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c1,yes,e7,3202850,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c1h,yes,f3v,3957255,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c1v,yes,f3v,8504714,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c2h,yes,f3v,4857051,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c2v,yes,e7,6490954,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,c5h,yes,f3v,3757654,recipes/ten-break/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,d2,yes,e7,2231384,recipes/ten-break-2/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,d4v,yes,e7,5740719,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,d5v,yes,e7,5360191,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,e1,yes,f3v,2504851,recipes/ten-break-2/recipe.json
+d6h d3h c6v c4v f1h d2v f4h f5h,9,e1v,yes,f3v,7854682,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,e2h,yes,e7,180963,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,f2h,yes,e7,3122485,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,f2v,no,,646467,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h,9,f3v,yes,e7,6104349,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h,9,f6v,yes,e7,4603117,7-7-10-38.f5h-break
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a1h,no,d2,398488,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a1v,no,d2,622469,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a2h,no,d2,353978,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a2v,no,d2,588906,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a3h,no,d2,327777,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a3v,no,d2,569312,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a4h,no,d2,307600,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a4v,no,d2,531760,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a5h,no,e1,239163,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a5v,no,d2,487449,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a6h,no,e1,209723,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,a6v,no,d2,438060,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b1h,no,d2,410281,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b1v,no,d2,631386,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b2h,no,d2,370738,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b2v,no,d2,597473,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b3h,no,d2,339890,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b3v,no,d2,578668,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b4h,no,e1,312262,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b4v,no,d2,542623,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b5h,no,d2,257384,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b5v,no,d2,503187,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b6h,no,d2,233051,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,b6v,no,d2,453311,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,c1h,no,c1,422849,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,c1v,no,d2,640382,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,c2h,no,d2,390115,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,c2v,no,c1,613290,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,c5h,no,d2,291041,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,d4v,no,d2,556253,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,d5v,no,d2,519825,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,e1v,no,d2,646466,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,e7,no,e1v,195709,7-7-10-38.f5h-resist-f2v
+d6h d3h c6v c4v f1h d2v f4h f5h f2v,10,f6v,no,d2,472440,7-7-10-38.f5h-resist-f2v

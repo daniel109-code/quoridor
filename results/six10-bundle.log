@@ -1,0 +1,9 @@
+No errors detected in compressed data of result.zip.
+6x6/10  1752 positions checked. Opening winner P1.
+After d2 d5 P1 to move winner P1
+P1 d3 c1h e1h d4h c4v
+P2 c2 d1 e2 a1h b1h d1h a2h b2h c2h d2h e2h a3h b3h c3h d3h e3h a4h b4h c4h e4h a5h b5h c5h d5h e5h a1v b1v c1v d1v e1v a2v b2v c2v d2v e2v a3v b3v c3v d3v e3v a4v b4v d4v e4v a5v b5v c5v d5v e5v
+6x6/10 850 distinct situations after 1850 first-wall histories. Forward blocked in 34, legal with no winning advance in 22. A wall reply is necessary in 23.
+6x6 with 10 walls each, opening d2. 53 legal replies, minimum covers none
+  A wall is necessary after c2h c3h e5h a2v b2v c2v
+185dd998de4489e67d60b1c8dabea607084e9e82ccf7300f3d585787fae76f20  ../../Quoridor-6x6-ten.zip

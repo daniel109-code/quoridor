@@ -1,0 +1,10 @@
+3x9 total-stock checks on 3848 openings. 490 checked with both solvers and 318 against earlier equal-stock games.
+263164 monotonicity checks. Verified 121 starting outcomes, including 31 exact guarantees.
+Winner rule matched all 121 allocations. P1 wins 71 with equal-stock wins below six at [5]
+P1 wins with 6 against 10. This implies wins for all 55 starts giving P1 at least 6.
+All 35 results and exact durations identical for the four combinations of nine and ten walls.
+For all 25 games with six through ten per player, b2 is the only fastest move and wins in 35 plies.
+4x7 total-stock checks on 4323 openings. 0 checked with both solvers and 393 against earlier equal-stock games.
+291764 monotonicity checks. Verified 121 starting outcomes, including 11 exact guarantees.
+Winner rule matched all 121 allocations. P1 wins 73 with equal-stock wins below six at [2, 4, 5]
+P1 wins with 6 against 10. This implies wins for all 55 starts giving P1 at least 6.

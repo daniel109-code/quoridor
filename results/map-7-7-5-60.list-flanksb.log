@@ -1,0 +1,16 @@
+REQUESTS 7x7 stock=5 target=P2 sign=1 total=19
+FOUND 1 records=1592444 bound=26 reply=158
+FOUND 4 records=3711089 bound=26 reply=165
+FOUND 5 records=3960981 bound=26 reply=165
+FOUND 6 records=4536865 bound=26 reply=165
+FOUND 7 records=4630427 bound=26 reply=157
+FOUND 8 records=4691034 bound=26 reply=150
+FOUND 9 records=4917363 bound=26 reply=159
+FOUND 12 records=7957358 bound=26 reply=159
+FOUND 13 records=8204308 bound=26 reply=10
+FOUND 14 records=8923425 bound=26 reply=153
+FOUND 15 records=8928676 bound=24 reply=159
+FOUND 16 records=9046601 bound=26 reply=159
+FOUND 17 records=9394446 bound=26 reply=159
+FOUND 18 records=9914971 bound=26 reply=10
+MATCHED 14/19

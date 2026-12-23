@@ -1,0 +1,222 @@
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp sweep.cpp -lzstd -o build/sweep
+g++ -std=c++20 -O3 -march=native -Wall test_runs.cpp -o build/test_runs
+build/test_runs
+PASS 36963 cases and 150939648 bytes vs scalar encoder, 4043 padded, 225245 malformed frames rejected
+python3 test_buffers.py --large
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 0 1 dual 0 runs 0 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 0 dual 0 runs 0 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 audit 0 runs 0 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 dual 12 runs 0 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 0 1 dual 0 runs 1 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 0 dual 0 runs 1 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 audit 0 runs 1 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 dual 12 runs 1 0
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 0 1 dual 0 runs 0 1
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 0 dual 0 runs 0 1
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 audit 0 runs 0 1
+4x3 with 3 walls each. All 120 empty-board positions and all 15 openings agree. Root P1.
+Best openings b1h
+PASS 4 3 3 1 1 dual 12 runs 0 1
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 0 1 dual 0 runs 0 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 0 dual 0 runs 0 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 audit 0 runs 0 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 dual 12 runs 0 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 0 1 dual 0 runs 1 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 0 dual 0 runs 1 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 audit 0 runs 1 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 dual 12 runs 1 0
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 0 1 dual 0 runs 0 1
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 0 dual 0 runs 0 1
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 audit 0 runs 0 1
+3x5 with 4 walls each. All 270 empty-board positions and all 19 openings agree. Root P2.
+Best openings a1 c1 b2 a1h b1h a2h b2h a3h b3h a4h b4h a1v b1v a2v b2v a3v b3v a4v b4v
+PASS 3 5 4 1 1 dual 12 runs 0 1
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 0 1 dual 0 runs 0 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 0 dual 0 runs 0 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 audit 0 runs 0 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 dual 12 runs 0 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 0 1 dual 0 runs 1 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 0 dual 0 runs 1 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 audit 0 runs 1 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 dual 12 runs 1 0
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 0 1 dual 0 runs 0 1
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 0 dual 0 runs 0 1
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 audit 0 runs 0 1
+5x5 with 2 walls each. All 770 empty-board positions and all 35 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h d1h a2h b2h c2h d2h a3h b3h c3h d3h a4h b4h c4h d4h a1v b1v c1v d1v a2v b2v c2v d2v a3v b3v c3v d3v a4v b4v c4v d4v
+PASS 5 5 2 1 1 dual 12 runs 0 1
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 0 1 dual 0 runs 0 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 0 dual 0 runs 0 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 audit 0 runs 0 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 dual 12 runs 0 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 0 1 dual 0 runs 1 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 0 dual 0 runs 1 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 audit 0 runs 1 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 dual 12 runs 1 0
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 0 1 dual 0 runs 0 1
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 0 dual 0 runs 0 1
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 audit 0 runs 0 1
+6x6 with 2 walls each. All 1,752 empty-board positions and all 53 openings agree. Root P1.
+Best openings d2
+PASS 6 6 2 1 1 dual 12 runs 0 1
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 0 1 dual 0 runs 0 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 0 dual 0 runs 0 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 audit 0 runs 0 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 dual 12 runs 0 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 0 1 dual 0 runs 1 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 0 dual 0 runs 1 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 audit 0 runs 1 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 dual 12 runs 1 0
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 0 1 dual 0 runs 0 1
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 0 dual 0 runs 0 1
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 audit 0 runs 0 1
+7x5 with 2 walls each. All 1,526 empty-board positions and all 51 openings agree. Root P2.
+Best openings c1 d2 e1 a1h b1h c1h d1h e1h f1h a2h b2h c2h d2h e2h f2h a3h b3h c3h d3h e3h f3h a4h b4h c4h d4h e4h f4h a1v b1v c1v d1v e1v f1v a2v b2v c2v d2v e2v f2v a3v b3v c3v d3v e3v f3v a4v b4v c4v d4v e4v f4v
+PASS 7 5 2 1 1 dual 12 runs 0 1
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 0 1 dual 0 runs 0 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 0 dual 0 runs 0 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 audit 0 runs 0 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 dual 12 runs 0 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 0 1 dual 0 runs 1 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 0 dual 0 runs 1 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 audit 0 runs 1 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 dual 12 runs 1 0
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 0 1 dual 0 runs 0 1
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 0 dual 0 runs 0 1
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 audit 0 runs 0 1
+4x5 with 3 walls each. All 488 empty-board positions and all 27 openings agree. Root P2.
+Best openings b1 d1 c2 a1h b1h c1h a2h b2h c2h a3h b3h c3h a4h b4h c4h a1v b1v c1v a2v b2v c2v a3v b3v c3v a4v b4v c4v
+PASS 4 5 3 1 1 dual 12 runs 0 1
+72 resumed searches matched, 6 damaged residuals and 12 damaged run-filtered blocks rejected

@@ -1,0 +1,10 @@
+recipes/center-front replay 2413 games
+POSITIONS 2223/2413 solved in 113827968 nodes, 2008 searched, 405 reused confirmed 2223 claims 19092132 SHA256 1b9a5451697d268fcdc3b71676182f90aec8a72aef4ded34b57e37e686dcfc63
+Matched the original proof digest and all query results.
+Recipe recipes/center-front 19092132 claims 2223 positions
+recipes/early-e5 replay 911 games
+POSITIONS 862/911 solved in 62426515 nodes, 898 searched, 13 reused confirmed 862 claims 8041420 SHA256 da8fbf96581c87ea36d4a32a0b18b9a8b95fa304f4e759451eb00e30ccc9fba2
+Matched the original proof digest and all query results.
+Recipe recipes/early-e5 8041420 claims 862 positions
+Additional streams 2 claims 27133552
+All streams verified. 2 files, 27133552 claims.

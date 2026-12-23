@@ -1,0 +1,154 @@
+id,size,walls_each,prefix,first_reply,target,turns_left,total_plies,claim,records,receipt,sha256
+7-7-10-38.a4h-close,7,10,d6h a4h b6h,,P2,18,38,cannot force by,9162702,results/verify-7-7-10-38.a4h-close.log,4eaec99926bda9a37ecefe1b3efc8ba0267ad0ab7fc61ecf4f5baf99a86429b0
+7-7-10-38.b4h-run-f6v,7,10,d6h b4h b6h b5v e5h e4v f6v,,P2,16,38,cannot force by,489947,results/verify-7-7-10-38.b4h-run-f6v.log,4e70b163514087f02aed51163fcd0e9f07282b64170af796df488a10f11296c8
+7-7-10-38.b4h-fasten-e5h,7,10,d6h b4h b6h b5v e5h,,P2,17,38,cannot force by,2219410,results/verify-7-7-10-38.b4h-fasten-e5h.log,1e9319fd4630c102e26737c27121c561e2f79b8c76f5ee1e24bb0ee80fdee7df
+7-7-10-38.b4h-step-e5h,7,10,d6h b4h b6h c4v e5h,,P2,17,38,cannot force by,6473215,results/verify-7-7-10-38.b4h-step-e5h.log,60e15bff0cc73377a8c7ced9e293a0f5d096dd8e64c533b859bf79f4278a5c67
+7-7-10-38.b4h-link-b6h,7,10,d6h b4h b6h,,P2,18,38,cannot force by,12740535,results/verify-7-7-10-38.b4h-link-b6h.log,ef398a1bda342a783d45de1e07eb8f9ee6269018f8aa4b2d8a80617a0432f9fe
+7-7-10-38.c4h-close,7,10,d6h c4h b6h,,P2,18,38,cannot force by,12347443,results/verify-7-7-10-38.c4h-close.log,e2b0a6df02cdc495adf9e91e890b37f442f821ab8569efb01a93070182c83708
+7-7-10-38.e4h-step-d3h,7,10,d6h e4h c6v e7 d3h,,P2,17,38,cannot force by,1407331,results/verify-7-7-10-38.e4h-step-d3h.log,0a97fee47052765fd9233ac09b49cf16833b60b52a07dc9f80b5ac559fb1f8ab
+7-7-10-35.b6h-c3v-b2h,7,10,d2 d2h b6h f6h c3v b2h,,P1,15,35,cannot force by,1721922,results/verify-7-7-10-35.b6h-c3v-b2h.log,af0b11d62cb8b2a5c159e76e5e1e6159c110fa2e2156a2e3264903e3da89a539
+7-7-10-35.b6h-c6v-b2h,7,10,d2 d2h b6h f6h c6v b2h,,P1,15,35,cannot force by,1099822,results/verify-7-7-10-35.b6h-c6v-b2h.log,060d083ccd84696439cc463033ca96a4f4b9412a44a3033afed4e1edbf01f838
+7-7-10-35.b6h-link-f6h,7,10,d2 d2h b6h f6h,,P1,16,35,cannot force by,2542495,results/verify-7-7-10-35.b6h-link-f6h.log,cc1b3863f74fad442356303390be838df6567eafe494c62232819685de1376dd
+7-7-10-38.e4h-hop-f3h,7,10,d6h e4h c6v c4v f5h e7 f3h,,P2,16,38,cannot force by,642584,results/verify-7-7-10-38.e4h-hop-f3h.log,ae1d644d73b0e9b29062d5cdfa2352e01be64932164be35bf2e28ed8b59d99cd
+7-7-10-35.e6h-d1-b1h,7,10,d2 d2h e6h c2v d1 b1h,,P1,15,35,cannot force by,239117,results/verify-7-7-10-35.e6h-d1-b1h.log,5a26d9a8966c00f6c6c58ee7c97fafa3ec6ac999fe905305c7ef3cb6ae4e2f86
+7-7-10-35.e6h-f3h-c6h,7,10,d2 d2h e6h c2v f3h c6h,,P1,15,35,cannot force by,1886,results/verify-7-7-10-35.e6h-f3h-c6h.log,ff7357a90ecda8ec7db62d835f537617e9f197dd9d27541692818c23e7425ac4
+7-7-10-35.e6h-link-c2v,7,10,d2 d2h e6h c2v,,P1,16,35,cannot force by,911914,results/verify-7-7-10-35.e6h-link-c2v.log,d27d39d7337d44ee5117029418809db3dd66b1a0f91f4c59bc96cd71fd365b50
+7-7-10-38.e4h-link-f5h,7,10,d6h e4h c6v c4v f5h,,P2,17,38,cannot force by,8818599,results/verify-7-7-10-38.e4h-link-f5h.log,af385b9357933437e79de3bfab038e1d4d1b24a2dffd44a72c2c47a23c1506a3
+7-7-10-38.e4h-slow-f3h,7,10,d6h e4h c6v b3v f3h,,P2,17,38,cannot force by,152365,results/verify-7-7-10-38.e4h-slow-f3h.log,bfb807dc00fcd3be198df26e30c35ca6646a3c9ccd6f478ef7556c434041f5a6
+7-7-10-35.a1v-block-c2v,7,10,d2 d2h a1v c2v,,P1,16,35,cannot force by,6029936,results/verify-7-7-10-35.a1v-block-c2v.log,46fd82c52911d018b7e3a0c6be5b44b1fd78ecc5e83a68987bc5f4491de6e76f
+7-7-10-35.a3v-d1-c6h,7,10,d2 d2h a3v c2v d1 c6h,,P1,15,35,cannot force by,2945791,results/verify-7-7-10-35.a3v-d1-c6h.log,61655d67a430d96beed43d11797f7ac17a3ad83c86a09be3bcdef8dd53f6f28f
+7-7-10-35.a3v-link-c2v,7,10,d2 d2h a3v c2v,,P1,16,35,cannot force by,1203868,results/verify-7-7-10-35.a3v-link-c2v.log,84d42c649b2b23e404124c9896b3bc0958e0d73774000eec037504df906da288
+7-7-10-38.e4h-d5h-f3h,7,10,d6h e4h c6v d5h f3h,,P2,17,38,cannot force by,75281,results/verify-7-7-10-38.e4h-d5h-f3h.log,ce341764c127ce743d9aa3051c735fab02f987d8fc72bed29ae6d148953e9828
+7-7-10-38.e4h-e2h-f3h,7,10,d6h e4h c6v e2h f3h,,P2,17,38,cannot force by,41094,results/verify-7-7-10-38.e4h-e2h-f3h.log,cdf0ef17939e84d52eb3d2e5acf02c3c4fc51dd279673ea572367662e70e79c6
+7-7-10-35.b3v-d1-c6h,7,10,d2 d2h b3v c2v d1 c6h,,P1,15,35,cannot force by,3770798,results/verify-7-7-10-35.b3v-d1-c6h.log,4a93368192988e5f036424561704bd1e2cbba7cc1e475194c41c39376634e4a9
+7-7-10-38.e4h-e1h-d3h,7,10,d6h e4h c6v e1h d3h,,P2,17,38,cannot force by,518999,results/verify-7-7-10-38.e4h-e1h-d3h.log,7c3e98a802cb28fa81d1b5900703b6780c1c6790272b867f44913f8b4c8e0391
+7-7-10-35.b3v-b5v-f5h,7,10,d2 d2h b3v c2v b5v f5h,,P1,15,35,cannot force by,3297228,results/verify-7-7-10-35.b3v-b5v-f5h.log,ee506124c191796e05790d3de64e00df2fd9578f8ebde78f7f04b0a3df93dd92
+7-7-10-38.e4h-d2v-f3h,7,10,d6h e4h c6v d2v f3h,,P2,17,38,cannot force by,36651,results/verify-7-7-10-38.e4h-d2v-f3h.log,6a3e026838a6afcc0256fd037f2b8d74601193353430a1910e1a6c90a228132c
+7-7-10-35.b3v-link-c2v,7,10,d2 d2h b3v c2v,,P1,16,35,cannot force by,4260840,results/verify-7-7-10-35.b3v-link-c2v.log,71c938cf52eac50d2eaba1b70ed41cfb0bc15b90d2a991348fb13530cdbe4fff
+7-7-10-38.e4h-e1v-d2h,7,10,d6h e4h c6v e1v d2h,,P2,17,38,cannot force by,209199,results/verify-7-7-10-38.e4h-e1v-d2h.log,5db232c9bae6a8e14ce735d020258b29c2b4b5c012a449b3c98b558fc3ee2e65
+7-7-10-38.e4h-f1v-d3h,7,10,d6h e4h c6v f1v d3h,,P2,17,38,cannot force by,656480,results/verify-7-7-10-38.e4h-f1v-d3h.log,5d78500377e4ae54bb6bf1b329b9bcf2a49acbf2d848e2dfa090ffbee6256c13
+7-7-10-35.d2h-link,7,10,d2 d2h,,P1,17,35,cannot force by,50067915,results/verify-7-7-10-35.d2h-link.log,c2246cd28997c11fe3c139824a2ed48990e6874ca42e259f7245fca22c55c24c
+7-7-10-38.e4h-close-c6v,7,10,d6h e4h c6v,,P2,18,38,cannot force by,12135017,results/verify-7-7-10-38.e4h-close-c6v.log,00d4981e835ec83c3cc2abec8558c49f0fa9e25dea6f32ff439f3d807220415e
+7-7-10-38.f4h-c4h-d3h,7,10,d6h f4h c6v c4h d3h,,P2,17,38,cannot force by,73594,results/verify-7-7-10-38.f4h-c4h-d3h.log,e0b40edb0ad8f46e418e2fe033ef26c288af7e4c0e79b899b2d6e49309f3f1b6
+7-7-10-38.f4h-d4v-f2h,7,10,d6h f4h c6v d4v f2h,,P2,17,38,cannot force by,102310,results/verify-7-7-10-38.f4h-d4v-f2h.log,3b429f4aae9b8f3aefecd83b05cee322e22c458ee5bb2a89d5f415adcddf69b8
+7-7-10-38.f4h-close-c6v,7,10,d6h f4h c6v,,P2,18,38,cannot force by,894539,results/verify-7-7-10-38.f4h-close-c6v.log,73cad8a08373ece8f0c2c85fb9decc6fb3f2ddc511ef16538b2ce7eb1f5ad484
+7-7-10-38.d2h-f2v-f3h,7,10,d6h d2h c6v f2v f3h,,P2,17,38,cannot force by,94335,results/verify-7-7-10-38.d2h-f2v-f3h.log,4c7f8abfcf46b36dbef6a5d1ae7c72ca0000e77dc4604736a9e8c2bd19df90ec
+7-7-10-38.d2h-close-c6v,7,10,d6h d2h c6v,,P2,18,38,cannot force by,883875,results/verify-7-7-10-38.d2h-close-c6v.log,a2bb5177b4d1eb30a2e21c04eeae36ae3a884c15d7e9e07daaf525ae41419074
+7-7-10-38.e2h-rank-b6h,7,10,d6h e2h b6h,,P2,18,38,cannot force by,7708837,results/verify-7-7-10-38.e2h-rank-b6h.log,64a8946d2ee173e98739e789b128aecd6c15e3a502246d36e3fd1ac55f1c241c
+7-7-10-36.d3h-d2v-f4h-f5h-e2h,7,10,d6h d3h c6v c4v f1h d2v f4h f5h e2h,,P2,14,36,cannot force by,386,results/verify-7-7-10-36.d3h-d2v-f4h-f5h-e2h.log,b2f819f2646375fa77a33b33badfc81e59f0c190233f23ee13fb6fbef1145385
+7-7-10-38.e1h-f3h-d3v-b6h,7,10,d6h e1h f3h d3v b6h,,P2,17,38,cannot force by,1802757,results/verify-7-7-10-38.e1h-f3h-d3v-b6h.log,8fc931dd1babb9d98ad1bced83891eae055aef20570b54900e0a14eaedb70251
+7-7-10-38.d1h-rank-b6h,7,10,d6h d1h b6h,,P2,18,38,cannot force by,3345424,results/verify-7-7-10-38.d1h-rank-b6h.log,e556d91d3dfdc721e7b26b5ec08fd1dbd4b205492be2334aa401cbb717ece53a
+7-7-10-35.a1h-f1h-d3h,7,10,a1h c1h f1h d3h,,P1,16,35,cannot force by,2688615,results/verify-7-7-10-35.a1h-f1h-d3h.log,fcaab6b20b39e434a6f55f69b9b7d6f4c0abc10920201ff941f651d9e2e1fc7c
+7-7-10-38.e1h-close-f3h,7,10,d6h e1h f3h,,P2,18,38,cannot force by,16266950,results/verify-7-7-10-38.e1h-close-f3h.log,bb22dab0f70f5cb10bdaa7a355998330814d018e4f54429d84f99922854d4f14
+7-7-10-35.a1h-f1v-e4h,7,10,a1h c1h f1v e4h,,P1,16,35,cannot force by,13350398,results/verify-7-7-10-35.a1h-f1v-e4h.log,3b23541cec29e8ff22253b22d963cd2103b4f825722e624e320507bc358785d3
+7-7-10-38.f5h-resist-f2v,7,10,d6h d3h c6v c4v f1h d2v f4h f5h f2v,,P2,15,38,cannot force by,646467,results/verify-7-7-10-38.f5h-resist-f2v.log,94b2192893357b320661e8d90980b5a5ef7a2dab1fcd39058c26c739e6a1558e
+7-7-10-38.c6v-up-f4h,7,10,d6h c6v f4h,,P2,18,38,cannot force by,1858725,results/verify-7-7-10-38.c6v-up-f4h.log,6cd14a9d2029e03252ee1b2235928c64a4dcd86e0a61b56fe372bd6102c8da0f
+7-7-10-38.d3h-link-f4h,7,10,d6h d3h c6v c4v f1h d2v f4h,,P2,16,38,cannot force by,672191,results/verify-7-7-10-38.d3h-link-f4h.log,a708c33aef8ab9cc50fe013eb4b630345e3b60041d70f59ca718081059cae85a
+7-7-10-38.d3h-link-f1h,7,10,d6h d3h c6v c4v f1h,,P2,17,38,cannot force by,817069,results/verify-7-7-10-38.d3h-link-f1h.log,f0f893d888ecdac2047317b9dd6dca571ab7277eb10558aebdaf5be5ed938d7c
+7-7-10-35.a1h-close-c1h,7,10,a1h c1h,,P1,17,35,cannot force by,5260852,results/verify-7-7-10-35.a1h-close-c1h.log,6528af7497db7335adccd45678dec03ffbb122840db1cb5894d7169f499cef20
+7-7-10-38.d3h-link-c6v,7,10,d6h d3h c6v,,P2,18,38,cannot force by,985769,results/verify-7-7-10-38.d3h-link-c6v.log,d20773985fb10f25515c5613f82a5be2a3c2e9eb31909d2febb673f72830c1c7
+7-7-10-38.b6v-c5h-d2v-f3h,7,10,d6h b6v c5h d2v f3h,,P2,17,38,cannot force by,27863,results/verify-7-7-10-38.b6v-c5h-d2v-f3h.log,d8790d7a339f337f4202283deb54273cfaa5549374345fde2b84efc99ebd1d35
+7-7-10-38.b6v-close-c5h,7,10,d6h b6v c5h,,P2,18,38,cannot force by,1574072,results/verify-7-7-10-38.b6v-close-c5h.log,8ab788417c0a6fe03eee5d24cfd0108e0555a05f6690c27e2a323f7ef0fbd2fc
+7-7-10-38.b2v-trans-b6h,7,10,d6h b2v b6h,,P2,18,38,cannot force by,1421921,results/verify-7-7-10-38.b2v-trans-b6h.log,43ec3cb636907a318043b5dcae8f7f30315ba7f13eea43f3d3d87569bae741a1
+7-7-10-35.c1h-e2v-b5h,7,10,c1h e1h e2v b5h,,P1,16,35,cannot force by,594272,results/verify-7-7-10-35.c1h-e2v-b5h.log,44a90abf8a7914ae04efa2b08a2b4bb8adc1baed3fe8a4f0905b11c55066ce7d
+7-7-10-35.c1h-close-e1h,7,10,c1h e1h,,P1,17,35,cannot force by,1712989,results/verify-7-7-10-35.c1h-close-e1h.log,fb98493b27b3c4286faae67cb68ab9bbfa3f909c7f28c7aa6cd45c68625a91c9
+7-7-10-38.f6v-trans-c6v,7,10,d6h f6v c6v,,P2,18,38,cannot force by,6008878,results/verify-7-7-10-38.f6v-trans-c6v.log,b13190ff76fb33507d633665504973a839ea6f0621b9e5e59b1d0cce637161b1
+7-7-10-38.a5v-b6h-b3v-f5h,7,10,d6h a5v b6h b3v f5h,,P2,17,38,cannot force by,2981481,results/verify-7-7-10-38.a5v-b6h-b3v-f5h.log,329b5b9a9b4409cda611bbf6840a7d69737210c6be725a33e087dc8f0bda8add
+7-7-10-35.b1v-f1h-d3h,7,10,b1v c1h f1h d3h,,P1,16,35,cannot force by,2694630,results/verify-7-7-10-35.b1v-f1h-d3h.log,121545cee83c0249acebc065a00c008786b78775e28b6f44cf7d505cdf51509a
+7-7-10-38.a5v-b4h-c2v-a3h,7,10,d6h a5v b6h b4h f5h c2v a3h,,P2,16,38,cannot force by,22617,results/verify-7-7-10-38.a5v-b4h-c2v-a3h.log,3942d5462447ba2c0d75b6c21968040d4b8c5525c3440e2398be94388ff30b5d
+7-7-10-38.a5v-b6h-b5v-f5h,7,10,d6h a5v b6h b5v f5h,,P2,17,38,cannot force by,3368685,results/verify-7-7-10-38.a5v-b6h-b5v-f5h.log,7a755cf15e44a0c38f3cbf83c1a89358bc323cc756219e25cecbb2f616167b75
+7-7-10-38.a5v-b4h-c4v-a1h,7,10,d6h a5v b6h b4h f5h c4v a1h,,P2,16,38,cannot force by,257896,results/verify-7-7-10-38.a5v-b4h-c4v-a1h.log,960adedf0a540c9b1eb45cad105e70e5cc81e5b43179a558cc77dbc7c98d23ec
+7-7-10-38.a5v-link-b4h,7,10,d6h a5v b6h b4h f5h,,P2,17,38,cannot force by,3021655,results/verify-7-7-10-38.a5v-link-b4h.log,2e02e1f02e728857641a7e208d0779307cfd043436db2a078d72f666c16abb70
+7-7-10-35.b1v-f1v-d4h,7,10,b1v c1h f1v d4h,,P1,16,35,cannot force by,231034,results/verify-7-7-10-35.b1v-f1v-d4h.log,ae67cca1f22ca318e0d4f6694e74490daa42dab3fffd73c0750c748d69543b5d
+7-7-10-35.b1v-e2v-f4h,7,10,b1v c1h e2v f4h,,P1,16,35,cannot force by,53943,results/verify-7-7-10-35.b1v-e2v-f4h.log,556200e0af196efe8c33884a261e957376cfe288ea4006856b92b0af97a57781
+7-7-10-38.a5v-close-b6h,7,10,d6h a5v b6h,,P2,18,38,cannot force by,5999983,results/verify-7-7-10-38.a5v-close-b6h.log,a02270c1d3ba0467764afab76de02133d0d5357d263d6d6b4f0eadb9a90ce18f
+7-7-10-35.b1v-close-c1h,7,10,b1v c1h,,P1,17,35,cannot force by,1074879,results/verify-7-7-10-35.b1v-close-c1h.log,dd6671fe2aef1412d4e40279130bbfb834ca06c54d3bf661603bbe88f2717b5a
+7-7-10-38.d5v-c2v-e4h,7,10,d6h d5v f3h c2v e4h,,P2,17,38,cannot force by,85670,results/verify-7-7-10-38.d5v-c2v-e4h.log,dd6d34cd24ca433fefc6771d6f85521442d5d65a30b07f2ed0a9a6a525030503
+7-7-10-38.d5v-f4v-d3h,7,10,d6h d5v f3h f4v d3h,,P2,17,38,cannot force by,83990,results/verify-7-7-10-38.d5v-f4v-d3h.log,0ec1cf7f91986a45b078c3213bd055747b0d15a710021ca3cf37a298d5336b41
+7-7-10-38.d5v-c7-b6h,7,10,d6h d5v f3h c7 b6h,,P2,17,38,cannot force by,203816,results/verify-7-7-10-38.d5v-c7-b6h.log,341f7809b44c3e8e99b8d0815cceb66dbc7d95e29cf408bdf2a0e308dab389f9
+7-7-10-38.d5v-close-f3h,7,10,d6h d5v f3h,,P2,18,38,cannot force by,3760832,results/verify-7-7-10-38.d5v-close-f3h.log,03c4f8139c1cedcafec657750a6bc512f23e9abfd30525865a74ec8b8baaf107
+7-7-10-38.e3v-c5v-b6h,7,10,d6h e3v f3h c5v b6h,,P2,17,38,cannot force by,659002,results/verify-7-7-10-38.e3v-c5v-b6h.log,9e228af5c90822a6e57663d70185dffd4d0d8bb10fd291ff6d51947f0b7906c8
+7-7-10-38.e3v-d2v-c4v-c2h,7,10,d6h e3v f3h d2v c6v c4v c2h,,P2,16,38,cannot force by,43069,results/verify-7-7-10-38.e3v-d2v-c4v-c2h.log,e4e5c5714e27868e99dd614730d65039f3ef67734853cbd2b825cd9a091a599e
+7-7-10-38.e3v-c2v-d2h,7,10,d6h e3v f3h c2v d2h,,P2,17,38,cannot force by,89200,results/verify-7-7-10-38.e3v-c2v-d2h.log,721991e7ef38a9a9b09cf0e3040309c19dac74b1dc1aad609ab73f070dd1ff44
+7-7-10-38.e3v-c4v-d2h,7,10,d6h e3v f3h c4v d2h,,P2,17,38,cannot force by,70314,results/verify-7-7-10-38.e3v-c4v-d2h.log,ae2290030d56ae0cf0ba760fddfec41bbe6f569b67da22ad6e042726649c64fa
+7-7-10-38.e3v-d2v-d4h,7,10,d6h e3v f3h d2v d4h,,P2,17,38,cannot force by,74570,results/verify-7-7-10-38.e3v-d2v-d4h.log,3b00ecffa41a36d37c3093b7d098304532155cab45ea128aac0a3c2f965e2ff9
+7-7-10-38.e2v-c7-b6h,7,10,d6h e2v f3h c7 b6h,,P2,17,38,cannot force by,188520,results/verify-7-7-10-38.e2v-c7-b6h.log,e1979f10940baf0c71fd0d45d5fb421ed36b95b73c17490e1b0e1b0736a35d2a
+7-7-10-38.e3v-close-f3h,7,10,d6h e3v f3h,,P2,18,38,cannot force by,2846168,results/verify-7-7-10-38.e3v-close-f3h.log,18877b5f3ed8e82d5a08456f7d4a2fe97d633ee20a68ac1973d44e058fb26cff
+7-7-10-38.e2v-c4v-a5h,7,10,d6h e2v f3h c4v a5h,,P2,17,38,cannot force by,892513,results/verify-7-7-10-38.e2v-c4v-a5h.log,99f7c5095be771a9f19c2b0b7caabdeaf74e59cf6cb91d7a1feb6b8a458c5fd4
+7-7-10-38.e2v-c4v-d2h,7,10,d6h e2v f3h c4v d2h,,P2,17,38,cannot force by,182287,results/verify-7-7-10-38.e2v-c4v-d2h.log,85c7d064e0e52879878c494de951a0390564e78075834ced1a917039cd1872ce
+7-7-10-38.f5v-f6h-b6h,7,10,d6h f5v f3h f6h b6h,,P2,17,38,cannot force by,22084,results/verify-7-7-10-38.f5v-f6h-b6h.log,0baedbbf1c983f03954e6bf2880b2391181413c37e786d5a67183c93349dfed8
+7-7-10-38.f5v-fix-c7-b6h,7,10,d6h f5v f3h c7 b6h,,P2,17,38,cannot force by,75283,results/verify-7-7-10-38.f5v-fix-c7-b6h.log,40497fea1bda59273197bfeb3bb56e32405c3ba96253ad0cbb256157c10ff76f
+7-7-10-38.f5v-fix-d3v-c6v,7,10,d6h f5v f3h d3v c6v,,P2,17,38,cannot force by,1087528,results/verify-7-7-10-38.f5v-fix-d3v-c6v.log,10a040d4ff702b826451b2fcce90fa9506c0e804f4fefe71fad0a07368434867
+7-7-10-38.f5v-d3v-b6v-b5h,7,10,d6h f5v f3h d3v f6h b6v b5h,,P2,16,38,cannot force by,144097,results/verify-7-7-10-38.f5v-d3v-b6v-b5h.log,fe52674b8b42a95039d71212707fcceb97c5306cc18349518b31229ddbee50ba
+7-7-10-38.f5v-fix-c4v-d2h,7,10,d6h f5v f3h c4v d2h,,P2,17,38,cannot force by,1424876,results/verify-7-7-10-38.f5v-fix-c4v-d2h.log,7d844e1446df672c689f6ed42022dec46f5fe7fe0e592537656841336d3d6d8d
+7-7-10-38.e2v-c1v-d3h,7,10,d6h e2v f3h c1v d3h,,P2,17,38,cannot force by,217816,results/verify-7-7-10-38.e2v-c1v-d3h.log,5067e2fb3d7815453d91b4701a82be206297ae76a7d3bc4a17ee2be4320ca2bd
+7-7-10-38.e2v-close-f3h,7,10,d6h e2v f3h,,P2,18,38,cannot force by,3198594,results/verify-7-7-10-38.e2v-close-f3h.log,6fc20b7464c4703ea7d4550f7d0b803a3470db872badae49a376c709c0679d59
+7-7-10-38.f5v-close-f3h,7,10,d6h f5v f3h,,P2,18,38,cannot force by,8227788,results/verify-7-7-10-38.f5v-close-f3h.log,1398d35cf835c2c12290a64a945f291ebead50910c5264d31129536fd5fb1d91
+7-7-10-38.a6h-link-c6v,7,10,d6h a6h c6v,,P2,18,38,cannot force by,16556130,results/verify-7-7-10-38.a6h-link-c6v.log,6a9a701ec77548e7f2e24113bcd371e43c11bb18b42a1db52b818b112dd6d3de
+7-7-5-23.fastgoal,7,5,d2 d6 d3 d5 a6h d4 d5 d3 d6,c6h,P1,7,23,cannot force by,497,results/verify-7-7-5-23.fastgoal.log,9768e695b5278754a1b3b3167c37e7116110bc8c6360dbb672522950a4b79294
+7-7-5-25.fastgoal,7,5,d2 d6 d3 d5 a6h d4 d5 d3 d6,,P1,8,25,win by,426,results/verify-7-7-5-25.fastgoal.log,e8741dc44967123f500aea60e604c1d07745f379acb68a8c2a8ba6640161efc8
+7-7-10-38.a6h-link-f4h,7,10,d6h a6h c6v e7 f4h,,P2,17,38,cannot force by,1828958,results/verify-7-7-10-38.a6h-link-f4h.log,57940a8509a568ca76696ed264e8634950c1bce25c1b9b52d140bcf87070f773
+7-7-10-38.a6h-step-e5h,7,10,d6h a6h c6v e7 f4h c4v e5h,,P2,16,38,cannot force by,2076379,results/verify-7-7-10-38.a6h-step-e5h.log,043d1ee8384e553f0e10f14e226e9a812724aaf51e6dda9d1cb011458703aa8f
+7-7-10-38.a6h-march-c1v,7,10,d6h a6h c6v e7 f4h c4v f2h c1v,e5h,P2,15,38,cannot force by,208993,results/verify-7-7-10-38.a6h-march-c1v.log,2a172420f4e389bf65016e32a97eca0176c158605b8dc04df1bfae4207bffe21
+7-7-10-38.a6h-pace-c1v-e2h,7,10,d6h a6h c6v e7 f4h c4v e5h c1v,e2h,P2,15,38,cannot force by,270106,results/verify-7-7-10-38.a6h-pace-c1v-e2h.log,060b25a9465a6e60ba4fb82a07c923a104af4156200e96950a8a37945eede9ac
+7-7-10-38.a6h-pace-b1v-e2h,7,10,d6h a6h c6v e7 f4h c4v e5h b1v,e2h,P2,15,38,cannot force by,36587,results/verify-7-7-10-38.a6h-pace-b1v-e2h.log,535e748ab213165179f01c2c63da861b45cfe8b070c50f12a8e1a17f9177bf23
+7-7-5-60.right,7,5,d2 d6 d3 d5 c3v d4 d2h d5h,,P2,26,60,win by,7164327,results/verify-7-7-5-60.right.log,bbcdb1af2ae542c20d45df4d9ed1c41ee0dabb8ebcf90201ffaa6ea9479cccc9
+7-7-5-60.c1h-e5,7,5,d2 d6 d3 d5 c1h e5,,P2,27,60,win by,49408076,results/verify-7-7-5-60.c1h-e5.log,3e9c54aeba11fb9340420d6313981b673eae90f6b2f5d8533e28bfb1122e9e23
+7-7-5-60.c1v-hold-d6h,7,5,d2 d6 d3 d5 c1v d6h,,P2,27,60,win by,4945235,results/verify-7-7-5-60.c1v-hold-d6h.log,1e1bd8f67953ee3ad91d71bbc0bb72a842e8c49b4d4040d11f4751adc8a4d39d
+7-7-5-121.b2h-jump,7,5,d2 d6 d3 d5 b2h d4 d5,,P1,57,121,win by,9912807,results/verify-7-7-5-121.b2h-jump.log,71d253f94c7ba0fe2f796935d2e5d9549bbbe60361812d74936f9c80602b335c
+7-7-5-59.b2h-jump,7,5,d2 d6 d3 d5 b2h d4 d5,,P1,26,59,win by,12510740,results/verify-7-7-5-59.b2h-jump.log,d20cd77ad00a330ee0be16295c75348a621511ce8951aa78125f0f496641cb0e
+7-7-10-38.e7-break,7,10,d6h d3h c6v c4v f1h d2v f4h f5h e2h e7,,P2,14,38,win by,203984,results/verify-7-7-10-38.e7-break.log,9fbed9829f42b857086fa0146245876e20e25ecd147ee4f35c4ed46733a30eeb
+7-7-5-60.back,7,5,c1 d6 c2 d5 c3 d4 d3v d3 c2h d4,,P2,25,60,win by,22912920,results/verify-7-7-5-60.back.log,e87fd873854dfd77d149cabd7924fffa6f8c621172d85702ae1cab5e28db398a
+7-7-5-60.turn,7,5,c1 d6 c2 d5 c3 d4 d2v d3 d4 d2 c1h d3,,P2,24,60,win by,42130082,results/verify-7-7-5-60.turn.log,698e7dfbb8bb783d502bcfe1ef9ae84d9eabb83c477432a5dbe3c3b741c63985
+7-7-5-60.edge-trap,7,5,e1 d6 e2 d5 e3 d4 c3v d3 d2h f3 f2h,,P2,25,60,cannot force by,1866975,results/verify-7-7-5-60.edge-trap.log,54b87d116bfcf1bbba2e2c7bb8b059f0e789a01dc7b7a29a7abc26870c96d089
+7-7-9-36.e1h-sharp-1,7,9,d6h e1h b6h,,P2,17,36,cannot force by,13657417,results/verify-7-7-9-36.e1h-sharp-1.log,54053ed410db884fd9437652eabfed0c9359c4a3f0c2790dc0e82635059cf7e9
+7-7-10-38.d5h-sharp-1,7,10,d6h d5h b6h,,P2,18,38,cannot force by,8906690,results/verify-7-7-10-38.d5h-sharp-1.log,0fa03cd9606149a0b0f162837ac486ae3db2197b82c5385fd86205ea27e57d13
+7-7-10-38.f1h-attack-1,7,10,d6h f1h b6h,,P2,18,38,cannot force by,10813883,results/verify-7-7-10-38.f1h-attack-1.log,5412ed49cb5c81e9c3ee0559ad3d83e66eb06b41387b989735903b8532153e4f
+7-7-7-34.c1v-sustain-1,7,7,d6h c1v,b6h,P2,16,34,cannot force by,9395984,results/verify-7-7-7-34.c1v-sustain-1.log,8171fcb96a8d40599f11e6c0f0d952e7479ebfdad106b1c2aa365913ec61db77
+7-7-7-34.a1v-side-66,7,7,d6h a1v,c6v,P2,16,34,cannot force by,1843113,results/verify-7-7-7-34.a1v-side-66.log,3317aa1c47aee2cecc43b4a9576f136ec89dccd81b8d02da7f0be5813089110d
+7-7-5-60.trapped,7,5,d2 d6 d3 d5 c1h d4 d5 d3 d2v d2 a1h,,P2,25,60,cannot force by,491175,results/verify-7-7-5-60.trapped.log,46dbb523e8a8e2237c0f6c8c4ff058f91b4dd0b3bcea38c8d3902d67786a835b
+7-7-5-60.c3v-reply-f2h,7,5,d2 d6 d3 d5 c3v d4 d2h e3 f2h,,P2,26,60,cannot force by,1242490,results/verify-7-7-5-60.c3v-reply-f2h.log,910cc816b4c76676bfb859aeb109688b6fba5931c44991e28a952b57f14dab54
+7-7-5-60.c3v-reply-c5v,7,5,d2 d6 d3 d5 c3v d4 d2h e3 c5v,,P2,26,60,cannot force by,1425475,results/verify-7-7-5-60.c3v-reply-c5v.log,4348fbf5d0072e95d36fd2a4b345518bd73b0c722714f86e393a70cd1db1a612
+7-7-5-60.c3v-reply-d4,7,5,d2 d6 d3 d5 c3v d4 d2h e3 d4,,P2,26,60,cannot force by,3498207,results/verify-7-7-5-60.c3v-reply-d4.log,9755b620260f90e65d12431fa3e5eb5a3eb55ab2bf477b0969f14029a6f9f520
+7-7-5-60.over-c1h,7,5,c1 d6 c2 d5 c3 d4 c1h d3 e3 f3,,P2,25,60,win by,1222904,results/verify-7-7-5-60.over-c1h.log,68e7e996b370087c6220c49e06af03205f5e0f86e6ab432bceaf2027eb74d7e3
+7-7-5-60.over-d1h,7,5,c1 d6 c2 d5 c3 d4 d1h d3 e3 c3,,P2,25,60,win by,1216910,results/verify-7-7-5-60.over-d1h.log,a449afc6dfb27d3386f03b02e498e6b885808b8dfdea09239f6e176875639c0b
+7-7-10-36.f1h-chain,7,10,d6h f1h,b6h,P2,17,36,cannot force by,734622,results/verify-7-7-10-36.f1h-chain.log,2f44ccf8c14c30b3a2858626beca18b39e18d4965336840b6659f57706dd03bc
+7-7-10-36.f1h-carry,7,10,d6h f1h,b6h,P2,17,36,cannot force by,23838629,results/verify-7-7-10-36.f1h-carry.log,b3a9724c50a8a410e0c5be2db7b6de9783e24e9586db2f4a208b28c5b0368ef4
+7-7-10-36.pivot-f6h,7,10,d6h f1h b6h c1v,f6h,P2,16,36,cannot force by,3183,results/verify-7-7-10-36.pivot-f6h.log,eb325a26d75b25fad6e179f2cc823741f186ca9155fb1a20434c3e7b341323a3
+7-7-10-36.pivot-e6v,7,10,d6h f1h b6h c1v,e6v,P2,16,36,cannot force by,3008,results/verify-7-7-10-36.pivot-e6v.log,3bdfc8a65fb3851e731659fb628208205bb74494cc9d29ac021bad51fd4c8aac
+7-7-5-60.b3-final,7,5,c1 d6 b1 d5 b2 d4 b3 d3 c1h d2,,P2,25,60,win by,4872074,results/verify-7-7-5-60.b3-final.log,2969749a0e6bb83c022e8e3bf0453139a3f8dc7fe92639d689dbcc0600c84404
+7-7-5-60.c2-final,7,5,c1 d6 b1 d5 b2 d4 c2 d3 c2h e3,,P2,25,60,win by,1419664,results/verify-7-7-5-60.c2-final.log,e84b4a3258fc099515bb58358dc12ec39ce905885419a4539b3f447545251290
+7-7-5-60.c4-final,7,5,c1 d6 c2 d5 c3 d4 c4 d3 d1h d2,,P2,25,60,win by,4756238,results/verify-7-7-5-60.c4-final.log,76354d61f41e7850073cc9818a436c4a34627540d76901a16e9d2c4a83b4703d
+7-7-10-33.c2v,7,10,c2v,c1h,P1,16,33,cannot force by,3008947,results/verify-7-7-10-33.c2v.log,a3d4737f2993a1687384f4d9698661721d191f5d2b2ccb64a524d3efde43ee6b
+7-7-10-33.d2h,7,10,d2h,b2h,P1,16,33,cannot force by,445784,results/verify-7-7-10-33.d2h.log,c000ce6a979fb39234ef331adec8039ed62347f750af1b6d7244c34110b1eb6c
+7-7-10-33.b2v,7,10,b2v,d1h,P1,16,33,cannot force by,1380561,results/verify-7-7-10-33.b2v.log,726ef98effd10d082470bace55883e6d4af88cb81e730a68b7ae1ea990b72cf5
+7-7-10-36.f4h,7,10,d6h d5h b6h c6v f4h d4v,f2h,P2,15,36,cannot force by,324,results/verify-7-7-10-36.f4h.log,3d04fdf13d80ee207360a384d109769b86759ad154e4f4fd40031beb9f08b22f
+7-7-10-36.f3h,7,10,d6h d5h b6h c6v f3h d4v,c1h,P2,15,36,cannot force by,102890,results/verify-7-7-10-36.f3h.log,178dfe80424995ddf47f3071e0029f130e3caf68bd90468c37704d6d45c14d66
+7-7-10-33.b2v-d2h,7,10,b2v d1h d2h,f5h,P1,15,33,cannot force by,87650,results/verify-7-7-10-33.b2v-d2h.log,29c119e2fe3b05daeb7a0365ad54d548b5eb73cdaf08abbea8337949ddbdd2b1
+7-7-10-36.c6v,7,10,d6h d5h b6h c6v,f3h,P2,16,36,cannot force by,352169,results/verify-7-7-10-36.c6v.log,09e9432b452d8ee72c45e8b5900b9c8a2d815a6403421e29a0b4c5e33985feca
+7-7-10-36.d6h-d5h,7,10,d6h d5h,b6h,P2,17,36,cannot force by,327007,results/verify-7-7-10-36.d6h-d5h.log,1c9ca5aaff51dad6d9f01b03878dfe68a05a18a43ff901c2514d882396ce63a8
+7-7-5-54.b2h-jump,7,5,d2 d6 d3 d5 b2h d4 d5,,P2,24,54,cannot force by,36567189,results/verify-7-7-5-54.b2h-jump.log,394147bf6e26f00f53905e50d13162e6a4cce226289a5bc6abec67abe6d6bff6
+7-7-10-37.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,14,37,cannot force by,1855637,results/verify-7-7-10-37.race10.log,b5e5f67be5dc06f7b1b1edb1a6a7943fb6c823e3ecc43ec2638fcbe16f21aff1
+7-7-10-39.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,15,39,cannot force by,6695979,results/verify-7-7-10-39.race10.log,5f5f5c7964ded142c5bb4277c1715c17413cf43986d86ab13422799b39d2f434
+7-7-10-41.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,16,41,cannot force by,4503587,results/verify-7-7-10-41.race10.log,f4d30d0a41bc3d7e5b5d8770a7c61b524abba01851df54b3c0d3df03deb1abdf
+7-7-10-43.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,17,43,cannot force by,5298366,results/verify-7-7-10-43.race10.log,49ac8689dc4838c1d3f6634321d75982466f1569484223768ba2c6d490bd1b3f
+7-7-10-45.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,18,45,cannot force by,5373299,results/verify-7-7-10-45.race10.log,e02cbe595a5b5aad7e2b27c27bb22c60767daf88a28b50aedf5b865f52d56e16
+7-7-10-35.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,,P1,13,35,cannot force by,399089,results/verify-7-7-10-35.race10.log,3b64961c7d230ea0d92f1e0350408cdea272de9b206e9f70c9221dae9706212b
+7-7-10-36.race10,7,10,d6h d5h b6h c6v f4h d4v f2h d2v e3h f1h,d2,P2,13,36,cannot force by,25,results/verify-7-7-10-36.race10.log,cbeb6a50c7152f14d7cd7b741cecd1d44fac7d0d59eccdbad689e72ad866f0eb
+7-7-10-36.race8,7,10,d6h d5h b6h c6v f4h d4v f2h d2v,e1,P2,14,36,cannot force by,80305,results/verify-7-7-10-36.race8.log,c5a460f5459edd7b4bf5956b4234e0c6ca8b74c135a6c7b937120c99bdef4f23
+7-7-5-54.c4h,7,5,d2 d6 d3 d5 c4h,e5,P2,25,54,win by,8636633,results/verify-7-7-5-54.c4h.log,765dc7df44deb70280eccdfc33f7110a15be3bc81df929faa84025599e05bd5e
+7-7-5-54.e5,7,5,d2 d6 d3 d5 c2h e5,,P2,24,54,win by,80871525,results/verify-7-7-5-54.e5.log,ae235bcfff3fd9d369984e493065f8c3e43b3e4edaf6ff8ba79178d19123a2a6
+7-7-5-52.e5-d4,7,5,d2 d6 d3 d5 c2h e5 d4,,P2,23,52,cannot force by,125643573,results/verify-7-7-5-52.e5-d4.log,686c9cd1ff1ec0e64e95677101b28e0f9d4d7ab826376ac00515e693965b7947
+7-7-5-54.e5-d4,7,5,d2 d6 d3 d5 c2h e5 d4,d4v,P2,24,54,win by,14911425,results/verify-7-7-5-54.e5-d4.log,52f8dbed228e375014b257d1ec6ccacec6ae0ac52123fd93f7ca38e356b08802
+7-7-10-33.d2,7,10,d2,d2h,P1,16,33,cannot force by,1859958,results/verify-7-7-10-33.d2.log,d5df9e6a34fdd0f57c92caa4e0b46ff30f532fb599dd9247e88240fd306a74a6
+7-7-10-33.d2-c3v,7,10,d2 d2h c3v,b2h,P1,15,33,cannot force by,163630,results/verify-7-7-10-33.d2-c3v.log,41ea2784ca2a95f5e9ef1fe3bb437fbc4f89066cbaeacb40c5f1e5df74fcecaf
+7-7-10-36.d6h-d4v,7,10,d6h c5h b6h d4v,e6v,P2,16,36,cannot force by,4597,results/verify-7-7-10-36.d6h-d4v.log,a7d66283ba1cd67e581512a93ae8db7535cb192899d1db31db0e196b5070e0a3
+6-6-5-41.center,6,5,d2 d5,d3,P1,20,41,win by,50080052,results/verify-6-6-5-41.center.log,ce37ddb9523f06fbe79a81788f9b3d1a6baf4e04513b7ff0076c067a03c1113f
+9-9-5-60.center,9,5,e2 e8 e3 e7 e4 e6 e5,e4,P2,27,60,win by,77894211,results/verify-9-9-5-60.center.log,696c7a17d980966c5676c0749ab54dded5a2f2d90c1cfc36e8cd089dbac8ce3a
+8-8-5-55.center,8,5,e2 e7 e3 e6 e4 e5,e6,P1,25,55,win by,13864348,results/verify-8-8-5-55.center.log,c60a7ca39c118745167bc60a0e7e8e5ab8920fd66256067186fcf58ecf5f9dbc
+7-7-5-52.center,7,5,d2 d6 d3 d5 d4,d3,P2,24,52,win by,45075231,results/verify-7-7-5-52.center.log,c9a6d59debb42a42849cbe4d5cbadf932f361066be82b85fa16a9b470f9ab840
+7-7-5-52.delay,7,5,d2 d6 d3 d5,c2h,P2,24,52,cannot force by,232003848,results/verify-7-7-5-52.delay.log,c9b800d6a2e85d168cde40f1af7db30eea72d123cb54dfd0016f58e48a717690
+9-9-10-41.d2v,9,10,d2v,d1h,P1,20,41,cannot force by,10342865,results/verify-9-9-10-41.d2v.log,69fe50ff91d74e74c22e97502a17742edb1a1e9f949b0a21141bcbb9a05f71ad
+9-9-10-43.e2,9,10,e2,d2h,P1,21,43,cannot force by,57427854,results/verify-9-9-10-43.e2.log,9d7328646e8518c08e989494612ec645f01c608a896f0adb6bc2a6b5ba66b177
+9-9-10-44.d8h-b7v,9,10,d8h b7v,e8v,P2,21,44,cannot force by,10158035,results/verify-9-9-10-44.d8h-b7v.log,ed5dfd6bfc19ee1c0851f8c326a9b3b9f3728e22e9bb38f93b48efa42fe1fb6c
+9-9-10-44.d8h-e7v,9,10,d8h e7v,f8h,P2,21,44,cannot force by,53139731,results/verify-9-9-10-44.d8h-e7v.log,51c60fe0fecdc072dd0ad10a3daaf368280b986032a557b6edb57d0456a86e37

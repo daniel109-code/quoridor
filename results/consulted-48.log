@@ -1,0 +1,6 @@
+recipes/consulted-48 generate 48 games
+POSITIONS 46/48 solved in 2415371 nodes, 11 searched, 37 reused confirmed 46 claims 554111 SHA256 206c2d8ce4a23ad120eac0f54feb2b2f6c855761f71a4e3cbf85aeda2f07874c
+Input bytes 214850405 used 265375 compressed 44717
+recipes/consulted-48 replay 48 games
+POSITIONS 46/48 solved in 2415371 nodes, 11 searched, 37 reused confirmed 46 claims 554111 SHA256 206c2d8ce4a23ad120eac0f54feb2b2f6c855761f71a4e3cbf85aeda2f07874c
+Matched the original proof digest and all query results.

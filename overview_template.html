@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quoridor · Perfect-play results</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f4;color:#142a30;font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{width:min(1110px,94%);margin:0 auto;padding:36px 0 48px}
+h1,h2,p{margin:0}h1{font:normal clamp(38px,5vw,63px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:12px 0}
+h2{font-size:23px;line-height:1.28;letter-spacing:-.025em}
+header{display:grid;grid-template-columns:1.4fr 1fr;gap:7%;align-items:center;margin-bottom:32px}
+header .note{border-left:3px solid #ca8729;padding:9px 0 9px 21px;font-size:15px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.15em;font-weight:720;color:#52666b}
+.muted{color:#485b60;font-size:14px}.note strong{display:block;color:#644112;margin-bottom:4px;font-size:17px}
+nav,.key{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav{border-top:1px solid #bdc9c6;padding-top:18px;margin:12px 0}
+button{color:inherit;cursor:pointer;font:inherit;border:0;background:none}
+nav button{font-weight:600;font-size:14px;padding:8px 13px;border:1px solid #c8d2d2;border-radius:20px}
+nav button[aria-pressed=true]{color:white;background:#14373c;border-color:#14373c}nav button:hover{border-color:#14373c}
+.key{margin:12px 0 8px;font-size:13px;font-weight:550;gap:16px}.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{height:13px;width:13px;border-radius:3px}.key .p1{background:#087667}.key .p2{background:#385fa3}.key .draw{background:#b97214}.key .unknown{background:#e2e7e5}
+.panel{overflow:auto;padding-bottom:5px}
+table{width:100%;text-align:center;border-spacing:4px;font-variant-numeric:tabular-nums;table-layout:fixed;min-width:730px}
+thead{font-size:13px;color:#52656a}
+th{height:30px;font-weight:680}
+th:first-child{width:77px;position:sticky;left:0;background:#f8f8f4;z-index:1}
+td{height:57px;padding:0}
+td button{border-radius:5px;width:100%;height:100%;font-size:14px;font-weight:750;line-height:1.23;background:#eaeeec}
+td button b{display:block;font-size:12px;font-weight:500;opacity:.92;margin-top:3px}
+td button.p1{background:#d1ede1;color:#075e50}
+td button.p2{background:#dae6f8;color:#284e8c}
+td button.draw{background:#f8e6bf;color:#7a4d10}
+td button.blank:before{content:'◆';margin-right:4px;font-size:10px}
+td button:hover{box-shadow:inset 0 0 0 1px #36575c}
+td button:focus-visible,td button.active{box-shadow:inset 0 0 0 2px #102f35;outline-offset:2px}
+div.detail{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid #bdc9c6;margin-top:20px;padding:24px 0}
+.detail h2{margin-bottom:12px}.detail p+p{margin-top:10px}.detail .tag{font-weight:700;color:#146558;font-size:13px;margin:0 0 5px}
+summary{font-size:15px;font-weight:700;cursor:pointer}
+pre{max-height:305px;overflow:auto;background:white;border-radius:6px;padding:14px;font:14px/1.55 ui-monospace,Menlo,monospace}
+#boardSizes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:15px 0}
+#boardSizes[hidden],#stockNote[hidden]{display:none}
+#boardSizes button{padding:5px 12px;border:1px solid #c8d2d2;border-radius:4px;font-size:14px;font-weight:650}
+#boardSizes button[aria-pressed=true]{color:white;background:#14373c;border-color:#14373c}
+#boardSizes .kicker{margin-right:7px}
+#stockNote{font-size:14px;max-width:80ch}
+#stockNote b{color:#075e50}
+#boards.byStock td{height:42px}
+#boards.byStock td button b{display:inline;margin-left:6px}
+#boards.byStock td button.equal{outline:1px dashed #476269;outline-offset:-4px}
+#branches{grid-column:1/-1}
+#branches:not(:empty){border-top:1px solid #d3dddb;padding-top:18px;margin-top:8px}
+#branches p{font-size:15px}
+div.detail{column-gap:5%;row-gap:14px}
+footer{padding-top:18px;border-top:1px solid #bdc9c6}a{color:#126657}footer p+p{margin-top:6px}
+@media(max-width:770px){header,div.detail{grid-template-columns:1fr;gap:18px}main{padding-top:21px}header{margin-bottom:18px}nav button{padding:7px 10px}.panel{width:100%}.key{gap:10px}th:first-child{width:60px}}
+</style></head>
+<body><main>
+<header><div><div class="kicker">Quoridor &nbsp; / &nbsp; %%TOTAL%% equal-stock outcomes</div><h1>Perfect-play results</h1><p class="muted">Boards are width × height. P1 moves first. A ply is one player’s turn.</p></div>
+<div class="note"><strong>9×9 with ten walls each is open</strong>P1 cannot force a win through ply %%P1%%. P2 cannot force one through ply %%P2%%. Neither result settles the eventual winner.</div></header>
+<nav aria-label="Select boards"><button data-set="squares" aria-pressed="true">Square boards</button><button data-set="article" aria-pressed="false">Slatton’s table</button><button data-set="all" aria-pressed="false">All boards</button><button data-set="stocks" aria-pressed="false">Separate wall counts</button></nav>
+<section id="boardSizes" aria-label="Select a square board" hidden></section>
+<p id="stockNote" hidden></p>
+<div class="key"><span><i class="p1"></i>P1 wins</span><span><i class="p2"></i>P2 wins</span><span><i class="draw"></i>Draw</span><span><i class="unknown"></i>Unresolved here</span><span>◆ &nbsp;Original blank</span></div>
+<div class="panel"><table id="boards" aria-label="Perfect-play outcomes"><thead><tr id="labels"><th id="corner" scope="col">Board</th></tr></thead><tbody id="grid"></tbody></table></div>
+<p class="muted" id="caption">Columns give walls per player. Select a cell for details. A winner’s number gives the exact length in individual turns, called plies. “Open &gt;40” means neither side can guarantee a win in the first 40 plies.</p>
+<div class="detail" aria-live="polite"><div id="result"></div><div id="proof"></div><div id="branches"></div></div>
+<footer class="muted"><p>P1 starts on rank 1 and moves toward the highest rank. A move such as e2 is a pawn destination. The wall a1h closes the edges from a1 to a2 and b1 to b2. The wall a1v separates files a and b on ranks 1 and 2.</p>
+<p>The results include all 181 outcomes in <a href="https://grantslatton.com/solving-quoridor">Grant Slatton’s article</a> and fill the six blanks. See also <a href="https://github.com/napolocreed/quoridor_3x9">earlier 3×9 work</a>. Other boards are included where a complete result was obtained.</p></footer>
+</main>
+<script>
+const db=%%DATA%%;
+const el=id=>document.getElementById(id);
+function tag(parent,name,text,cls){let t=document.createElement(name);t.textContent=text;if(cls)t.className=cls;parent.appendChild(t);return t}
+for(let n=0;n<11;n++){tag(el('labels'),'th',n).scope='col'}
+function story(id){
+ let b=el('branches');b.replaceChildren();
+ let list=db.branches[id];
+ if(!list)return;
+ tag(b,'h2','After specific openings');
+ for(let [prefix,reply,player,t,claim] of list){
+   let defender=player==='P1'?'P2':'P1';
+   let text=claim==='win by'?player+' can play '+reply+' and force a win by ply '+t:
+         defender+' can play '+reply+' and prevent a '+player+' forced win through ply '+t;
+   tag(b,'p','After '+prefix+', '+text+'.');
+ }
+ tag(b,'p','These guarantees apply only after the indicated moves. The ply count includes the opening.','muted');
+}
+function selected(button){
+ document.querySelectorAll('td button.active').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-pressed','false')});
+ button.classList.add('active');button.setAttribute('aria-pressed','true');
+}
+function choose(button,id){
+ selected(button);story(id);
+ const r=db.data[id], [w,h,k]=id.split('-');
+ let a=el('result'),b=el('proof');a.replaceChildren();b.replaceChildren();
+ tag(a,'p',w+'×'+h+' · '+k+' wall'+(k==='1'?'':'s')+' each','tag');
+ if(!r){
+    tag(a,'h2','Outcome unresolved here');
+    let l=db.limits[id];
+    if(l?.every(x=>x>0)){
+       tag(a,'p','P1 cannot force a win through ply '+l[0]+'. P2 cannot force one through ply '+l[1]+'. A draw remains possible.');
+       tag(b,'h2','Checked defenses');
+       tag(b,'p','The earliest remaining possibilities for a guaranteed victory are ply '+(l[0]+2)+' for P1 and ply '+(l[1]+2)+' for P2.');
+       tag(b,'p','Both defenses passed a separate proof checker. A mistake by either side can allow an earlier finish.','muted');
+    }else tag(a,'p','No verified conclusion for this opening is included.');
+    return
+ }
+ let t=r.exact_plies;
+ tag(a,'h2',r.winner==='D'?'Draw with perfect play':r.winner+' wins'+(t?' in '+t+' plies':''));
+ if(r.upper)tag(a,'p','The winner can force a finish by ply '+r.upper+'. The exact length remains open.');
+ let m=r.optimal_openings_if_enumerated;
+ if(m)tag(a,'p',(t?'Optimal first moves include ':'Best outcomes are available with ')+m.split(' ').join(', ')+'.');
+ if(r.line)tag(a,'p','The winner can force the finish by ply '+t+'. The opponent can prevent it through ply '+(Number(t)-2)+', the previous turn on which the winner could finish.');
+ if(r.slatton==='blank')tag(a,'p','This cell was open in Slatton’s table.');
+ let methods={'win certificate':'The winning strategy passed a separate proof checker.','threshold + paired certificates':'An exhaustive sweep and checked proofs agree on the winner.','threshold':'Exhaustive wall layers. Exact distance was not computed.','threshold + distance':'Two independent exhaustive engines agree on every legal first move.','paired certificates':'A separate program checked both proof certificates.','distance':'Exhaustive distance computation.'};
+ tag(a,'p',methods[r.evidence]||r.evidence,'muted');
+ if(r.line||r.openings){let d=tag(b,'details','');d.open=true;tag(d,'summary',r.line?'One optimal line':'Every opening and its outcome');tag(d,'pre',r.line||r.openings.join('\n'))}
+}
+const stockName=s=>{let [n,a,b]=s.split('-');return a+' for P1 and '+b+' for P2'};
+function chooseStock(button,id){
+ selected(button);
+ let [n,u,v]=id.split('-'),r=db.stocks[id];
+ story(u===v?[n,n,u].join('-'):null);
+ let a=el('result'),b=el('proof');a.replaceChildren();b.replaceChildren();
+ tag(a,'p',n+'×'+n+' · '+stockName(id),'tag');
+ let w=r.winner,t=r.exact_plies;
+ tag(a,'h2',!w?'Outcome unresolved here':w==='D'?'Draw with perfect play':w+' wins'+(t?' in '+t+' plies':''));
+ if(r.win_by&&!t)tag(a,'p',w+' has a strategy that wins by ply '+r.win_by+'. The exact length remains open.');
+ if(r.outcome_source&&r.outcome_source!==id){
+   tag(a,'p','The result follows from the win with '+stockName(r.outcome_source)+'. The winner can ignore any surplus walls. The opponent has no additional options.');
+ }else if(w){
+   tag(a,'p',Number(n)<=5?'All legal openings were evaluated for these initial wall counts.':'This exact allocation has been checked directly.');
+ }
+ if(r.win_by&&r.upper_source!==id&&r.upper_source!==r.outcome_source)
+    tag(a,'p','The upper bound follows from the strategy with '+stockName(r.upper_source)+'.');
+ for(let p of ['p1','p2']){
+    let lim=r[p+'_cannot_force_by'],src=r[p+'_lower_source'];
+    if(lim&&lim!=='0'&&(!w||p.toUpperCase()===w)){
+       let why=src===id?'':' using a defense from '+stockName(src);
+       tag(a,'p','A defense can prevent a forced '+p.toUpperCase()+' win through ply '+lim+why+'.','muted');
+    }
+ }
+ if(!w)tag(a,'p','A finite delay leaves the eventual winner open.');
+ if(r.line){
+    let d=tag(b,'details','');d.open=true;tag(d,'summary','One optimal line');tag(d,'pre',r.line);
+ }else if(r.small_board_best_openings){
+    tag(b,'h2',r.opening_kind==='optimal'?'Optimal openings':'Best opening outcomes');
+    tag(b,'p',r.small_board_best_openings.split(' ').join(', ')+'.');
+    if(r.opening_kind==='outcome'&&w!=='D')tag(b,'p','This list includes every opening with the best winner or draw outcome.','muted');
+ }else{
+    tag(b,'h2','How the table works');
+    tag(b,'p','A guaranteed win still works with more walls for the winner or fewer for the loser. A defense that prevents a quick win follows the same rule for the defending player.');
+    tag(b,'p','Changing both stocks in the same direction can change the winner. Each side’s stock is tracked separately.','muted');
+ }
+}
+let size=9;
+function showStock(n){
+ size=n;
+ let tabs=el('boardSizes');tabs.replaceChildren();
+ tag(tabs,'span','Board','kicker');
+ for(let j=3;j<=9;j++){
+    let b=tag(tabs,'button',j+'×'+j);
+    b.setAttribute('aria-pressed',String(n===j));b.onclick=()=>showStock(j);
+ }
+ el('grid').replaceChildren();el('corner').textContent='P1 / P2';
+ el('caption').textContent='Select a pair for evidence. A plain number is the exact length in plies. A ≤ sign gives a guaranteed upper bound. Dashed outlines mark equal wall counts.';
+ let pick,total=0;
+ for(let a=0;a<=10;a++){
+   let row=tag(el('grid'),'tr','');tag(row,'th',a).scope='row';
+   for(let b=0;b<=10;b++){
+      let id=[n,a,b].join('-'),r=db.stocks[id],w=r.winner;
+      let desc=!w?'Open':w==='D'?'Draw':w;
+      let btn=tag(tag(row,'td',''),'button',desc,!w?'unknown':w==='D'?'draw':w.toLowerCase());
+      if(w)total++;
+      if(a===b)btn.classList.add('equal');
+      let length=r.exact_plies|| (r.win_by?'≤'+r.win_by:'');
+      if(length)tag(btn,'b',length);
+      btn.setAttribute('aria-label',n+' by '+n+', '+stockName(id)+', '+desc+(length?' '+length+' plies':''));
+      btn.setAttribute('aria-pressed','false');
+      btn.onclick=()=>chooseStock(btn,id);
+      if(a===(n>=7?4:1)&&b===(n>=7?3:2))pick=btn;
+   }
+ }
+ el('stockNote').textContent='Rows give P1’s walls. Columns give P2’s walls. The outcome is known here for '+total+' of 121 pairs on '+n+'×'+n+'.';
+ pick.click();
+}
+const caption=el('caption').textContent;
+function show(mode){
+ for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b.dataset.set===mode));
+ let separate=mode==='stocks';
+ el('boardSizes').hidden=el('stockNote').hidden=!separate;
+ el('boards').classList[separate?'add':'remove']('byStock');
+ if(separate){showStock(size);return}
+ el('corner').textContent='Board';el('caption').textContent=caption;
+ el('grid').replaceChildren();let selected;
+ for(const [w,h] of db[mode]){
+   let row=tag(el('grid'),'tr','');tag(row,'th',w+'×'+h).scope='row';
+   for(let k=0;k<11;k++){
+     const id=[w,h,k].join('-'),r=db.data[id],cell=tag(row,'td','');
+     let limits=db.limits[id], floor=!r&&limits?.every(x=>x>0)?Math.min(...limits)+1:0;
+     let btn=tag(cell,'button',r?(r.winner==='D'?'Draw':r.winner):floor?'Open':'—',r?(r.winner==='D'?'draw':r.winner.toLowerCase()):'unknown');
+     if(r?.exact_plies)tag(btn,'b',r.exact_plies);
+     if(floor)tag(btn,'b','>'+floor);
+     if(r?.slatton==='blank')btn.classList.add('blank');
+     btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',w+' by '+h+', '+k+' walls each, '+(r?(r.winner==='D'?'draw':r.winner+' wins'+(r.exact_plies?' in '+r.exact_plies+' plies':'')):'unresolved'));
+     if(floor)btn.setAttribute('aria-label',w+' by '+h+', '+k+' walls each, unresolved, no forced win within '+floor+' plies');
+     btn.onclick=()=>choose(btn,id);if(id===(mode==='article'?'4-7-10':'9-9-4'))selected=btn;
+   }
+ }
+ selected.click();
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.set));show('squares');
+</script>
+</body></html>

@@ -1,0 +1,15 @@
+9x9 tunnel after 20 plies. P1 has five walls left, P2 has ten.
+P1 distance 3, P2 distance 8. Both d7h and e7h disconnect P1.
+After e7, e8, e9 against all replies, checked 228 pawn moves and 12461 walls, ending in 12576 wins.
+2x4/1 {'states': 736, 'won': 112, 'first': 80, 'path': 48, 'long': 32, 'second': 32}
+2x4/2 {'states': 984, 'won': 252, 'first': 180, 'path': 80, 'long': 72, 'second': 72}
+2x4/3 {'states': 1000, 'won': 280, 'first': 200, 'path': 80, 'long': 80, 'second': 80}
+2x5/1 {'states': 2024, 'won': 328, 'first': 228, 'path': 192, 'long': 160, 'second': 100}
+2x5/2 {'states': 3536, 'won': 1040, 'first': 740, 'path': 492, 'long': 480, 'second': 300}
+2x5/3 {'states': 3792, 'won': 1288, 'first': 928, 'path': 568, 'long': 576, 'second': 360}
+3x4/1 {'states': 14136, 'won': 434, 'first': 410, 'long': 36, 'second': 24}
+3x4/2 {'states': 64014, 'won': 12570, 'first': 8870, 'path': 4300, 'long': 5276, 'second': 3700}
+3x5/1 {'states': 43244, 'won': 884, 'first': 844, 'long': 68, 'second': 40}
+4x4/1 {'states': 56900, 'won': 1172, 'first': 1108, 'path': 64, 'long': 80, 'second': 64}
+5x5/1 {'states': 489540, 'won': 4664, 'first': 4592, 'second': 72, 'long': 116}
+Total {'states': 679906, 'won': 23024, 'first': 18180, 'path': 5824, 'long': 6976, 'second': 4844}

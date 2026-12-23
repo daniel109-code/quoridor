@@ -1,0 +1,19 @@
+Commands use delay 9 9 10 target turns --bits 19 --slots 192 --ahead 7
+Options C, B, S are --covered, --bypass, --spare. Total CPU time includes the checker.
+P ply  C B S        nodes     claims    occupied     bypass    spare        CPU    result
+P1 31  0 0 0        65324      19954           0          0        0      0.467   ACCEPT
+P1 31  1 0 0        57172      19181        7327          0        0      0.392   ACCEPT
+P1 31  1 1 0        56360      18980        7232      37444        0      0.527   ACCEPT
+P1 31  1 1 1        53947      18605        6985      36774     2634      0.424   ACCEPT
+P2 36  0 0 0       161467      50695           0          0        0      0.883   ACCEPT
+P2 36  1 0 0       138609      48984       21930          0        0      0.861   ACCEPT
+P2 36  1 1 0       137202      48567       21623     136300        0      0.721   ACCEPT
+P2 36  1 1 1       134995      48176       21381     135977     5760      0.835   ACCEPT
+P1 35  0 0 0      2394952     500469           0          0        0      9.581   ACCEPT
+P1 35  1 0 0      2068317     483730      293314          0        0      8.705   ACCEPT
+P1 35  1 1 0      2038226     474903      287691    2041271        0      7.464   ACCEPT
+P1 35  1 1 1      2027856     473075      286810    2039175    35453      7.315   ACCEPT
+P2 38  0 0 0      2983834     585023           0          0        0     11.040   ACCEPT
+P2 38  1 0 0      2567115     568818      392697          0        0     10.294   ACCEPT
+P2 38  1 1 0      2520615     559344      383958    2995651        0      9.760   ACCEPT
+P2 38  1 1 1      2512147     557991      381840    2975548    26959      9.972   ACCEPT

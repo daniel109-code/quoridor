@@ -1,0 +1,4 @@
+width=9 height=9 walls=10 target=P1
+plies=19 refuted move=- nodes=1306178 hits=210257 race=0 walls=304548 skipped=8634688 pass=75673/75673 time=0.852
+plies=21 refuted move=- nodes=34896306 hits=4826553 race=0 walls=7996770 skipped=261373956 pass=2336367/2336444 time=11.812
+UNKNOWN node_limit=70000000 time=20.661

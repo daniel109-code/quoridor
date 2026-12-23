@@ -1,0 +1,33 @@
+layer 16 layouts        1 stocks  1 bytes           2 rounds            2 elapsed 0.235s
+compressed output 81 bytes from 240
+layer 15 layouts       28 stocks  2 bytes         240 rounds          120 elapsed 0.235s
+compressed output 1200 bytes from 12360
+layer 14 layouts      478 stocks  3 bytes       12360 rounds         3339 elapsed 0.235s
+compressed output 21055 bytes from 327040
+layer 13 layouts     4732 stocks  4 bytes      327040 rounds        50203 elapsed 0.518s
+compressed output 272798 bytes from 4936430
+layer 12 layouts    26982 stocks  5 bytes     4936430 rounds       437013 elapsed 1.154s
+compressed output 2396950 bytes from 41085384
+layer 11 layouts    91520 stocks  6 bytes    41085384 rounds      2179678 elapsed 7.306s
+compressed output 12821038 bytes from 198484356
+layer 10 layouts   197723 stocks  7 bytes   198484356 rounds      6750218 elapsed 33.239s
+compressed output 44742606 bytes from 574352352
+layer  9 layouts   286792 stocks  8 bytes   574352352 rounds     13201922 elapsed 133.418s
+compressed output 93351589 bytes from 1013657328
+layer  8 layouts   289808 stocks  9 bytes  1013657328 rounds     16819540 elapsed 353.937s
+compressed output 121057369 bytes from 1104595960
+layer  7 layouts   208240 stocks 10 bytes  1104595960 rounds     13798170 elapsed 614.953s
+compressed output 99207711 bytes from 765258802
+layer  6 layouts   107617 stocks 11 bytes   765258802 rounds      7511746 elapsed 847.340s
+compressed output 42419079 bytes from 288904720
+layer  5 layouts    39900 stocks 10 bytes   288904720 rounds      2145123 elapsed 955.824s
+compressed output 10506309 bytes from 72794826
+layer  4 layouts    10536 stocks  9 bytes    72794826 rounds       445662 elapsed 987.225s
+compressed output 1675093 bytes from 12061312
+layer  3 layouts     1912 stocks  8 bytes    12061312 rounds        64181 elapsed 992.226s
+compressed output 177330 bytes from 1305920
+layer  2 layouts      234 stocks  7 bytes     1305920 rounds         6601 elapsed 992.757s
+compressed output 10642 bytes from 76800
+layer  1 layouts       16 stocks  6 bytes       76800 rounds          370 elapsed 992.804s
+compressed output 639 bytes from 4000
+layer  0 layouts        1 stocks  5 bytes        4000 rounds           20 elapsed 992.804s

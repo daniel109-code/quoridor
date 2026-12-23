@@ -1,0 +1,21 @@
+width=5 height=3 walls=9
+root P1
+b1 P2
+d1 P2
+c2 P2
+a1h P2
+b1h P2
+c1h P2
+d1h P2
+a2h P2
+b2h P1
+c2h P1
+d2h P2
+a1v P2
+b1v P2
+c1v P2
+d1v P2
+a2v P2
+b2v P2
+c2v P2
+d2v P2

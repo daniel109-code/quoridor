@@ -1,0 +1,12 @@
+width=2 height=9 walls=1
+root P2 18
+a1 P2 16
+b2 P2 18
+a1v P2 18
+a2v P2 18
+a3v P2 18
+a4v P2 18
+a5v P2 18
+a6v P2 18
+a7v P2 18
+a8v P2 18

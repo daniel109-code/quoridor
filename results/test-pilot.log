@@ -1,0 +1,11 @@
+python3 -u test_pilot.py
+Legal suggestions checked for both runners, including a forced finish and empty stock.
+Malformed settings, histories and requests rejected 25
+c2v top a3h visits 276015 CPU 0.467469
+c4v top a1h visits 566034 CPU 0.802575
+Pilot visits 842049 ordering suggestions 87
+default covered 0 of 2 visits 13000000 solver CPU 19.1182 records 1598378 coverage {}
+later scout covered 0 of 2 visits 13000000 solver CPU 16.3439 records 1349655 coverage {}
+later scout and pilot covered 2 of 2 visits 3684091 solver CPU 5.4091 records 228563 coverage {90: 18, 78: 30}
+Pilot including ordering and search 4526140 visits and 6.6791 solver CPU seconds.
+Checked only the two specified branches. No complete game conclusion.

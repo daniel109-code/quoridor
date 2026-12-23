@@ -1,0 +1,13 @@
+recipes/pivot-returns replay 123 games
+POSITIONS 123/123 solved in 385236 nodes, 95 searched, 28 reused confirmed 123 claims 86934 SHA256 4cebe93a3c8838c570e7cc660c93e1c501dbc46400281a4d82ef54b8bcc7c18e
+Matched the original proof digest and all query results.
+Start d2 d6 d3 d5 b2h c5h e3 d4 e4 f4v f5h covered 62 of 62 gaps
+Start d2 d6 d3 d5 b2h c5h e3 d4 e4 e4v a5v covered 61 of 61 gaps
+recipes/pivot-e5-alt replay 125 games
+POSITIONS 125/125 solved in 2658177 nodes, 83 searched, 42 reused confirmed 125 claims 481572 SHA256 6c18c15fe5ed09b7b0b4f79955511d3b81a69e5580abd73b7fd1f061627f2b97
+Matched the original proof digest and all query results.
+Start d2 d6 d3 d5 b2h c5h e3 d4 e4 f4v e5 e5h covered 60 of 60 gaps
+Start d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h f4 d3 covered 65 of 65 gaps
+ACCEPT after d2 d6 d3 d5 b2h c5h e3 d4 e4 f4v, P1 wins via f5h by ply 63. After e5, P2 wins via e5h by ply 64.
+After d2 d6 d3 d5 b2h c5h e3 d4 e4 e4v, P1 wins by ply 63 via a5v. After e5h f4, P2 wins via d3 by ply 64.
+248 replies accounted for. 568506 records checked.

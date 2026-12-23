@@ -1,0 +1,8 @@
+stream player 2 turns 11 d8h --watch-deny 126 of 126 OK
+stream player 1 turns 12  --watch-deny 131 of 131 OK
+stream player 1 turns 13  --watch-deny 131 of 131 OK
+stream player 2 turns 14 d8h --watch-deny 126 of 126 OK
+stream player 1 turns 11  --watch-deny 130 of 131 OK
+streamwide player 2 turns 10  --watch-win 131 of 131 OK
+streamwide player 2 turns 10 e2 e8 --watch-win 132 of 132 OK
+streamwide player 1 turns 12  --watch-deny 131 of 131 OK

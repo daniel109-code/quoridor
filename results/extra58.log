@@ -1,0 +1,51 @@
+7-7-5-54.c4h 2775387 claims, P2 plays e5
+recipes/alternative-c1 replay 373 games
+POSITIONS 351/373 solved in 31017055 nodes, 362 searched, 11 reused confirmed 351 claims 6616433 SHA256 4ff0761d53cb84bc1dcbc3cccd6c95a726edeeb1f4b6d82ce7c720735ffcaf89
+Matched the original proof digest and all query results.
+Recipe recipes/alternative-c1 6616433 claims 351 positions
+recipes/double-gaps replay 38 games
+POSITIONS 19/38 solved in 88673599 nodes, 38 searched, 0 reused confirmed 19 claims 7046252 SHA256 b18a2013ea2030e919d27faf0a16e9b67b760df480538b74becaeaaf9aeea004
+Matched the original proof digest and all query results.
+Recipe recipes/double-gaps 7046252 claims 19 positions
+recipes/double-options replay 955 games
+POSITIONS 819/955 solved in 99328702 nodes, 946 searched, 9 reused confirmed 819 claims 12131596 SHA256 b968d8c9816a47f315a8aae823997db6ae107656c2e091580adcbc2c6a8221af
+Matched the original proof digest and all query results.
+Recipe recipes/double-options 12131596 claims 819 positions
+recipes/double-pass replay 77 games
+POSITIONS 53/77 solved in 160328197 nodes, 77 searched, 0 reused confirmed 53 claims 12393552 SHA256 8a0c007645d49f784ab3b781a27760cf9d21e1033e55acbf4b9c6c404bcef570
+Matched the original proof digest and all query results.
+Recipe recipes/double-pass 12393552 claims 53 positions
+recipes/double-redirect replay 608 games
+POSITIONS 540/608 solved in 37157605 nodes, 500 searched, 108 reused confirmed 540 claims 1857730 SHA256 2b0515f0448466f019887df081bdbc5eb2c9c26c4f07a8b0bcf19501a2878e92
+Matched the original proof digest and all query results.
+Recipe recipes/double-redirect 1857730 claims 540 positions
+recipes/double-remain replay 19 games
+POSITIONS 17/19 solved in 64324432 nodes, 19 searched, 0 reused confirmed 17 claims 3943792 SHA256 989826e37e8acda2456eb87a56fecb5e06402cdecdbd5c601c00f6368c7c37dd
+Matched the original proof digest and all query results.
+Recipe recipes/double-remain 3943792 claims 17 positions
+recipes/double-retry replay 521 games
+POSITIONS 489/521 solved in 24270242 nodes, 477 searched, 44 reused confirmed 489 claims 2225648 SHA256 76fd984daebe883434913f204f5853a77fbfc01f18d7edd0cafed1a15a0220c0
+Matched the original proof digest and all query results.
+Recipe recipes/double-retry 2225648 claims 489 positions
+recipes/early-again replay 47 games
+POSITIONS 43/47 solved in 60719413 nodes, 47 searched, 0 reused confirmed 43 claims 11166593 SHA256 57047a675f1ab5b6d9b07da7781d7bcf8f0df96200530a8e6e2fb306ee538f7c
+Matched the original proof digest and all query results.
+Recipe recipes/early-again 11166593 claims 43 positions
+recipes/side-mined replay 11 games
+POSITIONS 6/11 solved in 94508660 nodes, 11 searched, 0 reused confirmed 6 claims 10749019 SHA256 3ad8d0fda107bedbddfbe5d8827c6e73f84c9f02f558a401b3e404eced17acf9
+Matched the original proof digest and all query results.
+Recipe recipes/side-mined 10749019 claims 6 positions
+recipes/side-tips replay 9 games
+POSITIONS 9/9 solved in 7634848 nodes, 9 searched, 0 reused confirmed 9 claims 208852 SHA256 f84f6677813b5c2b2aa89585bcdccf51d447af26a200b5d98157876698a4a336
+Matched the original proof digest and all query results.
+Recipe recipes/side-tips 208852 claims 9 positions
+recipes/side-trails replay 614 games
+POSITIONS 542/614 solved in 53084838 nodes, 570 searched, 44 reused confirmed 542 claims 5745337 SHA256 2ffbf2345738321fc01ad7ed79733c4b9dcde10a559f948a84ee0d29fdc719e9
+Matched the original proof digest and all query results.
+Recipe recipes/side-trails 5745337 claims 542 positions
+recipes/side-walls replay 47 games
+POSITIONS 29/47 solved in 73809307 nodes, 47 searched, 0 reused confirmed 29 claims 6822396 SHA256 82469b6a370cfe1affe468e68974c3544ea2a4eeb9b831f9459b2f3a55e66f14
+Matched the original proof digest and all query results.
+Recipe recipes/side-walls 6822396 claims 29 positions
+Additional streams 13 claims 83682587
+All streams verified. 13 files, 83682587 claims.

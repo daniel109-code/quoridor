@@ -1,0 +1,15 @@
+7-7-5-noloss.pivot-b1v-1 checked 59654 records. SHA256 d8da9676d59c3a9ebe8096077fc203e48cf0d2bb3cb38c4fa5cc228807a4917c
+7-7-5-noloss.pivot-b1v-2 checked 231199 records. SHA256 469f076ad90ba69f0ab29e760e5d7eee8ca9c1fa13790d43bbb26222742975d5
+DRAW d2 d6 d3 d5 b2h c5h c3 d4 d2h d5v b1v 290853 checked records
+7-7-5-noloss.pair-f2h-1 checked 24238 records. SHA256 6200e43d26dfbef29574511273f0bf2cd5582906254f9100b4fbcd7648903a20
+7-7-5-noloss.pair-f2h-2 checked 114380 records. SHA256 3d8bffc92acde84ca3d9cfb0206ae8d8a7964cb9a5985c695e1f4ca3027e2dc3
+DRAW d2 d6 d3 d5 b2h c5h d4 d3 d2h e3 e4 e5h f2h 138618 checked records
+7-7-5-noloss.pair-f3-1 checked 393098 records. SHA256 02d249179da2b95d2347e529d0f2a46d1a249fb915d439137b434201be8db4f4
+7-7-5-noloss.pair-f3-2 checked 267420 records. SHA256 8f7cfd03e88fe09510fdfad592c66e5606e2fb56a93f916eedfc42510565b058
+DRAW d2 d6 d3 d5 b2h c5h e3 e5 f2h e5h f3 660518 checked records
+7-7-5-noloss.jump-e5h-1 checked 162749 records. SHA256 64c6287e8be8cc70967a019c802c66face6ce5f0c7bf467cc835a1f8ff16b63c
+7-7-5-noloss.jump-e5h-2 checked 227755 records. SHA256 76b346a29c2f95cfb68ad6d4e8296937f2473943c6a2c5a38b81be46457b6241
+DRAW d2 d6 d3 d5 c3v e5h f2h d4 d5 390504 checked records
+7-7-5-noloss.outside-c3-1 checked 72798 records. SHA256 b7d59c632f55e8fecec8689f7f32dc890e5d2a2ad698a7c2c437c9ad31b874e1
+7-7-5-noloss.outside-c3-2 checked 116553 records. SHA256 d1600c639916b308ddb19bada37ce7aaf2e0c8ed5b4906ba38ad3191086fef3e
+DRAW c1 d6 c5v d5 d4h e5 c2 f4v f3h c3h c3 189351 checked records

@@ -1,0 +1,5 @@
+All 18 decisions checked.
+The checks included 62 pawn moves and 708 walls.
+P1 wins all 753 pawn races by ply 23 including the opening.
+One line reaching the bound begins with e2 e8 e3 e7 e4 e6 d3h d4h f4 f6 f5 f4 f3h e5h
+This assumes P2 never plays a wall immediately after a P1 pawn move.

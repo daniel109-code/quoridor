@@ -1,0 +1,13 @@
+Opening d2v
+P2 plays d7v   P1 uses e1h at e6 e3
+  After d8h P1 wins the pawn race in 7 plies.
+  After e8h P1 wins the pawn race in 7 plies.
+  Total at most 21 plies, 322 pawn replies checked before the final races.
+P2 plays e2v   P1 uses d1h at e6 e3
+  After d8h P1 wins the pawn race in 7 plies.
+  After e8h P1 wins the pawn race in 7 plies.
+  Total at most 21 plies, 330 pawn replies checked before the final races.
+P2 plays e7v   P1 uses e2h at e3 e7
+  After d7h P1 wins the pawn race in 13 plies.
+  Total at most 21 plies, 288 pawn replies checked before the final races.
+P1 wins by ply 21 against every strategy in this family.

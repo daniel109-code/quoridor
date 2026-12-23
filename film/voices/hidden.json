@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Suppose Green has sixty wall choices.",
+    "phonemes": "səpˈoʊz ɡɹˈiːn həz sˈɪksti wˈɔːl ʧˈɔɪsᵻz.",
+    "path": "voices/f6f9bcf10d209937.wav",
+    "dt": 2.205
+  },
+  {
+    "text": "Charge Green one wall and one turn. Leave the location blank, and find a response.",
+    "phonemes": "ʧˈɑːɹʤ ɡɹˈiːn wˈʌn wˈɔːl ænd wˈʌn tˈɜːn. lˈiːv ðə loʊkˈeɪʃən blˈæŋk, ænd fˈaɪnd ə ɹᵻspˈɑːns.",
+    "path": "voices/634b5d894cd776a9.wav",
+    "dt": 5.28
+  },
+  {
+    "text": "If fifty placements satisfy the proof, only ten need more work.",
+    "phonemes": "ɪf fˈɪfti plˈeɪsmənts sˈæɾɪsfˌaɪ ðə pɹˈuːf, ˈoʊnli tˈɛn nˈiːd mˈɔːɹ wˈɜːk.",
+    "path": "voices/728c05141262ddc4.wav",
+    "dt": 3.855
+  }
+]

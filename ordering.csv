@@ -1,0 +1,189 @@
+ply,first_wall_history,why_direct
+1,c6h,cannot advance
+3,c1 d6 c5h,cannot advance
+3,c1 d6 d5h,cannot advance
+3,d2 d6 c5h,cannot advance
+5,c1 d6 b1 d5 c4h,cannot advance
+5,c1 d6 b1 d5 d4h,cannot advance
+5,c1 d6 c2 d5 c4h,cannot advance
+5,c1 d6 c2 d5 d4h,cannot advance
+5,c1 d6 d1 d5 c4h,cannot advance
+5,d2 d6 d3 d5 a1h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a1v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a2h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a2v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a3h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a3v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a4h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a4v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a5h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a5v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a6h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 a6v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b1h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b1v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b2h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b2v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b3h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b3v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b4h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b4v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b5h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b5v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b6h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 b6v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c1h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c1v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c2h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c2v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c3v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c4h,cannot advance
+5,d2 d6 d3 d5 c4v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c5h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c5v,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c6h,after d4 d5 no matching later history
+5,d2 d6 d3 d5 c6v,after d4 d5 no matching later history
+7,c1 d6 b1 d5 a1 d4 c3h,cannot advance
+7,c1 d6 b1 d5 a1 d4 d3h,cannot advance
+7,c1 d6 b1 d5 b2 d4 c3h,cannot advance
+7,c1 d6 b1 d5 b2 d4 d3h,cannot advance
+7,c1 d6 b1 d5 c1 d4 c3h,cannot advance
+7,c1 d6 b1 d5 c1 d4 d3h,cannot advance
+7,c1 d6 c2 d5 c3 d4 a1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a2v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a3h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a3v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 a6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b2v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b3h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b3v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 b6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c3h,cannot advance
+7,c1 d6 c2 d5 c3 d4 c4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 c6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d2v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 c3 d4 d3h,cannot advance
+7,c1 d6 c2 d5 c3 d4 d3v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 c3 d4 d4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 d6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e2v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e3h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e3v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 e6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f1h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f1v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f2h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f2v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f3h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f3v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f4h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f4v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f5h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f5v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f6h,after d3 e3 no matching later history
+7,c1 d6 c2 d5 c3 d4 f6v,after d3 e3 no matching later history
+7,c1 d6 c2 d5 d2 d4 a1h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a1v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a2h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a2v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a3h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a3v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a4h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a4v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a5h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a5v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a6h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 a6v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b1h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b1v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b2h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b2v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b3h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b3v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b4h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b4v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b5h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b5v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b6h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 b6v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c1h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c1v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c2v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c3h,cannot advance
+7,c1 d6 c2 d5 d2 d4 c3v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c4h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c4v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c5h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c5v,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c6h,after d3 d4 no matching later history
+7,c1 d6 c2 d5 d2 d4 c6v,after d3 d4 no matching later history
+7,d2 d6 d3 d5 d4 d3 c2h,cannot advance
+9,c1 d6 b1 d5 a1 d4 a2 d3 c2h,cannot advance
+9,c1 d6 b1 d5 a1 d4 a2 d3 d2h,cannot advance
+9,c1 d6 b1 d5 a1 d4 b1 d3 c2h,cannot advance
+9,c1 d6 b1 d5 a1 d4 b1 d3 d2h,cannot advance
+9,c1 d6 b1 d5 b2 d4 b3 d3 c2h,cannot advance
+9,c1 d6 b1 d5 b2 d4 b3 d3 d2h,cannot advance
+9,c1 d6 b1 d5 b2 d4 c2 d3 c1h,after d2 e2 no matching later history
+9,c1 d6 b1 d5 b2 d4 c2 d3 c2h,cannot advance
+9,c1 d6 b1 d5 b2 d4 c2 d3 d1h,after d2 e2 no matching later history
+9,c1 d6 b1 d5 b2 d4 c2 d3 d2h,cannot advance
+9,d2 d6 d3 d5 d4 d3 c4 d2 c1h,cannot advance
+9,d2 d6 d3 d5 d4 d3 c4 d2 d1h,cannot advance
+9,c1 d6 c2 d5 c3 d4 c4 d3 c2h,cannot advance
+9,c1 d6 c2 d5 c3 d4 c4 d3 d2h,cannot advance
+9,c1 d6 b1 d5 c1 d4 d1 d3 c2h,cannot advance
+9,c1 d6 c2 d5 c3 d4 d3 d2 c1h,cannot advance
+9,d2 d6 d3 d5 d4 d3 d5 d2 c1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 a1 d2 c1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 a1 d2 d1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 a3 d2 c1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 a3 d2 d1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 b2 d2 c1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 a2 d3 b2 d2 d1h,cannot advance
+11,c1 d6 b1 d5 b2 d4 b3 d3 b4 d2 c1h,cannot advance
+11,c1 d6 b1 d5 b2 d4 b3 d3 b4 d2 d1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 b1 d3 c1 d2 c1h,cannot advance
+11,c1 d6 b1 d5 a1 d4 b1 d3 c1 d2 d1h,cannot advance
+11,c1 d6 b1 d5 b2 d4 b3 d3 c3 d2 c1h,cannot advance
+11,c1 d6 b1 d5 b2 d4 b3 d3 c3 d2 d1h,cannot advance
+11,c1 d6 c2 d5 c3 d4 c4 d3 c5 d2 c1h,cannot advance
+11,c1 d6 c2 d5 c3 d4 c4 d3 c5 d2 d1h,cannot advance
+11,c1 d6 c2 d5 c3 d4 c4 d3 d4 d2 c1h,cannot advance

@@ -1,0 +1,3 @@
+20 games, 180560 reachable positions, 156 certificates, 1092 invalid headers rejected by 1 checker builds.
+ACCEPT_RESTRICTED 9x9 P1 uses at most 3 walls. P2 may spend at most 0 more walls than P1 has already spent. P1 wins by ply 33.
+Rules 933, P2 pawn replies 1956, P2 wall replies 57917, pawn races 57714, race tests 830469, explicit goals 392.

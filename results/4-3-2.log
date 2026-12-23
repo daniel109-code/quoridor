@@ -1,0 +1,5 @@
+layer  4 layouts       53 stocks  1 bytes        2020 rounds          133 elapsed 0.000s
+layer  3 layouts       60 stocks  2 bytes        9600 rounds          436 elapsed 0.005s
+layer  2 layouts       30 stocks  3 bytes        9984 rounds          377 elapsed 0.005s
+layer  1 layouts        8 stocks  2 bytes        2048 rounds           61 elapsed 0.005s
+layer  0 layouts        1 stocks  1 bytes         128 rounds            4 elapsed 0.005s

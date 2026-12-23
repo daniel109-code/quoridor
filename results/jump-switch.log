@@ -1,0 +1,23 @@
+recipes/center-switch replay 670 games
+POSITIONS 658/670 solved in 8669524 nodes, 600 searched, 70 reused confirmed 658 claims 651153 SHA256 c0ef8c3ef4b0b4342601d5acafeb5f4835dbc4a0a34e3ddeb28bb4caaba429e3
+Matched the original proof digest and all query results.
+recipes/center-two replay 2 games
+POSITIONS 2/2 solved in 5647433 nodes, 2 searched, 0 reused confirmed 2 claims 197250 SHA256 08d7094473551c6697a67b7541079f93b977bd42cd058195fb91015f62ccefbf
+Matched the original proof digest and all query results.
+recipes/jump-entries replay 126 games
+POSITIONS 125/126 solved in 6113423 nodes, 26 searched, 100 reused confirmed 125 claims 345512 SHA256 98ea4d518e8c8974d52c470d969445bac1913c42ed04ecead4ec94f058c87dd7
+Matched the original proof digest and all query results.
+recipes/jump-last replay 1 games
+POSITIONS 1/1 solved in 11855273 nodes, 1 searched, 0 reused confirmed 1 claims 297718 SHA256 9eb723e0d15ffb1ca62c8d033fa8d8b74a9512c6fb5d7db63bb91036852b1cd7
+Matched the original proof digest and all query results.
+certificates/7-7-5-draw.jump-e5h-1.live.qb 1 151504 checked. SHA256 add4625f05795cacf3e8166c91dcd7b973fa23e447375aaa26b5509e999d5dfc
+certificates/7-7-5-draw.jump-e5h-2.live.qb 2 205227 checked. SHA256 828301d1a6b174beac17fc0abf28c2b28a5f28dcca5171cffac3fd1a120231f3
+Draw after d2 d6 d3 d5 c3v e5h f2h d4 d5 c5h e5 e4v e4 repeat d5 e3 d4 e4
+After d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v P2 wins by ply 60 against 59 of 59 moves.
+After d2 d6 d3 d5 c3v c5h f2h c5 P2 wins by ply 60 against 64 of 64 moves.
+After d2 d6 d3 d5 c3v c5h f2h d4 P2 wins by ply 60 against 64 of 64 moves.
+After d2 d6 d3 d5 c3v e5h f2h c5 P2 wins by ply 60 against 64 of 64 moves.
+After d2 d6 d3 d5 c3v e5h f2h d4 P2 wins by ply 60 against 63 of 64 moves.
+1491633 finite proof records and both unbounded defenses checked.
+ACCEPT c5 wins after either wall. With c5h, d4 also wins.
+ACCEPT after e5h f2h d4, the game is drawn. Only the jump to d5 holds.

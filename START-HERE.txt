@@ -1,0 +1,82 @@
+The race to solve Quoridor
+Research record, 22 December 2026
+
+Start with Quoridor-explained.pdf or Quoridor-explained.html. Both versions
+contain the same illustrated report. The HTML works offline. Page 2 is the
+contents page and each footer links back to it. Open overview.html in a
+browser to explore results for individual boards.
+
+What is established
+-------------------
+The two full-table methods agree on 187 entries and 3,757 first moves.
+All six blanks in Grant Slatton's table favor the first player. The two
+3 by 9 results were known elsewhere. All told, outcomes.csv covers 226
+settled starting positions with equal supplies, including 217 timed wins.
+The unrestricted 7 by 7 and 9 by 9 games with 5 through 10 walls per player
+are unresolved here. See page 30 for time limits proved for each side.
+
+Reading the record
+------------------
+* outcomes.csv, openings.csv and slatton.txt relate the results to the article.
+* bounds.csv lists checked deadlines from the initial position. Each receipt
+  names a log under results/. A denial by a given turn is a proved defense up
+  to that turn. It says nothing conclusive about the eventual outcome.
+* supplies.csv and rectangles.csv cover unequal wall supplies. These overlap
+  the equal-supply results. Do not add the two totals.
+* writeup/direct-coverage.csv lists moves and receipts for three specific
+  questions. See writeup/direct-coverage.log for counts. The copy named
+  seven-progress.csv in this repository is the same updated snapshot.
+* draft/ contains planning records. The estimate covering 72 out of 75
+  initial moves was never validated as a combined strategy. See page 24.
+* The .moves files give example games or lists of moves. The .lines and
+  .manifest files include research inputs and proposals. They are not proofs.
+* METHODS.md describes the proof rules. OPTIMIZATION.md compares tests.
+  RESEARCH.md and the other technical notes document different stages of
+  the project. Earlier progress numbers there can be superseded. Consult
+  the report, bounds.csv and writeup/direct-coverage.csv for the final state.
+* The source and test files are research code. The scripts do not need to
+  be run to read the report or examine the tables. The report's layout and
+  diagram sources are under writeup/.
+
+Check the 7 by 7 result for FOUR walls per player
+------------------------------------------------
+On 64-bit Linux, use a C++20 compiler and the zstd command. Run from the
+repository root. The two files are self-contained proofs. No search, saved
+move suggestions, network or custom CPU instructions are required.
+
+g++ -std=c++20 -O3 verify.cpp -o check
+zstd -qdc proofs/7-7-4-40.live.qb.zst | ./check
+zstd -qdc proofs/7-7-4-42.live.qb.zst | ./check
+
+The first verdict is NO_WIN_WITHIN_BOUND for P2 with 485,237 records.
+The second is WIN for P2 with 2,565,879 records. P2 plays only on even turns,
+so together these give an exact length of 42 turns against perfect defense.
+Compare results/verify-7-7-4-40.live.log and results/verify-7-7-4-42.live.log.
+The .live files are reduced proofs. Earlier runs of the same question can
+have much larger record counts.
+
+Check a small game from the 33 complete proof pairs
+--------------------------------------------------
+g++ -std=c++20 -O3 checkplan.cpp -o plancheck
+zstd -qdc certificates/plan-5-5-10-lower.qpc.zst | ./plancheck
+zstd -qdc certificates/plan-5-5-10-upper.qpc.zst | ./plancheck
+
+See POLICY.md, policies.csv and results/policies.log. Every stock from zero to
+ten per player is represented on 3 by 3, 4 by 4 and 5 by 5 with equal supplies.
+
+Scope and file integrity
+------------------------
+This is a selected research archive. It includes the 68 proof files described
+above, checker receipts, data tables, original code and methods. Many large
+proof streams were checked while being produced. They are not in this repository.
+Several historical instructions and links assume access to intermediate
+tables, move hints, complete recipe collections or scratch files that are
+omitted. Selected recipe folders document individual examples. An ACCEPT_BRANCH
+verdict refers only to the position after the stated moves. An incomplete
+coverage file can establish its named replies but cannot settle the full game.
+Benchmark logs record experiments, including failed ones.
+
+SHA256SUMS inventories the actual repository files at publication except the manifest itself.
+On Linux, run sha256sum -c SHA256SUMS in the extracted folder to check them.
+By contrast, raw hashes in the research logs and policies.csv refer to the
+uncompressed proof streams. A checksum establishes file integrity only.

@@ -1,0 +1,33 @@
+Cell and wall connectivity counts agree. Reproduced all transfer tables.
+3×3 empty grid, all 66 states reached in at most 10 moves.
+3×3 ten each, 21 layouts legal at home. 5,110 path-valid, 118 impossible, 4,992 reachable states.
+4×4 empty grid, all 272 states reached in at most 13 moves.
+4×4 ten each, 1,784 layouts legal at home. 2,830,000 path-valid, 21,916 impossible, 2,808,084 reachable states.
+5×5 empty grid, all 770 states reached in at most 15 moves.
+5×5 ten each, 967,122 layouts legal at home. 7,112,135,532 path-valid, 24,019,352 impossible, 7,088,116,180 reachable states.
+6×6 empty grid, all 1,752 states reached in at most 18 moves.
+6×6 ten each, 2,401,354,429 layouts legal at home. 45,352,818,127,764 path-valid, 10,464,542,848 impossible, 45,342,353,584,916 reachable states.
+7×7 empty grid, all 3,458 states reached in at most 21 moves.
+7×7 ten each, 34,693,843,084,783 layouts legal at home. 676,230,153,268,473,998 path-valid, 778,275,407,984 impossible, 676,229,374,993,066,014 reachable states.
+8×8 empty grid, all 6,176 states reached in at most 24 moves.
+9×9 empty grid, all 10,242 states reached in at most 27 moves.
+3×3 individual enumeration through 20 walls matched.
+4×4 individual enumeration through 20 walls matched.
+5×5 individual enumeration through 20 walls matched.
+6×6 individual enumeration through 5 walls matched.
+7×7 individual enumeration through 4 walls matched.
+Checked 4,775,430 layouts by flood fill and pawn moves.
+Forward graph 3×3 stock 0 matched 66 nonterminal positions.
+Forward graph 3×3 stock 1 matched 2,078 nonterminal positions.
+Forward graph 3×3 stock 2 matched 4,500 nonterminal positions.
+Forward graph 3×3 stock 3 matched 4,988 nonterminal positions.
+Forward graph 3×3 stock 4 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 5 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 6 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 7 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 8 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 9 matched 4,992 nonterminal positions.
+Forward graph 3×3 stock 10 matched 4,992 nonterminal positions.
+Forward graph 4×4 stock 1 matched 44,440 nonterminal positions.
+Forward graph 4×4 stock 2 matched 541,260 nonterminal positions.
+Forward graph 5×5 stock 1 matched 399,914 nonterminal positions.

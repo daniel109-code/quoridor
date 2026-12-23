@@ -1,0 +1,26 @@
+[
+  {
+    "text": "You're Orange. You're racing to the bottom of this board.",
+    "phonemes": "jʊɹ ˈɔɹɪnʤ. jʊɹ ɹˈeɪsɪŋ tə ðə bˈɑːɾəm ʌv ðɪs bˈɔːɹd.",
+    "path": "voices/709bb23fc0ae093c.wav",
+    "dt": 2.91
+  },
+  {
+    "text": "Do you step forward? Or spend your turn building a wall behind you?",
+    "phonemes": "dˈuː juː stˈɛp fˈɔːɹwəɹd? ɔːɹ spˈɛnd jʊɹ tˈɜːn bˈɪldɪŋ ə wˈɔːl bᵻhˈaɪnd juː?",
+    "path": "voices/c259129103ae5181.wav",
+    "dt": 3.605
+  },
+  {
+    "text": "One move wins. The other gives away the win.",
+    "phonemes": "wˈʌn mˈuːv wˈɪnz. ðɪ ˈʌðəɹ ɡˈɪvz əwˈeɪ ðə wˈɪn.",
+    "path": "voices/8c328acb21d0f1be.wav",
+    "dt": 2.705
+  },
+  {
+    "text": "Hold that thought.",
+    "phonemes": "hˈoʊld ðæt θˈɔːt.",
+    "path": "voices/29743b009aeca6d2.wav",
+    "dt": 1.02
+  }
+]

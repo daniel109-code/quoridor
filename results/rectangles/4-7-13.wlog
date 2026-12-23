@@ -1,0 +1,14 @@
+layer 13 layouts    261594 bytes      3274386 rounds       317672 elapsed 7.443s
+layer 12 layouts    704961 bytes     16230214 rounds      1155253 elapsed 22.065s
+layer 11 layouts   1319688 bytes     58309318 rounds      2972536 elapsed 70.621s
+layer 10 layouts   1772009 bytes    148147043 rounds      5474122 elapsed 201.951s
+layer  9 layouts   1743076 bytes    254428350 rounds      7098116 elapsed 337.001s
+layer  8 layouts   1272307 bytes    288976875 rounds      6302521 elapsed 500.627s
+layer  7 layouts    693382 bytes    218616652 rounds      3770892 elapsed 618.940s
+layer  6 layouts    282141 bytes    112214277 rounds      1528250 elapsed 669.202s
+layer  5 layouts     85168 bytes     39664322 rounds       428533 elapsed 688.701s
+layer  4 layouts     18813 bytes      9693718 rounds        85185 elapsed 695.007s
+layer  3 layouts      2972 bytes      1624968 rounds        12162 elapsed 696.138s
+layer  2 layouts       326 bytes       184256 rounds         1260 elapsed 696.230s
+layer  1 layouts        24 bytes        13824 rounds           96 elapsed 696.231s
+layer  0 layouts         1 bytes          576 rounds            5 elapsed 696.231s

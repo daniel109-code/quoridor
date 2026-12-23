@@ -1,0 +1,252 @@
+Restriction on P1. Only pawn moves through ply 8
+Before the first wall 30 P1 positions up to reflection and 106 pawn decisions
+Histories with only pawn moves 1217 P2 wins by ply 12 {8: 1, 10: 128, 12: 1088}
+Histories ending at the first wall 31608 grouped by ply {9: 8856, 11: 22752}
+Distinct positions at the first wall 1080 immediate P2 wins 665 other cases 415
+first-01-00-a1.qb.zst checked 69544 claims, additional cases 2
+first-01-01-a3.qb.zst checked 143610 claims, additional cases 2
+first-01-02-b2.qb.zst checked 125558 claims, additional cases 2
+first-01-03-c1.qb.zst checked 41525 claims, additional cases 2
+first-01-04-b4.qb.zst checked 109613 claims, additional cases 1
+first-01-05-c3.qb.zst checked 433544 claims, additional cases 2
+first-01-12-d1.qb.zst checked 148329 claims, additional cases 36
+first-01-14-d3.qb.zst checked 198061 claims, additional cases 1
+first-02-00-b4.qb.zst checked 577476 claims, additional cases 1
+first-02-01-c5.qb.zst checked 838686 claims, additional cases 2
+first-02-02-d4.qb.zst checked 1229750 claims, additional cases 1
+first-03-00-a2.qb.zst checked 3160286 claims, additional cases 3
+first-03-01-b1.qb.zst checked 2052345 claims, additional cases 3
+first-03-02-b3.qb.zst checked 430325 claims, additional cases 1
+first-03-03-c2.qb.zst checked 3357308 claims, additional cases 3
+first-04-00-a2.qb.zst checked 1466886 claims, additional cases 1
+first-04-01-b1.qb.zst checked 1305308 claims, additional cases 1
+first-05-00-c4.qb.zst checked 3479763 claims, additional cases 2
+first-05-01-d5.qb.zst checked 766025 claims, additional cases 1
+first-06-00-b3.qb.zst checked 4155746 claims, additional cases 1
+first-07-00-b3.qb.zst checked 2001162 claims, additional cases 1
+7-7-5-54.c3-c4-d3.part.qb.zst checked 28113923 claims, additional cases 4
+7-7-5-60.b3-final.live.qb.zst checked 4872074 claims, additional cases 1
+7-7-5-60.c4-final.live.qb.zst checked 4756238 claims, additional cases 1
+7-7-5-60.c2-final.live.qb.zst checked 1419664 claims, additional cases 1
+Wall-order reduction 339 extra positions, 23697 immediate wins and 658 exchanges
+Ply 9 covered 540 of 540 open 0
+Ply 11 covered 540 of 540 open 0
+Complete. P2 wins by ply 60 if P1 uses only pawn moves through ply 8
+7-7-5-60.back 14962510 claims, P2 plays d4
+7-7-5-60.turn 29443471 claims, P2 plays d3
+7-7-5-60.over-c1h 962343 claims, P2 plays f3
+7-7-5-60.over-d1h 965948 claims, P2 plays c3
+centerChildren-000.qb.zst 588216 claims, 44 cases
+centerChildren-001.qb.zst 512892 claims, 50 cases
+centerChildren-002.qb.zst 252899 claims, 39 cases
+centerChildrenMore-000.qb.zst 2129650 claims, 2 cases
+centerChildrenMore-001.qb.zst 51711 claims, 1 cases
+centerChildrenMore-002.qb.zst 287776 claims, 2 cases
+centerChildrenMore-003.qb.zst 356806 claims, 1 cases
+centerD-000.qb.zst 1173284 claims, 3 cases
+centerD-001.qb.zst 1383475 claims, 2 cases
+centerD-002.qb.zst 561711 claims, 1 cases
+centerD-003.qb.zst 86121 claims, 1 cases
+extraD-000.qb.zst 29097 claims, 46 cases
+extraD-001.qb.zst 204216 claims, 46 cases
+extraD-002.qb.zst 271626 claims, 45 cases
+extraD-003.qb.zst 261395 claims, 48 cases
+extraD-004.qb.zst 43197 claims, 12 cases
+extraDend-000.qb.zst 1153034 claims, 3 cases
+extraDfast-000.qb.zst 696177 claims, 1 cases
+extraDg3-000.qb.zst 245197 claims, 1 cases
+extraDmore-000.qb.zst 691537 claims, 2 cases
+extraDmore-001.qb.zst 1702184 claims, 3 cases
+extraDmore-002.qb.zst 440683 claims, 1 cases
+first7-000.qb.zst 1126795 claims, 31 cases
+first7-001.qb.zst 1240157 claims, 28 cases
+first7-002.qb.zst 2581295 claims, 28 cases
+first7-003.qb.zst 2533849 claims, 24 cases
+first7-004.qb.zst 1835506 claims, 30 cases
+first7-005.qb.zst 1612361 claims, 27 cases
+first7-006.qb.zst 3395069 claims, 19 cases
+first7-007.qb.zst 2904467 claims, 20 cases
+first7-008.qb.zst 2322327 claims, 17 cases
+first7-009.qb.zst 2822588 claims, 26 cases
+secondA-000.qb.zst 638037 claims, 103 cases
+secondA-001.qb.zst 176269 claims, 96 cases
+secondAextra-000.qb.zst 284647 claims, 1 cases
+secondAmore-000.qb.zst 1626185 claims, 10 cases
+secondAmore-001.qb.zst 1077005 claims, 9 cases
+secondB-000.qb.zst 282276 claims, 80 cases
+secondB-001.qb.zst 776560 claims, 71 cases
+secondB-002.qb.zst 537049 claims, 69 cases
+secondB-003.qb.zst 794259 claims, 79 cases
+secondB-004.qb.zst 221770 claims, 70 cases
+secondBCfinal-000.qb.zst 4205867 claims, 3 cases
+secondBCfinal-001.qb.zst 2598465 claims, 2 cases
+secondBCfinal-002.qb.zst 2305698 claims, 3 cases
+secondBCfinal-003.qb.zst 770488 claims, 2 cases
+secondBmore-000.qb.zst 1654576 claims, 10 cases
+secondBmore-001.qb.zst 2017105 claims, 7 cases
+secondBmore-002.qb.zst 969535 claims, 6 cases
+secondBmore-003.qb.zst 1105574 claims, 7 cases
+secondBmore-004.qb.zst 55875 claims, 1 cases
+secondC2-000.qb.zst 755274 claims, 78 cases
+secondC2-001.qb.zst 255688 claims, 77 cases
+secondC2-002.qb.zst 460193 claims, 67 cases
+secondC2-003.qb.zst 463682 claims, 75 cases
+secondC2-004.qb.zst 92193 claims, 60 cases
+secondCmore-000.qb.zst 1561628 claims, 9 cases
+secondCmore-001.qb.zst 1401512 claims, 7 cases
+secondD-000.qb.zst 629870 claims, 69 cases
+secondD-001.qb.zst 690315 claims, 73 cases
+secondD-002.qb.zst 677145 claims, 72 cases
+secondD-003.qb.zst 1003026 claims, 64 cases
+secondD-004.qb.zst 855874 claims, 65 cases
+secondD-005.qb.zst 958357 claims, 74 cases
+secondD-006.qb.zst 1042165 claims, 67 cases
+secondD-007.qb.zst 285194 claims, 75 cases
+secondD-008.qb.zst 788492 claims, 61 cases
+secondD-009.qb.zst 823180 claims, 62 cases
+secondD-010.qb.zst 228288 claims, 30 cases
+secondDf-000.qb.zst 3013147 claims, 3 cases
+secondDf-001.qb.zst 2288482 claims, 3 cases
+secondDf-002.qb.zst 1883035 claims, 2 cases
+secondDf-003.qb.zst 4591471 claims, 2 cases
+secondDf-004.qb.zst 2514637 claims, 3 cases
+secondDf-005.qb.zst 49747 claims, 2 cases
+secondDf-006.qb.zst 2932199 claims, 3 cases
+secondDlast-000.qb.zst 749879 claims, 3 cases
+secondDlast-001.qb.zst 736084 claims, 3 cases
+secondDlast-002.qb.zst 925244 claims, 3 cases
+secondDlast-003.qb.zst 406818 claims, 2 cases
+secondDmore-000.qb.zst 2179461 claims, 10 cases
+secondDmore-001.qb.zst 1629257 claims, 7 cases
+secondDmore-002.qb.zst 1024058 claims, 5 cases
+secondDmore-003.qb.zst 1507193 claims, 6 cases
+secondDmore-004.qb.zst 1465839 claims, 6 cases
+secondDmore-005.qb.zst 334004 claims, 3 cases
+secondDmore-006.qb.zst 1579254 claims, 8 cases
+secondDmore-007.qb.zst 2215790 claims, 9 cases
+secondDmore-008.qb.zst 1457318 claims, 8 cases
+secondDmore-009.qb.zst 1082887 claims, 7 cases
+third7-000.qb.zst 220741 claims, 49 cases
+third7-001.qb.zst 193041 claims, 49 cases
+third7-002.qb.zst 120778 claims, 46 cases
+third7-003.qb.zst 225652 claims, 32 cases
+third7deep-000.qb.zst 2189857 claims, 1 cases
+third7deep-001.qb.zst 2193976 claims, 1 cases
+third7more-000.qb.zst 531235 claims, 2 cases
+third7more-001.qb.zst 2123013 claims, 2 cases
+third7more-002.qb.zst 2748282 claims, 2 cases
+third7more-003.qb.zst 151261 claims, 1 cases
+third7more-004.qb.zst 174990 claims, 1 cases
+third7more-005.qb.zst 372997 claims, 1 cases
+First walls on turn seven covered 360 of 360
+Distinct positions 7097 expanded replies 7862 classes {'direct': 2614, 'earlier': 3393, 'all': 110, 'P2': 37, 'goal': 943}
+Selected moves {(7, 'd3'): 91, (7, 'e4'): 5, (7, 'c4'): 4, (9, 'b3'): 2, (9, 'e3'): 2, (9, 'c3'): 1, (9, 'd2'): 1, (7, 'e3'): 2, (9, 'f3'): 1, (7, 'd2'): 1}
+Open leaves 0 {}
+Reused 147 P2 choices and 35 third pawn moves from three turns
+recipes/two-side-01 replay 180 games
+POSITIONS 30/180 solved in 86564290 nodes, 180 searched, 0 reused confirmed 30 claims 23431434 SHA256 d4cbfff43f1a5426c201d896e2ef57431c826c97518debf907261dcc7627deff
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-01 23431434 claims 30 positions
+recipes/two-side-02 replay 1475 games
+POSITIONS 1197/1475 solved in 23804169 nodes, 1413 searched, 62 reused confirmed 1197 claims 6280079 SHA256 4f99d0b33abd4e52184cf3bcfcdc6518e32c40d5b22b4ef5368339c4c0883c68
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-02 6280079 claims 1197 positions
+recipes/two-side-03 replay 3503 games
+POSITIONS 2861/3503 solved in 55589314 nodes, 3487 searched, 16 reused confirmed 2861 claims 18437311 SHA256 bfba1c2f65161a8c63c2fe89f6f5e0908db3d3b2421bd2519c48e819d3269b83
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-03 18437311 claims 2861 positions
+recipes/two-side-04 replay 907 games
+POSITIONS 744/907 solved in 193754317 nodes, 890 searched, 17 reused confirmed 744 claims 45254244 SHA256 388e5e996e2ab4ed3e557b6328af6b0ef16c8823e062bc620dc6212ec7dfa7f5
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-04 45254244 claims 744 positions
+recipes/two-side-05 replay 168 games
+POSITIONS 114/168 solved in 276675595 nodes, 167 searched, 1 reused confirmed 114 claims 52191162 SHA256 61fdb91b5fa348ed53d2bc8fecb20d6e1b1e8ea011f672bbae0c57ea950ca11c
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-05 52191162 claims 114 positions
+recipes/two-side-06 replay 1800 games
+POSITIONS 1671/1800 solved in 35792889 nodes, 1666 searched, 134 reused confirmed 1671 claims 6791375 SHA256 4afb9e0ec89d4999165eff3ccdb86a396fd611adcd6b76ece00ebe882d186ab1
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-06 6791375 claims 1671 positions
+recipes/two-side-07 replay 111 games
+POSITIONS 92/111 solved in 100205292 nodes, 111 searched, 0 reused confirmed 92 claims 14487046 SHA256 8f64a0770d06f218dc96415c03fb43cd9f7f3fbd243ad2c3f1ffb93eec4d49b2
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-07 14487046 claims 92 positions
+recipes/two-side-08 replay 1114 games
+POSITIONS 1083/1114 solved in 26864400 nodes, 827 searched, 287 reused confirmed 1083 claims 4198851 SHA256 90b6cc799269aafbc6a8c8596b17bfd6d095c03c5f763226d498393190bc4a53
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-08 4198851 claims 1083 positions
+recipes/two-side-09 replay 45 games
+POSITIONS 20/45 solved in 133055886 nodes, 45 searched, 0 reused confirmed 20 claims 18220802 SHA256 12fb29ffaa88b379bd7fa1d0060dc8ca4d1314242119200619be21d092ba4356
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-09 18220802 claims 20 positions
+recipes/second-close replay 846 games
+POSITIONS 810/846 solved in 53302260 nodes, 705 searched, 141 reused confirmed 810 claims 8392394 SHA256 7732e0a26000afc18cd26121de8a76c98e85b27282914cf6a7d008e6c551a54f
+Matched the original proof digest and all query results.
+Recipe recipes/second-close 8392394 claims 810 positions
+recipes/second-more replay 36 games
+POSITIONS 21/36 solved in 114001497 nodes, 36 searched, 0 reused confirmed 21 claims 17872619 SHA256 d0acb0252904e1347d73eacddd6023f70b1994b8f0b261d0b59a23631c4e52bd
+Matched the original proof digest and all query results.
+Recipe recipes/second-more 17872619 claims 21 positions
+recipes/c1-close replay 7 games
+POSITIONS 6/7 solved in 41041677 nodes, 7 searched, 0 reused confirmed 6 claims 5355615 SHA256 0dc00434183f8f28edbb5872f4ae304221acbb64149e06f3690242ac18003976
+Matched the original proof digest and all query results.
+Recipe recipes/c1-close 5355615 claims 6 positions
+recipes/alternative-c1 replay 373 games
+POSITIONS 351/373 solved in 31017055 nodes, 362 searched, 11 reused confirmed 351 claims 6616433 SHA256 4ff0761d53cb84bc1dcbc3cccd6c95a726edeeb1f4b6d82ce7c720735ffcaf89
+Matched the original proof digest and all query results.
+Recipe recipes/alternative-c1 6616433 claims 351 positions
+recipes/side-answers replay 452 games
+POSITIONS 428/452 solved in 25897660 nodes, 353 searched, 99 reused confirmed 428 claims 3332011 SHA256 47ec6aef51ec1db7a27cb1c6e7be2a8afe4244756bdca13bbecf3b67eb4aa65e
+Matched the original proof digest and all query results.
+Recipe recipes/side-answers 3332011 claims 428 positions
+recipes/side-redirect replay 515 games
+POSITIONS 472/515 solved in 47424639 nodes, 496 searched, 19 reused confirmed 472 claims 7822296 SHA256 12b7b483effe624a0449ebef40c80904f208621296e9dde2fb406be921518f02
+Matched the original proof digest and all query results.
+Recipe recipes/side-redirect 7822296 claims 472 positions
+recipes/c1-direct replay 501 games
+POSITIONS 223/501 solved in 252665279 nodes, 493 searched, 8 reused confirmed 223 claims 67410162 SHA256 d2d081cc9f100e3217abe7f41f1f50fb187fd8cb4dbf582dea377d94f6ab8c7e
+Matched the original proof digest and all query results.
+Recipe recipes/c1-direct 67410162 claims 223 positions
+recipes/c1-extra replay 256 games
+POSITIONS 192/256 solved in 60716353 nodes, 256 searched, 0 reused confirmed 192 claims 13284820 SHA256 026f81bbc1c816f2d1550bbcf43d71e87b1204c1c1f96b42f4200b7da96108f5
+Matched the original proof digest and all query results.
+Recipe recipes/c1-extra 13284820 claims 192 positions
+recipes/two-side-10 replay 34 games
+POSITIONS 26/34 solved in 75380147 nodes, 33 searched, 1 reused confirmed 26 claims 10498583 SHA256 79acab1e005cd7af28fe2cf767c6b8e7e5af8179a8cf9552904c1488799d16ff
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-10 10498583 claims 26 positions
+recipes/two-side-11 replay 522 games
+POSITIONS 506/522 solved in 15072074 nodes, 398 searched, 124 reused confirmed 506 claims 1914904 SHA256 7c24ebfc572e1f645ff62bf8a756919f0bb81bbf89d924607d073cbc54ec4763
+Matched the original proof digest and all query results.
+Recipe recipes/two-side-11 1914904 claims 506 positions
+recipes/side-next replay 317 games
+POSITIONS 309/317 solved in 6967334 nodes, 230 searched, 87 reused confirmed 309 claims 1038594 SHA256 1fc9f9bc670896dd57fd6e9d6bd778d2d5c91d2c10258ef69561dfe74726e0c3
+Matched the original proof digest and all query results.
+Recipe recipes/side-next 1038594 claims 309 positions
+recipes/side-pivot replay 1329 games
+POSITIONS 1241/1329 solved in 32045054 nodes, 1117 searched, 212 reused confirmed 1241 claims 2801225 SHA256 d1d864e4913b708e52a5f1cdca45a6717c75890008a175e05b77a40e4ed2372c
+Matched the original proof digest and all query results.
+Recipe recipes/side-pivot 2801225 claims 1241 positions
+recipes/side-hold replay 530 games
+POSITIONS 517/530 solved in 7243414 nodes, 492 searched, 38 reused confirmed 517 claims 870653 SHA256 5b421e5ab6283c9465205e5b70b316d56befc99a58c5181e4a2af5db124fe6ad
+Matched the original proof digest and all query results.
+Recipe recipes/side-hold 870653 claims 517 positions
+recipes/side-switch replay 1328 games
+POSITIONS 1213/1328 solved in 34049909 nodes, 1140 searched, 188 reused confirmed 1213 claims 6603214 SHA256 b00e629a170b46a773312e59c9bc2a0ff156aa1928bfba33f2db46d55ec6fef5
+Matched the original proof digest and all query results.
+Recipe recipes/side-switch 6603214 claims 1213 positions
+recipes/side-tips replay 9 games
+POSITIONS 9/9 solved in 7634848 nodes, 9 searched, 0 reused confirmed 9 claims 208852 SHA256 f84f6677813b5c2b2aa89585bcdccf51d447af26a200b5d98157876698a4a336
+Matched the original proof digest and all query results.
+Recipe recipes/side-tips 208852 claims 9 positions
+recipes/side-return replay 37 games
+POSITIONS 16/37 solved in 55213231 nodes, 36 searched, 1 reused confirmed 16 claims 1829394 SHA256 5dabd1562885ff3da86fe46fd6f8b75588b5174f5b3ff8b0bae8973a6266fd55
+Matched the original proof digest and all query results.
+Recipe recipes/side-return 1829394 claims 16 positions
+Additional files 131 claims 507856586
+Pawns ('b1', 'd5') orders 2 covered 72 of 72 open
+Pawns ('c2', 'd5') orders 4 covered 72 of 72 open
+Pawns ('d1', 'd5') orders 3 covered 72 of 72 open
+Histories covered 648 of 648 distinct positions 10969 expanded replies 14318
+Open leaves 0 {}
+Complete. P2 wins by ply 60 against the specified starts.

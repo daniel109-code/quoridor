@@ -1,0 +1,10 @@
+recipes/c1v-replies replay 72 games
+POSITIONS 70/72 solved in 17014813 nodes, 71 searched, 1 reused confirmed 70 claims 3569232 SHA256 e191e3d5d475d9e3e836d0b189598d93a1b59fc682dc798eee4e436f7d1a4094
+Matched the original proof digest and all query results.
+recipes/c1v-replies-2 replay 2 games
+POSITIONS 2/2 solved in 8038207 nodes, 2 searched, 0 reused confirmed 2 claims 2029337 SHA256 2cc89109f829a66a2169315b1685ffcbeeb2f8d76c98198beefe5e8bbb19c4a2
+Matched the original proof digest and all query results.
+certificates/7-7-5-noloss.c1v-1.live.qb 1 1218987 checked. SHA256 2418366657983b3460ea22e4aa71be9ebf37e00fcb01b813b660d88f7997da44
+certificates/7-7-5-noloss.c1v-2.live.qb.zst 2 14204176 checked
+ACCEPT d2 d6 d3 d5 c1v d4 DRAW. Only d5 holds. All other 72 moves lose to P2 by ply 60.
+All 73 legal moves checked. 21021732 records.

@@ -1,0 +1,7 @@
+7x7, 7 walls each. P1 opens d6h. Bound for P2 through ply 34
+ACCEPT 7x7 stock=7 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=51457676
+P2 replies 70 of 70 {'b6h': 55, 'e6v': 2, 'c6v': 11, 'c5h': 1, 'e5h': 1}
+P1 can use c5h against b6v
+P1 can use c6v against e2h f2h f3h e4h f4h e5h a6h a1v b3v b5v f6v
+P1 can use e5h against c6v
+P1 can use e6v against e7 b6h

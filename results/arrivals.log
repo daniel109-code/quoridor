@@ -1,0 +1,17 @@
+Distinct checked positions after a specified P2 move 1247
+P2 by ply 54, prefix d2 d6 d3 d5. 55 direct first choices, 55 after matching equal boards.
+Every continuation 5504 distinct up to reflection 1570 covered 1539 open 31
+Initial known canonical states 1415 additional 124
+0 P1 walls. 16 legal sequences, 4 direct, 0 by matching or additional checks, 12 uncovered, 5 distinct open positions.
+1 P1 walls. 568 legal sequences, 284 direct, 216 by matching or additional checks, 68 uncovered, 24 distinct open positions.
+2 P1 walls. 4920 legal sequences, 3692 direct, 1224 by matching or additional checks, 4 uncovered, 2 distinct open positions.
+Uncovered first choices a1h a3v b1h b2h b2v c1h c1v c2v c3 c3v d1h d1v d2 d2v d3v e1h e2h e2v e3 f1h f3v
+Additional resolutions by number of P1 walls {1: 2, 2: 1} still open 28
+P2 by ply 60, prefix empty. 42 direct first choices, 42 after matching equal boards.
+Every continuation 5358 distinct up to reflection 1428 covered 1387 open 41
+Initial known canonical states 1137 additional 250
+0 P1 walls. 10 legal sequences, 0 direct, 0 by matching or additional checks, 10 uncovered, 4 distinct open positions.
+1 P1 walls. 428 legal sequences, 126 direct, 174 by matching or additional checks, 128 uncovered, 33 distinct open positions.
+2 P1 walls. 4920 legal sequences, 2874 direct, 2030 by matching or additional checks, 16 uncovered, 4 distinct open positions.
+Uncovered first choices a1h a3v b1h b1v b2h b2v b3v c1 c1h c1v c2h c2v c3h c3v c4h c5v d1h d1v d2 d2h d2v d3h d3v d4h d5v e1 e1h e1v e2h e2v e3v f1h f3v
+Additional resolutions by number of P1 walls {} still open 41

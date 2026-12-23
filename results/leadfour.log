@@ -1,0 +1,8 @@
+ACCEPT_LEAD 6x6 stock=4 target=P1 lead=1 plies=31 NO_WIN_WITHIN_BOUND records=80991
+ACCEPT_LEAD 6x6 stock=4 target=P1 lead=2 plies=31 WIN records=2426966
+ACCEPT_LEAD 7x7 stock=4 target=P2 lead=2 plies=42 NO_WIN_WITHIN_BOUND records=828549
+ACCEPT_LEAD 7x7 stock=4 target=P2 lead=3 plies=42 WIN records=14176659
+ACCEPT_LEAD 8x8 stock=4 target=P1 lead=0 plies=45 NO_WIN_WITHIN_BOUND records=26452
+ACCEPT_LEAD 8x8 stock=4 target=P1 lead=1 plies=45 WIN records=8451508
+ACCEPT_LEAD 9x9 stock=4 target=P2 lead=0 plies=46 NO_WIN_WITHIN_BOUND records=3228
+ACCEPT_LEAD 9x9 stock=4 target=P2 lead=1 plies=46 WIN records=12069640

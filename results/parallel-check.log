@@ -1,0 +1,6 @@
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+PASS 6 13 2491 7743121 bytes 41580 layouts twin 1 total serial 0.25 multithread 0.31 (wall 0.77 1.25) encode 0.09 0.09 (wall 0.56 0.41)
+PASS 6 13 2494 7826228 bytes 40834 layouts twin 1 total serial 0.30 multithread 0.26 (wall 1.41 0.89) encode 0.09 0.14 (wall 0.54 0.45)
+PASS 6 13 3298 28337847 bytes 82391 layouts twin 1 total serial 0.63 multithread 0.54 (wall 2.12 1.78) encode 0.44 0.50 (wall 2.26 1.86)
+PASS 6 13 4116 4556560 bytes 24768 layouts twin 1 total serial 0.39 multithread 0.14 (wall 1.38 0.65) encode 0.06 0.06 (wall 0.28 0.18)

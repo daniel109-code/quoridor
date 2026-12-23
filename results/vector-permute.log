@@ -1,0 +1,10 @@
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+PASS 6 13 301 4095829 bytes 34506 layouts serial 0.017 vector 0.011
+PASS 6 13 490 8622809 bytes 55033 layouts serial 0.032 vector 0.019
+PASS 6 13 1001 2761207 bytes 36607 layouts serial 0.013 vector 0.008
+PASS 6 13 1300 17644017 bytes 80800 layouts serial 0.099 vector 0.033
+PASS 6 13 1361 18087458 bytes 84833 layouts serial 0.107 vector 0.043
+PASS 6 13 1523 17311956 bytes 80800 layouts serial 0.073 vector 0.037
+PASS 6 13 1839 13113609 bytes 77484 layouts serial 0.064 vector 0.099
+PASS 6 13 1903 24578084 bytes 84833 layouts serial 0.082 vector 0.042

@@ -1,0 +1,39 @@
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp -DWIDE_EXACT exact.cpp -o build/widex
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp sweep.cpp -lzstd -o build/sweep
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp threshold.cpp -lzstd -o build/threshold
+python3 test_stockboundary.py --large
+3x3 cap 3 total 0 PASS
+3x3 cap 3 total 1 PASS
+3x3 cap 3 total 2 PASS
+3x3 cap 3 total 3 PASS
+3x3 cap 3 total 4 PASS
+3x3 cap 3 total 5 PASS
+3x3 cap 3 total 6 PASS
+4x3 cap 3 total 0 PASS
+4x3 cap 3 total 1 PASS
+4x3 cap 3 total 2 PASS
+4x3 cap 3 total 3 PASS
+4x3 cap 3 total 4 PASS
+4x3 cap 3 total 5 PASS
+4x3 cap 3 total 6 PASS
+3x4 cap 4 total 0 PASS
+3x4 cap 4 total 1 PASS
+3x4 cap 4 total 2 PASS
+3x4 cap 4 total 3 PASS
+3x4 cap 4 total 4 PASS
+3x4 cap 4 total 5 PASS
+3x4 cap 4 total 6 PASS
+3x4 cap 4 total 7 PASS
+3x4 cap 4 total 8 PASS
+4x4 cap 10 total 12 PASS
+4x4 cap 10 total 15 PASS
+4x4 cap 10 total 20 PASS
+5x3 cap 6 total 6 PASS
+3x5 cap 7 total 9 PASS
+5x4 cap 3 total 4 PASS
+4x5 cap 3 total 5 PASS
+5x4 cap 7 total 8 PASS
+4x5 cap 10 total 12 PASS
+5x5 cap 4 total 6 PASS
+6x6 cap 10 total 3 PASS
+136 sweeps in four storage modes, 34 combinations, 114 starts, 2052 openings, 13 equal projections, 24 restarts, 29 invalid requests rejected. PASS

@@ -1,0 +1,10 @@
+width=9 height=9 walls=3 target=P2
+plies=20 refuted move=e2 nodes=154636 hits=23877 race=16763 walls=44920 skipped=1223539 pass=10490/10490 time=0.711
+plies=22 refuted move=e2 nodes=1066038 hits=231101 race=112517 walls=285692 skipped=6894508 pass=59516/59516 time=1.079
+plies=24 refuted move=e2 nodes=3436262 hits=886601 race=377189 walls=815031 skipped=19613095 pass=169327/169327 time=1.891
+plies=26 refuted move=e2 nodes=7167751 hits=2047354 race=796853 walls=1538108 skipped=37655455 pass=324879/324879 time=3.141
+plies=28 refuted move=e2 nodes=11827202 hits=3566900 race=1363680 walls=2383960 skipped=59602395 pass=513864/513864 time=4.727
+plies=30 refuted move=e2 nodes=17008900 hits=5268317 race=1972375 walls=3270347 skipped=82615708 pass=712015/712015 time=6.432
+plies=32 refuted move=e2 nodes=22416318 hits=7035945 race=2605680 walls=4168188 skipped=106084728 pass=914047/914047 time=8.496
+plies=34 refuted move=e2 nodes=29812957 hits=9113772 race=3731868 walls=5563322 skipped=151902839 pass=1315821/1315821 time=11.033
+plies=36 PROVEN move=- nodes=63638288 hits=17849082 race=10589213 walls=11781648 skipped=349249920 pass=3096908/3097092 time=22.823

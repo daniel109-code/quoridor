@@ -1,0 +1,4 @@
+width=6 height=6 walls=4 target=P1
+plies=25 refuted move=- t=-13 spend=4 nodes=4592666 hits=597446 reuse=1595245 simplified=13478 race=213835 walls=1612703 skipped=12424132 pass=307976/311849 time=14.541
+plies=27 refuted move=- t=-14 spend=4 nodes=7055509 hits=1030387 reuse=2288484 simplified=27931 race=290511 walls=2411937 skipped=18622877 pass=458416/464874 time=20.067
+plies=29 refuted move=- t=-15 spend=4 nodes=11526060 hits=1762510 reuse=3551394 simplified=51126 race=438120 walls=3852126 skipped=30033033 pass=738471/749645 time=30.851

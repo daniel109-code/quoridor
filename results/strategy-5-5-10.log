@@ -1,0 +1,2 @@
+ACCEPT_POLICY 5x5 stock=10 target=P1 turns=13 WIN records=3994735 pawn_replies=3274409 wall_replies=9108187 finishes=2470456 distances=0 max_walls=8 max_lead=6
+ACCEPT_POLICY 5x5 stock=10 target=P1 turns=12 NO_WIN_WITHIN_BOUND records=9440287 pawn_replies=6796941 wall_replies=21586157 finishes=3969735 distances=2246463 max_walls=8 max_lead=6

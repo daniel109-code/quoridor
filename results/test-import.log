@@ -1,0 +1,7 @@
+broad base visit count 180 records 157 new visits per order 1, three orders verified
+broad multiple sources, smaller denial bound and two non-applicable claims checked, 10 malformed or incompatible inputs rejected and invalid game claim caught
+single base visit count 348 records 272 new visits per order 1, three orders verified
+single multiple sources, smaller denial bound and two non-applicable claims checked, 10 malformed or incompatible inputs rejected and invalid game claim caught
+ACCEPT_BRANCH 7x7 stock=5 target=P2 turns_left=24 WIN records=6160770 line=166,138,159,145,27,144,152
+plies=47 PROVEN move=c4v t=24 spend=5 nodes=1 hits=0 reuse=0 simplified=0 race=0 walls=0 skipped=0 pass=0/0 time=84.766
+All checks passed.

@@ -1,0 +1,48 @@
+python3 test_positions.py --engine build/seven/streamwide --check build/verifyboth
+--scatter POSITIONS 24/24 solved in 4037 nodes, 10 searched, 14 reused
+--prime 3 POSITIONS 24/24 solved in 4268 nodes, 9 searched, 15 reused
+--prime 6 POSITIONS 24/24 solved in 4267 nodes, 9 searched, 15 reused
+Target P1 matches 24 of 24 Separate visits 18142 Shared visits 4051
+--scatter POSITIONS 24/24 solved in 6764 nodes, 11 searched, 13 reused
+--prime 3 POSITIONS 24/24 solved in 7092 nodes, 9 searched, 15 reused
+--prime 6 POSITIONS 24/24 solved in 7091 nodes, 9 searched, 15 reused
+Target P2 matches 24 of 24 Separate visits 25726 Shared visits 6777
+PASS 48 individual comparisons, 43868 to 10828 visits. Rejected 30 invalid lists, 2 truncated tapes and 2 incomplete root claims.
+python3 test_keep_hints.py --bin build/seven --verify build/verifyboth
+stream 2-11 recorded 3704 kept 2142 proof bytes 359804 SHA256 909f27c3a7802108de87b0015ffadb239eae85ffe3774b4b8c86d252609162a1
+stream 1-8 recorded 2232 kept 2187 proof bytes 288165 SHA256 b7b0b7569dc36a9fe7164e07956513b1b22f57b7d17e7237e1b70ab0fd2f9c85
+stream 2-7 recorded 2 kept 2 proof bytes 382 SHA256 14d48c41a02181080359429fe92b3525bf1838cd60e1175d3be12677e82f4491
+streamwide 2-11 recorded 3203 kept 1834 proof bytes 323502 SHA256 cc32ac9e0705d3a94ec9ecff0bb3f9b9eb4c0efa87cbf369e01132ab43c721e4
+streamwide 1-8 recorded 2195 kept 2154 proof bytes 325686 SHA256 c7c0dd64e9b82964948879f83c8eef3b8de5efc66789ed4d70db79814ec63328
+streamwide 2-7 recorded 2 kept 2 proof bytes 459 SHA256 fa79bf284bb602908cc2149d6b737f691afaf0a55b5d0581ad4a3bad5440c524
+All six proof streams identical. Empty files handled and existing files preserved.
+python3 test_replay_set.py
+/tmp/tmpc85do7s8/25-1 generate 4 games
+POSITIONS 1/4 solved in 27508 nodes, 4 searched, 0 reused confirmed 1 claims 2901 SHA256 247b4e6875d55f6889fcf087a8bf3f2d3d781e963203ddd27d65c20fa0124162
+Input bytes 8 used 0 compressed 13
+/tmp/tmpc85do7s8/25-1 replay 4 games
+POSITIONS 1/4 solved in 27508 nodes, 4 searched, 0 reused confirmed 1 claims 2901 SHA256 247b4e6875d55f6889fcf087a8bf3f2d3d781e963203ddd27d65c20fa0124162
+Matched the original proof digest and all query results.
+/tmp/tmpc85do7s8/23--1 generate 4 games
+POSITIONS 3/4 solved in 20455 nodes, 4 searched, 0 reused confirmed 3 claims 10579 SHA256 ed1e465f858e67da079e05e662d28c43a0ecc982666f45add8d9f378a35c567a
+Input bytes 8 used 0 compressed 13
+/tmp/tmpc85do7s8/23--1 replay 4 games
+POSITIONS 3/4 solved in 20455 nodes, 4 searched, 0 reused confirmed 3 claims 10579 SHA256 ed1e465f858e67da079e05e662d28c43a0ecc982666f45add8d9f378a35c567a
+Matched the original proof digest and all query results.
+/tmp/tmpc85do7s8/20--1 generate 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 252a2c84e2644b2c87bf1a6ec3290ad389b74cbbfb0633ea10ca3b08efc41e7d
+Input bytes 8 used 0 compressed 13
+/tmp/tmpc85do7s8/20--1 replay 4 games
+POSITIONS 4/4 solved in 368 nodes, 4 searched, 0 reused confirmed 4 claims 280 SHA256 252a2c84e2644b2c87bf1a6ec3290ad389b74cbbfb0633ea10ca3b08efc41e7d
+Matched the original proof digest and all query results.
+/tmp/tmpc85do7s8/22-1 generate 4 games
+POSITIONS 0/4 solved in 1860 nodes, 4 searched, 0 reused confirmed 0 claims 325 SHA256 583462f84b834b4bb2f4066771edda25818b218c911fcab8642341deaf32a4f2
+Input bytes 8 used 0 compressed 13
+/tmp/tmpc85do7s8/22-1 replay 4 games
+POSITIONS 0/4 solved in 1860 nodes, 4 searched, 0 reused confirmed 0 claims 325 SHA256 583462f84b834b4bb2f4066771edda25818b218c911fcab8642341deaf32a4f2
+Matched the original proof digest and all query results.
+Replayed four matching searches. Rejected twenty altered result sets.
+python3 replay_set.py recipes/consulted-48
+recipes/consulted-48 replay 48 games
+POSITIONS 46/48 solved in 2415371 nodes, 11 searched, 37 reused confirmed 46 claims 554111 SHA256 206c2d8ce4a23ad120eac0f54feb2b2f6c855761f71a4e3cbf85aeda2f07874c
+Matched the original proof digest and all query results.

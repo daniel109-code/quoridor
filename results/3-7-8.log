@@ -1,0 +1,13 @@
+layer 12 layouts        1 stocks  5 bytes          10 rounds           10 elapsed 0.001s
+layer 11 layouts       30 stocks  6 bytes         816 rounds          408 elapsed 0.001s
+layer 10 layouts      359 stocks  7 bytes       24752 rounds         6559 elapsed 0.001s
+layer  9 layouts     2038 stocks  8 bytes      419712 rounds        53936 elapsed 0.025s
+layer  8 layouts     5841 stocks  9 bytes     3287124 rounds       221668 elapsed 0.323s
+layer  7 layouts     9538 stocks  8 bytes    10628064 rounds       415412 elapsed 2.170s
+layer  6 layouts     9604 stocks  7 bytes    17938634 rounds       442646 elapsed 4.567s
+layer  5 layouts     6220 stocks  6 bytes    15526296 rounds       261978 elapsed 6.495s
+layer  4 layouts     2640 stocks  5 bytes     7135830 rounds        82080 elapsed 7.287s
+layer  3 layouts      724 stocks  4 bytes     1779232 rounds        15072 elapsed 7.574s
+layer  2 layouts      127 stocks  3 bytes      245160 rounds         1662 elapsed 7.629s
+layer  1 layouts       12 stocks  2 bytes       15552 rounds          102 elapsed 7.630s
+layer  0 layouts        1 stocks  1 bytes         648 rounds            4 elapsed 7.630s

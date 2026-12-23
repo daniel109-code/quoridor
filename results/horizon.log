@@ -1,0 +1,19 @@
+Phase capacities [1984, 4048, 4176, 4304, 4436, 4568, 4704, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840, 4840]
+Single transition allowance 140
+ 0 winner walls   maximum  95484 plies
+ 1 winner walls   maximum 101202 plies
+ 2 winner walls   maximum 106758 plies
+ 3 winner walls   maximum 112220 plies
+ 4 winner walls   maximum 117520 plies
+ 5 winner walls   maximum 122718 plies
+ 6 winner walls   maximum 127754 plies
+ 7 winner walls   maximum 132680 plies
+ 8 winner walls   maximum 137444 plies
+ 9 winner walls   maximum 142370 plies
+10 winner walls   maximum 147134 plies
+Preliminary ceiling 147,134 plies.
+First-contact distance cases 57122
+Last phase regular cost at most 8198 including small-domain case 8162 and v=1 cap 7514
+Maximum regular cost 139,368 with p=10, q=10, u=1, v=3.
+Extra cost at most 300 for three changes and 225 for removed plies.
+Every forced win from the standard opening takes at most 139,893 plies.

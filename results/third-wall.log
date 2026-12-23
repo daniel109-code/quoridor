@@ -1,0 +1,14 @@
+Rechecking 7-7-5-60.list-three
+Matched proof digest and all coverage records 7-7-5-60.list-three
+list-three 2139 of 2239 checked by 3250871 claims
+Rechecking 7-7-5-60.list-threeb
+Matched proof digest and all coverage records 7-7-5-60.list-threeb
+list-threeb 92 of 100 checked by 5857618 claims
+Rechecking 7-7-5-60.list-threec
+Matched proof digest and all coverage records 7-7-5-60.list-threec
+list-threec 7 of 8 checked by 5455399 claims
+Rechecking 7-7-5-60.trapped
+Matched proof digest and all coverage records 7-7-5-60.trapped
+P2 forces a win by ply 60 after 2,238 histories and cannot force it by then after the following history.
+d2 d6 d3 d5 c1h d4 d5 d3 d2v d2 a1h
+Verified new streams.

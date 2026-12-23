@@ -1,0 +1,12 @@
+recipes/pivot-cross-56 replay 1 games
+POSITIONS 1/1 solved in 2750221 nodes, 1 searched, 0 reused confirmed 1 claims 555186 SHA256 1a2e01c2f63ca71348336322f1d82c4ef082b5c1dba80df033cc93c48b9d5ff6
+Matched the original proof digest and all query results.
+recipes/pivot-cross-54-lower replay 1 games
+POSITIONS 1/1 solved in 1846818 nodes, 1 searched, 0 reused confirmed 1 claims 739493 SHA256 56bedc6a7d00fec7a1c1f2cbda4e6b6830e27b4a7391b9506c1b9fa5addd951a
+Matched the original proof digest and all query results.
+recipes/pivot-cross-start-54 replay 1 games
+POSITIONS 1/1 solved in 3911858 nodes, 1 searched, 0 reused confirmed 1 claims 1247928 SHA256 938d24f10ecbb29f6f3ae7ae7b72f1c5af87f455ed0739a5edd2a302f3723ef9
+Matched the original proof digest and all query results.
+ACCEPT P2 wins on ply 56, exactly 44 plies after d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h d2h c4
+P2 wins in 45 further plies via c4 and cannot win faster after d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h d2h
+2542607 records checked

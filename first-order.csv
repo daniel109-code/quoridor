@@ -1,0 +1,58 @@
+target_ply,P1_walls,prefix,P1_next,count
+54,2,d2 d6 d3 d5 a4v d4,a1h a1v a2v b1h b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v f2v f3v f4v,34
+54,2,d2 d6 d3 d5 a3v d4,a1h a1v b1h b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v f2v f3v,32
+54,2,d2 d6 d3 d5 a2v d4,a1h b1h b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v f2v,30
+54,2,d2 d6 d3 d5 a1v d4,b1h b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v,28
+54,2,d2 d6 d3 d5 a1h d4,b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h,26
+54,2,d2 d6 d3 d5 b4v d4,b1h b1v b2h b2v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v,24
+54,2,d2 d6 d3 d5 b3v d4,b1h b1v b2h c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v,22
+54,2,d2 d6 d3 d5 b1h d4,b2h b2v c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v,19
+54,2,d2 d6 d3 d5 b1v d4,b2h c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1v e2h e2v,18
+54,2,d2 d6 d3 d5 b2v d4,c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e2h e2v,16
+54,2,d2 d6 d3 d5 b2h d4,c1h c1v c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e2h,14
+54,2,d2 d6 d3 d5 c1h d4,c2h c2v c3v c4h c4v d1v d2h d2v d3v d4h d4v,11
+54,2,d2 d6 d3 d5 c1v d4,c2h c3v c4h c4v d1v d2h d2v d3v d4h d4v,10
+54,2,d2 d6 d3 d5 c2v d4,c4h c4v d2h d2v d3v d4h d4v,7
+54,2,d2 d6 d3 d5 c3v d4,c2h c4h d2h d3v d4h d4v,6
+54,2,d2 d6 d3 d5 c4v d4,c2h d2h d4h d4v,4
+54,1,d2 d6 d3 d5 c3 d4,a1h a1v a2v a3v a4v b1h b1v b2h b2v b3v b4v c1h c1v c2h c2v c3v c4h c4v d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v f2v f3v f4v,36
+54,1,d2 d6 d3 d5 d2 d4,d1h d1v d2h d2v d3v d4h d4v e1h e1v e2h e2v e3v e4v f1h f1v f2v f3v f4v,18
+54,1,d2 d6 d3 d5 a1h d4,d5,1
+54,1,d2 d6 d3 d5 a1v d4,d5,1
+54,1,d2 d6 d3 d5 a2v d4,d5,1
+54,1,d2 d6 d3 d5 a3v d4,d5,1
+54,1,d2 d6 d3 d5 a4v d4,d5,1
+54,1,d2 d6 d3 d5 b1h d4,d5,1
+54,1,d2 d6 d3 d5 b1v d4,d5,1
+54,1,d2 d6 d3 d5 b2h d4,d5,1
+54,1,d2 d6 d3 d5 b2v d4,d5,1
+54,1,d2 d6 d3 d5 b3v d4,d5,1
+54,1,d2 d6 d3 d5 b4v d4,d5,1
+54,1,d2 d6 d3 d5 c1h d4,d5,1
+54,1,d2 d6 d3 d5 c1v d4,d5,1
+54,1,d2 d6 d3 d5 c2v d4,d5,1
+54,1,d2 d6 d3 d5 c3v d4,d5,1
+54,1,d2 d6 d3 d5 c4v d4,d5,1
+54,0,d2 d6 d3 d5 c3 d4,b3 c2 c4 d3,4
+54,0,d2 d6 d3 d5 d2 d4,d1,1
+60,2,a3v d6,a1h b1h b1v b2h b2v b3v c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v e3v f1h f3v,35
+60,2,a1h d6,b1v b2h b2v b3v c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v e3v f1h,32
+60,2,b3v d6,b1h b1v b2h c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v e3v,30
+60,2,b1h d6,b2h b2v c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v,27
+60,2,b1v d6,b2h c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1v e2h e2v,26
+60,2,b2v d6,c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e2h e2v,24
+60,2,b2h d6,c1h c1v c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e2h,22
+60,2,c1h d6,c2h c2v c3h c3v c4h c4v c5v c6h c6v d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v,19
+60,2,c1v d6,c2h c3h c3v c4h c4v c5v c6h c6v d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v,18
+60,2,c2h d6,c3h c3v c4h c4v c5v c6h c6v d2v d3h d3v d4h d4v d5v d6h d6v,15
+60,2,c2v d6,c3h c4h c4v c5v c6h c6v d2v d3h d3v d4h d4v d5v d6h d6v,14
+60,2,c3h d6,c4h c4v c5v c6h c6v d3v d4h d4v d5v d6h d6v,11
+60,2,c3v d6,c4h c5v c6h c6v d3v d4h d4v d5v d6h d6v,10
+60,2,c4h d6,c5v c6h c6v d4v d5v d6h d6v,7
+60,2,c4v d6,c6h c6v d4v d5v d6h d6v,6
+60,2,c5v d6,c6h d5v d6h d6v,4
+60,2,c6v d6,d6h d6v,2
+60,1,c1 d6,a1h a3v b1h b1v b2h b2v b3v c1h c1v c2h c2v c3h c3v c4h c4v c5v c6h c6v d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v e3v f1h f3v,36
+60,1,d2 d6,d1h d1v d2h d2v d3h d3v d4h d4v d5v d6h d6v e1h e1v e2h e2v e3v f1h f3v,18
+60,0,c1 d6,b1 c2 d1,3
+60,0,d2 d6,d3,1

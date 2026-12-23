@@ -1,0 +1,9 @@
+36.f4h phase 1 visits by cache option {0: 381, 1: 381, 2: 381, 4: 381, 8: 381, 15: 381, 16: 381, 31: 381}
+36.f4h phase 2 visits by cache option {0: 15185, 1: 14899, 2: 15021, 4: 15185, 8: 14899, 15: 14881, 16: 15080, 31: 14879}
+36.f4h phase 4 visits by cache option {0: 214, 1: 199, 2: 214, 4: 214, 8: 199, 15: 199, 16: 214, 31: 199}
+36.f4h phase 7 visits by cache option {0: 11545, 1: 11259, 2: 11384, 4: 11545, 8: 11259, 15: 11244, 16: 11523, 31: 11323}
+36.f3h phase 1 visits by cache option {0: 4291, 1: 4261, 2: 4258, 4: 4291, 8: 4291, 15: 4258, 16: 4274, 31: 4241}
+36.f3h phase 2 visits by cache option {0: 72018, 1: 70012, 2: 83479, 4: 72018, 8: 69878, 15: 82122, 16: 55087, 31: 58801}
+36.f3h phase 4 visits by cache option {0: 3962, 1: 3962, 2: 3956, 4: 3962, 8: 3962, 15: 3956, 16: 3957, 31: 3951}
+36.f3h phase 7 visits by cache option {0: 71149, 1: 69369, 2: 83394, 4: 71149, 8: 69284, 15: 82078, 16: 54529, 31: 58742}
+64 accepted proofs, 4 invalid configurations rejected.

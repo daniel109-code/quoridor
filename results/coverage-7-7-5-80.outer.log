@@ -1,0 +1,16 @@
+AUDIT 7x7 stock=5 target=P2 turns=40 sign=1 total=75 prefix=
+COVER 0 records=939485441 remaining=74 reply=138
+COVER 1 records=940478473 remaining=73 reply=138
+COVER 2 records=944030014 remaining=72 reply=132
+COVER 3 records=944030015 remaining=71 reply=130
+COVER 4 records=944030016 remaining=70 reply=138
+COVER 5 records=944030017 remaining=69 reply=138
+COVER 6 records=945899561 remaining=68 reply=138
+COVER 7 records=947658268 remaining=67 reply=138
+COVER 8 records=960359119 remaining=66 reply=138
+COVER 9 records=960359120 remaining=65 reply=138
+COVER 10 records=960359121 remaining=64 reply=138
+COVER 11 records=960359122 remaining=63 reply=138
+COVER 12 records=963659341 remaining=62 reply=138
+COVER 13 records=968433457 remaining=61 reply=138
+REJECT claim 1231051487: truncated binary record

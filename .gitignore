@@ -1,0 +1,28 @@
+# Local builds and solver scratch data
+/build/
+/portable/
+/scratch/
+/check
+/plancheck
+/rerun/
+/generated/
+*.o
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Media intermediates, downloaded model weights and local dependencies
+/film/vendor/
+/film/preview/
+/film/parts/
+/film/final/
+/film/assets/*.onnx
+/film/assets/*.bin
+/film/master.wav
+/film/parts.txt
+/film/chapters.ffmeta
+/film/caption-check.txt
+/Quoridor*.mp4
+/Quoridor*.zip
+/writeup/page*.png

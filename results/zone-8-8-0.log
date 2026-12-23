@@ -1,0 +1,2 @@
+width=8 height=8 walls=0 target=P1
+plies=13 PROVEN move=e2 t=7 spend=0 nodes=120 hits=39 reuse=0 simplified=0 race=14 walls=0 skipped=0 pass=0/0 time=0.089

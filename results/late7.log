@@ -1,0 +1,16 @@
+Restriction on P1. Only pawn moves through ply 10
+Before the first wall 30 P1 positions up to reflection and 106 pawn decisions
+Histories with only pawn moves 1217 P2 wins by ply 12 {8: 1, 10: 128, 12: 1088}
+Histories ending at the first wall 22752 grouped by ply {11: 22752}
+Distinct positions at the first wall 540 immediate P2 wins 525 other cases 15
+first-01-00-a1.qb.zst checked 69544 claims, additional cases 2
+first-01-01-a3.qb.zst checked 143610 claims, additional cases 2
+first-01-02-b2.qb.zst checked 125558 claims, additional cases 2
+first-01-03-c1.qb.zst checked 41525 claims, additional cases 2
+first-01-04-b4.qb.zst checked 109613 claims, additional cases 1
+first-01-05-c3.qb.zst checked 433544 claims, additional cases 2
+first-02-00-b4.qb.zst checked 577476 claims, additional cases 1
+first-02-01-c5.qb.zst checked 838686 claims, additional cases 2
+first-02-02-d4.qb.zst checked 1229750 claims, additional cases 1
+Ply 11 covered 540 of 540 open 0
+Complete. P2 wins by ply 60 if P1 uses only pawn moves through ply 10

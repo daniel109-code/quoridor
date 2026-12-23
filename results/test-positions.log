@@ -1,0 +1,12 @@
+mkdir -p build/seven
+g++ -std=c++20 -O3 -march=native -Wall -DFIXED_SEVEN -DVECTOR_BANK -DJOURNAL -DTAPE -DSPREAD zone.cpp -o build/seven/streamwide
+python3 test_positions.py --engine build/seven/streamwide --check build/verifyboth
+--scatter POSITIONS 24/24 solved in 4037 nodes, 10 searched, 14 reused
+--prime 3 POSITIONS 24/24 solved in 4268 nodes, 9 searched, 15 reused
+--prime 6 POSITIONS 24/24 solved in 4267 nodes, 9 searched, 15 reused
+Target P1 matches 24 of 24 Separate visits 18142 Shared visits 4051
+--scatter POSITIONS 24/24 solved in 6764 nodes, 11 searched, 13 reused
+--prime 3 POSITIONS 24/24 solved in 7092 nodes, 9 searched, 15 reused
+--prime 6 POSITIONS 24/24 solved in 7091 nodes, 9 searched, 15 reused
+Target P2 matches 24 of 24 Separate visits 25726 Shared visits 6777
+PASS 48 individual comparisons, 43868 to 10828 visits. Rejected 30 invalid lists, 2 truncated tapes and 2 incomplete root claims.

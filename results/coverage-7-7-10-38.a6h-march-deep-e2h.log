@@ -1,0 +1,5 @@
+AUDIT 7x7 stock=10 target=P2 turns=16 sign=-1 total=51 prefix=3,0,66,132,17,78,28,
+COVER 23 records=1131508 remaining=50 reply=26
+COVER 34 records=1158332 remaining=49 reply=21
+COVER 96 records=1408211 remaining=48 reply=10
+COVERED 3/51 missing=6,7,8,9,10,11,12,13,18,19,20,21,22,133,24,25,26,30,31,32,33,131,35,65,69,70,71,73,75,76,77,79,80,82,83,85,86,87,88,89,90,91,93,94,95,99,97,98,

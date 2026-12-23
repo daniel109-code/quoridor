@@ -1,0 +1,10 @@
+recipes/outside-c3h replay 61 games
+POSITIONS 61/61 solved in 905626 nodes, 52 searched, 9 reused confirmed 61 claims 98250 SHA256 eb13f9390b93a5321444601a48302f2c9a4bb9148ced7ce96797ebb2bf0539a0
+Matched the original proof digest and all query results.
+Recipe recipes/outside-c3h 98250 claims 61 positions
+recipes/side-stop replay 5 games
+POSITIONS 3/5 solved in 53216889 nodes, 5 searched, 0 reused confirmed 3 claims 6987683 SHA256 164dc0a83e3152d7ce2eceef581eb297c2e32d197f2cc27a63cb2193346b3510
+Matched the original proof digest and all query results.
+Recipe recipes/side-stop 6987683 claims 3 positions
+Additional streams 2 claims 7085933
+All streams verified. 2 files, 7085933 claims.

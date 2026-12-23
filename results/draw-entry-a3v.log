@@ -1,0 +1,10 @@
+recipes/a3v-replies replay 71 games
+POSITIONS 67/71 solved in 22383091 nodes, 33 searched, 38 reused confirmed 67 claims 3449468 SHA256 2b99cdfaf45870934e9383d58247b1d568976a2f39d80452e8823d027eebeac3
+Matched the original proof digest and all query results.
+recipes/a3v-replies-2 replay 4 games
+POSITIONS 4/4 solved in 32592694 nodes, 4 searched, 0 reused confirmed 4 claims 4969325 SHA256 33b90e2b0ef7894c56f9ed806a45b99e67d1725e128935d1d1b77e64f4f7b64b
+Matched the original proof digest and all query results.
+certificates/7-7-5-noloss.a3v-1.live.qb 1 1847418 checked. SHA256 49cedce57abaa41738f5462a3c4c5d15c242846dbc48f8b04f83a614a4c1b9dd
+7-7-5-noloss.a3v-2 checked 62762453 records. SHA256 4b3b4e0ceef921b13062f9557f6a8ed656b8d171c8cbbe02d4d1bfd2d768eaf8
+ACCEPT d2 d6 d3 d5 a3v d4 DRAW. Only d5 holds. All other 71 moves lose to P2 by ply 60.
+All 72 legal moves checked. 73028664 records.

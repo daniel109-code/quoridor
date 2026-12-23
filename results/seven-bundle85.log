@@ -1,0 +1,11 @@
+updating: Quoridor-7x7/README.md (deflated 51%)
+updating: Quoridor-7x7/seven.py (deflated 56%)
+updating: Quoridor-7x7/seven.csv (deflated 82%)
+  adding: Quoridor-7x7/certificates/7-7-10-32.live.qb (deflated 66%)
+No errors detected in compressed data of revised.zip.
+ACCEPT 7x7 stock=10 target=P1 plies=29 NO_WIN_WITHIN_BOUND records=299520
+75 legal replies to P1 checked. {'c2h': 2, 'e1h': 1, 'b1h': 1, 'c1h': 35, 'd1h': 35, 'd2h': 1}
+ACCEPT 7x7 stock=10 target=P2 plies=32 NO_WIN_WITHIN_BOUND records=585676
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=16 NO_WIN_WITHIN_BOUND records=585675 line=3
+70 legal replies to P2 checked. {'b6h': 45, 'c6v': 21, 'e6v': 2, 'f4h': 1, 'c5h': 1}
+4cb29d469ad4586d7d2b1970e67bfaca106be87a0b6f867dccda4411c827d745  ../../Quoridor-7x7.zip

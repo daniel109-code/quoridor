@@ -1,0 +1,19 @@
+python3 test_survey.py
+10 invalid parameter combinations rejected
+Base d2h c6v checked none records 267810 CPU 1.237
+Base 0/1 950000 visits 267810 records solver CPU 1.237 s
+Rank d2h c6v checked f2v records 149943 CPU 0.838
+Rank 1/1 452847 visits 149943 records solver CPU 0.838 s
+10 invalid parameter combinations rejected
+Base f4h c6v checked none records 2638734 CPU 11.537
+Base d2h c6v checked none records 1184846 CPU 4.876
+Base e4h c6v checked b3v records 5099976 CPU 20.755
+Base 1/7 36444926 visits 8923556 records solver CPU 37.168 s
+Rank f4h c6v checked c4h,d4v records 671308 CPU 4.589
+Rank d2h c6v checked f2v records 149943 CPU 0.849
+Rank e4h c6v checked e7,b3v,e2h records 2543422 CPU 15.487
+Rank 6/7 15729592 visits 3364673 records solver CPU 20.925 s
+Base e2h b6h checked none records 17649749 CPU 86.503
+Base 0/14 81900000 visits 17649749 records solver CPU 86.503 s
+Rank e2h b6h checked c4h,e4h,d3h,e3h,b2h,c4v,e4v,f4v,f3v,a2v,c2v,d2v,f2v records 2195489 CPU 19.473
+Rank 13/14 10629073 visits 2195489 records solver CPU 19.473 s

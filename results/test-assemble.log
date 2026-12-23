@@ -1,0 +1,10 @@
+python3 test_assemble.py
+stream () 75 replies Assembled 24407 records in 4974 slots, 76 pins ACCEPT 7x7 stock=2 target=P1 plies=19 NO_WIN_WITHIN_BOUND records=24407
+stream ('d2', 'd6') 76 replies Assembled 17889 records in 4723 slots, 77 pins ACCEPT_BRANCH 7x7 stock=2 target=P1 turns_left=9 NO_WIN_WITHIN_BOUND records=17889 line=138,166
+stream () 75 replies Assembled 26933 records in 5490 slots, 76 pins ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=26933
+stream ('d2', 'd6') 76 replies Assembled 20967 records in 5388 slots, 77 pins ACCEPT_BRANCH 7x7 stock=2 target=P2 turns_left=10 WIN records=20967 line=166,138
+streamwide () 75 replies Assembled 15681 records in 3767 slots, 76 pins ACCEPT 7x7 stock=2 target=P1 plies=19 NO_WIN_WITHIN_BOUND records=15681
+streamwide ('d2', 'd6') 76 replies Assembled 9545 records in 2986 slots, 77 pins ACCEPT_BRANCH 7x7 stock=2 target=P1 turns_left=9 NO_WIN_WITHIN_BOUND records=9545 line=138,166
+streamwide () 75 replies Assembled 13301 records in 3007 slots, 76 pins ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=13301
+streamwide ('d2', 'd6') 76 replies Assembled 10133 records in 3135 slots, 77 pins ACCEPT_BRANCH 7x7 stock=2 target=P2 turns_left=10 WIN records=10133 line=166,138
+Eight complete proofs. 48 invalid assemblies rejected.

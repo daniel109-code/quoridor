@@ -1,0 +1,17 @@
+6x6/(0, 1) P1 in 11, 1 walls, 0 jumps
+6x6/(1, 2) P2 in 16, 3 walls, 0 jumps
+6x6/(2, 3) P2 in 24, 5 walls, 0 jumps
+6x6/(3, 4) P2 in 30, 6 walls, 1 jumps
+7x7/(1, 0) P1 in 13, 1 walls, 0 jumps
+7x7/(2, 1) P1 in 17, 3 walls, 1 jumps
+7x7/(3, 2) P1 in 21, 4 walls, 0 jumps
+7x7/(4, 3) P1 in 29, 6 walls, 0 jumps
+8x8/(0, 1) P1 in 15, 1 walls, 0 jumps
+8x8/(1, 2) P1 in 21, 3 walls, 0 jumps
+8x8/(2, 3) P2 in 26, 5 walls, 1 jumps
+8x8/(3, 4) P2 in 34, 7 walls, 0 jumps
+9x9/(1, 0) P1 in 17, 1 walls, 0 jumps
+9x9/(2, 1) P1 in 21, 3 walls, 1 jumps
+9x9/(3, 2) P1 in 25, 4 walls, 0 jumps
+9x9/(4, 3) P1 in 35, 6 walls, 0 jumps
+16 lines replayed, 355 legal plies in total.

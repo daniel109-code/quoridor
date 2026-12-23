@@ -1,0 +1,10 @@
+width=2 height=7 walls=7
+root P1 15
+a1 P2 14
+b2 P1 15
+a1v P1 15
+a2v P2 14
+a3v P1 15
+a4v P1 15
+a5v P2 14
+a6v P1 15

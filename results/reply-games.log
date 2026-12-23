@@ -1,0 +1,100 @@
+saved 9x9 P1=1 extra=0 P2 turns=9 result=-9 required=1 action=e2 nodes=75 cpu=0.000
+tape claims 48 live slots 46
+mark: 48 of 48 records kept (100.00%)
+copy: 48 of 48 records kept (100.00%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=1 allowance=0 plies=18 NO_WIN_WITHIN_BOUND records=48
+saved 9x9 P1=1 extra=0 P2 turns=10 result=10 required=0 action=- nodes=439 cpu=0.001
+tape claims 336 live slots 298
+mark: 336 of 336 records kept (100.00%)
+copy: 336 of 336 records kept (100.00%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=1 allowance=0 plies=20 WIN records=336
+Both strategies meet at ply 20. Reflections 0, shifts 0, routes 1, distance arguments 1.
+saved 9x9 P1=2 extra=0 P2 turns=12 result=-12 required=2 action=e2 nodes=1359 cpu=0.002
+tape claims 458 live slots 417
+mark: 373 of 458 records kept (81.44%)
+copy: 373 of 458 records kept (81.44%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=2 allowance=0 plies=24 NO_WIN_WITHIN_BOUND records=373
+saved 9x9 P1=2 extra=0 P2 turns=13 result=13 required=0 action=- nodes=11480 cpu=0.009
+tape claims 6619 live slots 5939
+mark: 6561 of 6619 records kept (99.12%)
+copy: 6561 of 6619 records kept (99.12%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=2 allowance=0 plies=26 WIN records=6561
+Both strategies meet at ply 26. Reflections 0, shifts 0, routes 1, distance arguments 0.
+saved 9x9 P1=3 extra=0 P1 turns=16 result=-16 required=0 action=- nodes=592991 cpu=0.528
+tape claims 253024 live slots 141802
+mark: 243274 of 253024 records kept (96.15%)
+copy: 243274 of 253024 records kept (96.15%)
+ACCEPT_REPLIES 9x9 mode=1 target=P1 walls=3 allowance=0 plies=31 NO_WIN_WITHIN_BOUND records=243274
+saved 9x9 P1=3 extra=0 P1 turns=17 result=17 required=3 action=e2 nodes=115585 cpu=0.099
+tape claims 15196 live slots 13067
+mark: 1319 of 15196 records kept (8.68%)
+copy: 1319 of 15196 records kept (8.68%)
+ACCEPT_REPLIES 9x9 mode=1 target=P1 walls=3 allowance=0 plies=33 WIN records=1319
+Both strategies meet at ply 33. Reflections 0, shifts 0, routes 1, distance arguments 1.
+saved 9x9 P1=2 extra=1 P2 turns=12 result=-12 required=2 action=e2 nodes=6446 cpu=0.005
+tape claims 3188 live slots 2896
+mark: 3065 of 3188 records kept (96.14%)
+copy: 3065 of 3188 records kept (96.14%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=2 allowance=1 plies=24 NO_WIN_WITHIN_BOUND records=3065
+saved 9x9 P1=2 extra=1 P2 turns=13 result=13 required=1 action=- nodes=13823 cpu=0.009
+tape claims 5086 live slots 4552
+mark: 5009 of 5086 records kept (98.49%)
+copy: 5009 of 5086 records kept (98.49%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=2 allowance=1 plies=26 WIN records=5009
+Both strategies meet at ply 26. Reflections 0, shifts 0, routes 1, distance arguments 1.
+saved 9x9 P1=3 extra=1 P2 turns=17 result=-17 required=3 action=e2 nodes=252964 cpu=0.257
+tape claims 93902 live slots 71557
+mark: 31295 of 93902 records kept (33.33%)
+copy: 31295 of 93902 records kept (33.33%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=3 allowance=1 plies=34 NO_WIN_WITHIN_BOUND records=31295
+saved 9x9 P1=3 extra=1 P2 turns=18 result=18 required=1 action=- nodes=499430 cpu=0.376
+tape claims 160303 live slots 110245
+mark: 130039 of 160303 records kept (81.12%)
+copy: 130039 of 160303 records kept (81.12%)
+ACCEPT_REPLIES 9x9 mode=1 target=P2 walls=3 allowance=1 plies=36 WIN records=130039
+Both strategies meet at ply 36. Reflections 0, shifts 0, routes 1, distance arguments 1.
+immediate 9x9 P1=1 extra=0 P2 turns=9 result=-9 required=1 action=e2 nodes=41 cpu=0.000
+tape claims 12 live slots 12
+mark: 12 of 12 records kept (100.00%)
+copy: 12 of 12 records kept (100.00%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=1 allowance=0 plies=18 NO_WIN_WITHIN_BOUND records=12
+immediate 9x9 P1=1 extra=0 P2 turns=10 result=10 required=0 action=- nodes=479 cpu=0.001
+tape claims 374 live slots 313
+mark: 368 of 374 records kept (98.40%)
+copy: 368 of 374 records kept (98.40%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=1 allowance=0 plies=20 WIN records=368
+Both strategies meet at ply 20. Reflections 0, shifts 0, routes 1, distance arguments 1.
+immediate 9x9 P1=2 extra=0 P1 turns=11 result=-11 required=0 action=- nodes=8363 cpu=0.010
+tape claims 4802 live slots 4441
+mark: 4452 of 4802 records kept (92.71%)
+copy: 4452 of 4802 records kept (92.71%)
+ACCEPT_REPLIES 9x9 mode=2 target=P1 walls=2 allowance=0 plies=21 NO_WIN_WITHIN_BOUND records=4452
+immediate 9x9 P1=2 extra=0 P1 turns=12 result=12 required=2 action=e2 nodes=1811 cpu=0.002
+tape claims 404 live slots 404
+mark: 64 of 404 records kept (15.84%)
+copy: 64 of 404 records kept (15.84%)
+ACCEPT_REPLIES 9x9 mode=2 target=P1 walls=2 allowance=0 plies=23 WIN records=64
+Both strategies meet at ply 23. Reflections 0, shifts 0, routes 1, distance arguments 1.
+immediate 9x9 P1=2 extra=1 P2 turns=12 result=-12 required=2 action=e2 nodes=6673 cpu=0.005
+tape claims 3455 live slots 3112
+mark: 3224 of 3455 records kept (93.31%)
+copy: 3224 of 3455 records kept (93.31%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=2 allowance=1 plies=24 NO_WIN_WITHIN_BOUND records=3224
+immediate 9x9 P1=2 extra=1 P2 turns=13 result=13 required=2 action=- nodes=16371 cpu=0.021
+tape claims 8562 live slots 7574
+mark: 8302 of 8562 records kept (96.96%)
+copy: 8302 of 8562 records kept (96.96%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=2 allowance=1 plies=26 WIN records=8302
+Both strategies meet at ply 26. Reflections 0, shifts 0, routes 1, distance arguments 0.
+immediate 9x9 P1=3 extra=1 P2 turns=18 result=-18 required=3 action=e2 nodes=219137 cpu=0.202
+tape claims 79131 live slots 61920
+mark: 14154 of 79131 records kept (17.89%)
+copy: 14154 of 79131 records kept (17.89%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=3 allowance=1 plies=36 NO_WIN_WITHIN_BOUND records=14154
+immediate 9x9 P1=3 extra=1 P2 turns=19 result=19 required=2 action=- nodes=5571718 cpu=5.328
+tape claims 1612660 live slots 217455
+mark: 934498 of 1612660 records kept (57.95%)
+copy: 934498 of 1612660 records kept (57.95%)
+ACCEPT_REPLIES 9x9 mode=2 target=P2 walls=3 allowance=1 plies=38 WIN records=934498
+Both strategies meet at ply 38. Reflections 0, shifts 0, routes 1, distance arguments 1.
+9 exact games checked under explicit reply rules.

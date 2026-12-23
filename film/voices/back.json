@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Imagine just two walls. Start with both already placed.",
+    "phonemes": "ɪmˈæʤɪn ʤˈʌst tˈuː wˈɔːlz. stˈɑːɹt wɪð bˈoʊθ ɔːlɹˌɛdi plˈeɪst.",
+    "path": "voices/338cfc10537e6d0f.wav",
+    "dt": 3.385
+  },
+  {
+    "text": "Mark positions where Green can win immediately.",
+    "phonemes": "mˈɑːɹk pəzˈɪʃənz wˌɛɹ ɡɹˈiːn kæn wˈɪn ɪmˈiːdɪətli.",
+    "path": "voices/5fc9150795cd9e44.wav",
+    "dt": 2.8
+  },
+  {
+    "text": "Then mark positions where every Orange move hands Green one of those wins. Repeat until nothing changes.",
+    "phonemes": "ðˈɛn mˈɑːɹk pəzˈɪʃənz wˌɛɹ ˈɛvɹi ˈɔɹɪnʤ mˈuːv hˈændz ɡɹˈiːn wˈʌn ʌv ðoʊz wˈɪnz. ɹᵻpˈiːt ʌntˈɪl nˈʌθɪŋ ʧˈeɪnʤᵻz.",
+    "path": "voices/9d47dee213af762c.wav",
+    "dt": 6.81
+  }
+]

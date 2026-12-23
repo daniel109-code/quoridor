@@ -1,0 +1,6 @@
+python3 test_scout.py --full
+Depth 1 positions 42 scores 2429 best walls 421 matched in all four modes
+Depth 2 positions 42 scores 2429 best walls 207 matched in all four modes
+Depth 3 positions 42 scores 2429 best walls 185 matched in all four modes
+Depth 4 positions 10 scores 554 best walls 87 matched in all four modes
+439 two-wall scores agreed with independent Python minimax. 16 invalid inputs rejected.

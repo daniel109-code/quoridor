@@ -1,0 +1,92 @@
+prefixes 6572 mask 2318c6318c631
+layer 8 block 17/6572 boards 3289468 disk 0.064 GB elapsed 60.06s
+layer 8 block 38/6572 boards 6864687 disk 0.131 GB elapsed 123.35s
+layer 8 block 58/6572 boards 10600286 disk 0.201 GB elapsed 187.23s
+layer 8 block 117/6572 boards 14238232 disk 0.266 GB elapsed 248.13s
+layer 8 block 180/6572 boards 18973428 disk 0.347 GB elapsed 308.80s
+layer 8 block 226/6572 boards 22588890 disk 0.409 GB elapsed 370.06s
+layer 8 block 267/6572 boards 26108625 disk 0.466 GB elapsed 430.83s
+layer 8 block 434/6572 boards 29606067 disk 0.528 GB elapsed 490.89s
+layer 8 block 625/6572 boards 33420485 disk 0.598 GB elapsed 551.03s
+layer 8 block 820/6572 boards 37859547 disk 0.675 GB elapsed 611.04s
+layer 8 block 1071/6572 boards 41314472 disk 0.733 GB elapsed 671.07s
+layer 8 block 1605/6572 boards 43527912 disk 0.776 GB elapsed 731.15s
+layer 8 block 2030/6572 boards 45497674 disk 0.811 GB elapsed 791.23s
+layer 8 block 2942/6572 boards 46969394 disk 0.837 GB elapsed 851.26s
+layer 8 block 4920/6572 boards 47696140 disk 0.851 GB elapsed 911.26s
+done  8 layouts   47735078 positions    145157179336 rounds   219045325 raw  37.326 GB stored   0.852 GB read   0.000 GB time 925.04s
+layer 7 block 1/6572 boards 109762 disk 0.010 GB elapsed 971.79s
+layer 7 block 3/6572 boards 508182 disk 0.029 GB elapsed 1053.38s
+layer 7 block 5/6572 boards 863326 disk 0.050 GB elapsed 1126.45s
+layer 7 block 7/6572 boards 1247125 disk 0.072 GB elapsed 1200.73s
+layer 7 block 14/6572 boards 1674757 disk 0.091 GB elapsed 1263.10s
+layer 7 block 21/6572 boards 2012027 disk 0.112 GB elapsed 1329.33s
+layer 7 block 27/6572 boards 2483284 disk 0.136 GB elapsed 1397.78s
+layer 7 block 31/6572 boards 2832136 disk 0.154 GB elapsed 1459.30s
+layer 7 block 36/6572 boards 3235030 disk 0.173 GB elapsed 1531.67s
+layer 7 block 41/6572 boards 3670944 disk 0.194 GB elapsed 1602.48s
+layer 7 block 46/6572 boards 4093154 disk 0.213 GB elapsed 1669.28s
+layer 7 block 50/6572 boards 4436465 disk 0.231 GB elapsed 1733.50s
+layer 7 block 55/6572 boards 4835790 disk 0.251 GB elapsed 1796.63s
+layer 7 block 62/6572 boards 5072805 disk 0.268 GB elapsed 1858.24s
+layer 7 block 81/6572 boards 5420513 disk 0.285 GB elapsed 1918.33s
+layer 7 block 100/6572 boards 5802703 disk 0.305 GB elapsed 1978.88s
+layer 7 block 117/6572 boards 6189079 disk 0.324 GB elapsed 2039.25s
+layer 7 block 130/6572 boards 6500311 disk 0.339 GB elapsed 2100.48s
+layer 7 block 145/6572 boards 6841369 disk 0.356 GB elapsed 2163.84s
+layer 7 block 161/6572 boards 7205319 disk 0.374 GB elapsed 2224.08s
+layer 7 block 175/6572 boards 7558623 disk 0.392 GB elapsed 2286.44s
+layer 7 block 189/6572 boards 7888633 disk 0.408 GB elapsed 2349.49s
+layer 7 block 203/6572 boards 8180845 disk 0.424 GB elapsed 2411.49s
+layer 7 block 217/6572 boards 8557819 disk 0.443 GB elapsed 2473.19s
+layer 7 block 231/6572 boards 8939059 disk 0.461 GB elapsed 2534.88s
+layer 7 block 244/6572 boards 9289361 disk 0.479 GB elapsed 2596.98s
+layer 7 block 258/6572 boards 9657179 disk 0.497 GB elapsed 2659.15s
+layer 7 block 270/6572 boards 9947458 disk 0.513 GB elapsed 2721.15s
+layer 7 block 318/6572 boards 10224614 disk 0.528 GB elapsed 2782.13s
+layer 7 block 396/6572 boards 10543898 disk 0.545 GB elapsed 2842.65s
+layer 7 block 487/6572 boards 10942732 disk 0.565 GB elapsed 2903.23s
+layer 7 block 566/6572 boards 11304190 disk 0.584 GB elapsed 2963.40s
+layer 7 block 642/6572 boards 11648046 disk 0.603 GB elapsed 3023.96s
+layer 7 block 722/6572 boards 12040664 disk 0.624 GB elapsed 3083.97s
+layer 7 block 810/6572 boards 12471551 disk 0.647 GB elapsed 3144.14s
+layer 7 block 880/6572 boards 12823547 disk 0.666 GB elapsed 3205.07s
+layer 7 block 946/6572 boards 13146384 disk 0.684 GB elapsed 3265.76s
+layer 7 block 1236/6572 boards 13315760 disk 0.692 GB elapsed 3326.24s
+layer 7 block 1613/6572 boards 13550410 disk 0.705 GB elapsed 3386.39s
+layer 7 block 2058/6572 boards 13844586 disk 0.721 GB elapsed 3446.40s
+layer 7 block 2994/6572 boards 14015291 disk 0.731 GB elapsed 3506.44s
+layer 7 block 5441/6572 boards 14073394 disk 0.735 GB elapsed 3566.47s
+done  7 layouts   14073779 positions     90770718904 rounds    58072643 raw  11.669 GB stored   0.735 GB read   3.589 GB time 3572.55s
+layer 6 block 2/6572 boards 152057 disk 0.016 GB elapsed 3635.57s
+layer 6 block 5/6572 boards 388990 disk 0.037 GB elapsed 3703.25s
+layer 6 block 8/6572 boards 560335 disk 0.053 GB elapsed 3763.54s
+layer 6 block 17/6572 boards 737075 disk 0.067 GB elapsed 3830.36s
+layer 6 block 26/6572 boards 911719 disk 0.083 GB elapsed 3894.57s
+layer 6 block 35/6572 boards 1140517 disk 0.101 GB elapsed 3954.76s
+layer 6 block 44/6572 boards 1373665 disk 0.119 GB elapsed 4015.19s
+layer 6 block 53/6572 boards 1598654 disk 0.137 GB elapsed 4079.18s
+layer 6 block 79/6572 boards 1781567 disk 0.155 GB elapsed 4139.44s
+layer 6 block 127/6572 boards 2006404 disk 0.174 GB elapsed 4201.23s
+layer 6 block 181/6572 boards 2281706 disk 0.195 GB elapsed 4262.28s
+layer 6 block 233/6572 boards 2550996 disk 0.217 GB elapsed 4323.16s
+layer 6 block 275/6572 boards 2771692 disk 0.236 GB elapsed 4384.38s
+layer 6 block 473/6572 boards 2890912 disk 0.245 GB elapsed 4444.39s
+layer 6 block 682/6572 boards 3028506 disk 0.256 GB elapsed 4504.53s
+layer 6 block 861/6572 boards 3150095 disk 0.267 GB elapsed 4564.53s
+layer 6 block 1427/6572 boards 3231201 disk 0.274 GB elapsed 4624.90s
+layer 6 block 2287/6572 boards 3276316 disk 0.279 GB elapsed 4684.94s
+done  6 layouts    3279783 positions     32916739992 rounds    12725645 raw   2.822 GB stored   0.279 GB read   6.371 GB time 4742.66s
+layer 5 block 1/6572 boards 27002 disk 0.005 GB elapsed 4761.59s
+layer 5 block 7/6572 boards 170980 disk 0.022 GB elapsed 4826.07s
+layer 5 block 44/6572 boards 344456 disk 0.040 GB elapsed 4886.19s
+layer 5 block 147/6572 boards 467296 disk 0.054 GB elapsed 4946.24s
+layer 5 block 480/6572 boards 567674 disk 0.065 GB elapsed 5006.39s
+layer 5 block 1789/6572 boards 594513 disk 0.069 GB elapsed 5066.40s
+done  5 layouts     595428 positions      8138301888 rounds     2141797 raw   0.524 GB stored   0.069 GB read   7.294 GB time 5086.04s
+layer 4 block 96/6572 boards 71172 disk 0.011 GB elapsed 5126.46s
+done  4 layouts      82399 positions      1421107440 rounds      296388 raw   0.073 GB stored   0.012 GB read   7.491 GB time 5132.35s
+done  3 layouts       8422 positions       115820096 rounds       30648 raw   0.008 GB stored   0.001 GB read   7.520 GB time 5147.38s
+done  2 layouts        608 positions         6091272 rounds        2396 raw   0.001 GB stored   0.000 GB read   7.523 GB time 5149.25s
+done  1 layouts         30 positions          175200 rounds         126 raw   0.000 GB stored   0.000 GB read   7.523 GB time 5149.47s
+done  0 layouts          1 positions            1752 rounds           5 raw   0.000 GB stored   0.000 GB read   7.523 GB time 5149.50s

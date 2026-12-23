@@ -1,0 +1,38 @@
+width=7 height=7 walls=5 target=P2
+nodes 134217728 hits 10166469 general 55475745 time 596.15s
+nodes 268435456 hits 20116962 general 110257068 time 1138.50s
+nodes 402653184 hits 30472611 general 165079940 time 1893.28s
+look ahead 0/0
+plies=48 PROVEN move=- t=24 spend=5 nodes=481570561 hits=36122619 reuse=197383476 simplified=195489 race=13290788 walls=134811390 skipped=1934447028 pass=32580899/32616904 time=2241.005
+shift 27521738/34504961 pairs 0 failed 0
+shared wall replies 84246698
+shared wall covers 206496031/74605026 in 26236450
+advice 364869 retried 893
+removed route blockers 68470338 redundant step blockers 5502008
+new routes 5848960 terminal bypass 5848960
+color delays 1292470 plus 1237833 guarded
+shared routes 132694399 computed 103659382 bypass 134142038 prechecked 0 cpu 757.2350
+shuttles 2143351/4390915 common walls 2544943/6647114 covered 126206126
+shared pawn replies 54667913
+tape claims 80871525 live slots 877995
+ACCEPT_BRANCH 7x7 stock=5 target=P2 turns_left=24 WIN records=80871525 line=166,138,159,145,26,146
+7-7-5-54.e5 80871525 claims, P2 plays e5
+width=7 height=7 walls=5 target=P2
+nodes 134217728 hits 12535123 general 51761614 time 387.07s
+look ahead 0/0
+plies=54 PROVEN move=- t=27 spend=5 nodes=236378911 hits=19739308 reuse=94194509 simplified=72562 race=6936158 walls=60765445 skipped=763052520 pass=13028924/13045423 time=646.261
+shift 13418292/16183622 pairs 0 failed 0
+shared wall replies 41041984
+shared wall covers 85273224/29400467 in 10431704
+advice 494134 retried 257
+removed route blockers 37662310 redundant step blockers 2565558
+new routes 2889386 terminal bypass 2889386
+color delays 542980 plus 467602 guarded
+shared routes 63306603 computed 52996861 bypass 61570965 prechecked 0 cpu 347.6093
+shuttles 827004/1556528 common walls 1187053/3288223 covered 60710490
+shared pawn replies 29356406
+tape claims 49408076 live slots 1601132
+ACCEPT_BRANCH 7x7 stock=5 target=P2 turns_left=27 WIN records=49408076 line=166,138,159,145,32,146
+7-7-5-60.c1h-e5 49408076 claims, P2 plays e5
+Additional streams 2 claims 130279601
+All streams verified. 2 files, 130279601 claims.

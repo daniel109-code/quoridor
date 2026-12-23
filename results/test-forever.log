@@ -1,0 +1,6 @@
+Rejected 14 invalid or unclosed hypotheses, including pure reflections.
+9 complete Python graphs with 245816 states. 268 queries, 134 defenses, 134 winning targets. 416 damaged or circular proofs rejected.
+() 1 ACCEPT_DEFENSE 8x3 stock=3 target=P1 NEVER_FORCED records=74254 line= Induction assumptions=355 discharged=139 max_debts=3 left=0 finite=0
+() 2 ACCEPT_DEFENSE 8x3 stock=3 target=P2 NEVER_FORCED records=33634 line= Induction assumptions=182 discharged=62 max_debts=3 left=0 finite=0
+('d1',) 1 ACCEPT_DEFENSE 8x3 stock=3 target=P1 NEVER_FORCED records=73477 line=131 Induction assumptions=342 discharged=133 max_debts=3 left=0 finite=0
+('d1',) 2 ACCEPT_DEFENSE 8x3 stock=3 target=P2 NEVER_FORCED records=36021 line=147 Induction assumptions=232 discharged=89 max_debts=4 left=0 finite=0

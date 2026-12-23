@@ -1,0 +1,32 @@
+AUDIT 7x7 stock=5 target=P2 turns=29 sign=1 total=72 prefix=30,138,
+COVER 95 records=19804 remaining=71 reply=145
+COVER 25 records=54198 remaining=70 reply=145
+COVER 89 records=56540 remaining=69 reply=145
+COVER 83 records=73071 remaining=68 reply=145
+COVER 32 records=171618 remaining=67 reply=145
+COVER 96 records=186852 remaining=66 reply=145
+COVER 90 records=1167851 remaining=65 reply=145
+COVER 20 records=1551622 remaining=64 reply=145
+COVER 84 records=1759080 remaining=63 reply=145
+COVER 78 records=2124385 remaining=62 reply=145
+COVER 72 records=2305454 remaining=61 reply=145
+COVER 2 records=2311693 remaining=60 reply=145
+COVER 66 records=2319684 remaining=59 reply=145
+COVER 33 records=2371075 remaining=58 reply=145
+COVER 97 records=2466961 remaining=57 reply=145
+COVER 27 records=3157018 remaining=56 reply=145
+COVER 91 records=3494145 remaining=55 reply=145
+COVER 21 records=3775159 remaining=54 reply=145
+COVER 85 records=4168141 remaining=53 reply=145
+COVER 15 records=4341765 remaining=52 reply=145
+COVER 79 records=4371113 remaining=51 reply=145
+COVER 73 records=4433588 remaining=50 reply=145
+COVER 3 records=4437067 remaining=49 reply=145
+COVER 67 records=4441105 remaining=48 reply=145
+COVER 34 records=4546786 remaining=47 reply=145
+COVER 98 records=4554418 remaining=46 reply=145
+COVER 28 records=4807589 remaining=45 reply=145
+COVER 92 records=4825735 remaining=44 reply=145
+COVER 86 records=4842817 remaining=43 reply=145
+COVER 35 records=4855508 remaining=42 reply=145
+COVERED 30/72 missing=0,1,87,81,4,5,6,7,8,9,10,11,12,13,14,82,16,17,18,19,174,93,22,23,24,172,26,80,75,29,76,88,77,99,64,65,166,74,68,69,70,71,

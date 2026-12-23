@@ -1,0 +1,31 @@
+6x6 with 1 wall each, opening d2. 53 legal replies, minimum covers d3 e2 or d3 c2 or d3 d1
+   d3 51 
+    d3 illegal after c2h d2h
+   e2 2 after c2h d2h
+6x6 with 10 walls each, opening d2. 53 legal replies, minimum covers none
+  A wall is necessary after c2h c3h e5h a2v b2v c2v
+6x6 with 2 walls each, opening d2. 53 legal replies, minimum covers d3 e2 or d3 c2 or d3 d1
+   d3 51 
+    d3 illegal after c2h d2h
+   e2 2 after c2h d2h
+6x6 with 3 walls each, opening d2. 53 legal replies, minimum covers d3 e2 or d3 c2 or d3 d1 or e2 c2 or c2 d1
+   d3 51 
+    d3 illegal after c2h d2h
+   e2 2 after c2h d2h
+6x6 with 4 walls each, opening d2. 53 legal replies, minimum covers d3 e2 or d3 c2 or d3 d1
+   d3 51 
+    d3 illegal after c2h d2h
+   e2 2 after c2h d2h
+6x6 with 5 walls each, opening d2. 53 legal replies, minimum covers d3 e2 or d3 c2
+   d3 49 
+    d3 P2 after c3h b2v
+    d3 illegal after c2h d2h
+   e2 4 after c2h d2h c3h b2v
+6x6 with 6 walls each, opening d2. 53 legal replies, minimum covers d3 c2
+   d3 47 
+    d3 P2 after c3h e3h b2v d2v
+    d3 illegal after c2h d2h
+   c2 6 after c2h d2h c3h e3h b2v d2v
+7x5 with 10 walls each, opening d2. 51 legal replies, minimum covers none
+  A wall is necessary after d4 b3h c3h d3h e3h a2v c2v d2v f2v
+  Winning walls after d4 a1h c1h d1h f1h c3v d3v

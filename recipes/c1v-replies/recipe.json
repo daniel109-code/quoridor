@@ -1,0 +1,14 @@
+{
+  "answers": 70,
+  "bits": 19,
+  "fence": 13,
+  "limit": 5250000,
+  "prime": 12,
+  "records": 3569232,
+  "result": "POSITIONS 70/72 solved in 17014813 nodes, 71 searched, 1 reused",
+  "sha256": "e191e3d5d475d9e3e836d0b189598d93a1b59fc682dc798eee4e436f7d1a4094",
+  "sign": 1,
+  "slots": 40,
+  "target": 60,
+  "used_bytes": 265555
+}

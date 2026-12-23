@@ -1,0 +1,6 @@
+python3 test_survey.py
+12 invalid parameter combinations rejected
+Base d2h c6v checked none records 267810 CPU 1.055
+Base 0/1 950000 visits 267810 records solver CPU 1.055 s
+Rank d2h c6v checked f2v records 149943 CPU 0.830
+Rank 1/1 452847 visits 149943 records solver CPU 0.830 s

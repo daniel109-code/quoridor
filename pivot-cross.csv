@@ -1,0 +1,4 @@
+position,conclusion,ply,P1 defense,source,record
+d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h d2h c4,P2 wins by,56,,recipes/pivot-cross-56/recipe.json,555186
+d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h d2h c4,P2 denied through,54,e5,recipes/pivot-cross-54-lower/recipe.json,739493
+d2 d6 d3 d5 b2h c5h e3 d4 e4 e5h d2h,P2 denied through,54,,recipes/pivot-cross-start-54/recipe.json,1247928

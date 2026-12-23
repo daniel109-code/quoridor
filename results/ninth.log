@@ -1,0 +1,7 @@
+c5v prevents P2 through ply 60 against all 64 moves. 1425475 checked records.
+d4 prevents P2 through ply 60 against all 67 moves. 3498207 checked records.
+f2h prevents P2 through ply 60 against all 65 moves. 1242490 checked records.
+Opening d2 d6 d3 d5 c3v d4 d2h e3
+P2 wins by ply 60 after 63 of 66 legal P1 moves. 21181653 verified records in the positive search.
+P1 can prevent a forced P2 win through that deadline with exactly c5v, d4, f2h.
+These results do not determine the eventual winner after any of those three choices.

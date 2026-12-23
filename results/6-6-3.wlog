@@ -1,0 +1,12 @@
+prefixes 4058 mask 2318c6318c631
+layer 6 block 1056/4058 boards 3211737 disk 0.053 GB elapsed 60.00s
+done  6 layouts    3279783 positions     10972246664 rounds    15040692 raw   2.822 GB stored   0.055 GB read   0.000 GB time 72.96s
+layer 5 block 27/4058 boards 254470 disk 0.015 GB elapsed 120.15s
+layer 5 block 364/4058 boards 561450 disk 0.033 GB elapsed 180.16s
+done  5 layouts     595428 positions      4069150944 rounds     2439168 raw   0.524 GB stored   0.035 GB read   0.188 GB time 222.69s
+layer 4 block 44/4058 boards 60825 disk 0.006 GB elapsed 240.30s
+done  4 layouts      82399 positions       852664464 rounds      332708 raw   0.073 GB stored   0.008 GB read   0.291 GB time 269.90s
+done  3 layouts       8422 positions       115820096 rounds       33069 raw   0.008 GB stored   0.001 GB read   0.311 GB time 281.83s
+done  2 layouts        608 positions         6091272 rounds        2540 raw   0.001 GB stored   0.000 GB read   0.313 GB time 284.00s
+done  1 layouts         30 positions          175200 rounds         128 raw   0.000 GB stored   0.000 GB read   0.313 GB time 284.20s
+done  0 layouts          1 positions            1752 rounds           6 raw   0.000 GB stored   0.000 GB read   0.313 GB time 284.20s

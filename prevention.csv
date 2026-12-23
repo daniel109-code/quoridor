@@ -1,0 +1,120 @@
+prefix,attacker,denied_through_ply,attack,defense
+d6h c5h b6h d4v e6v,P2,36,f6h,a5h
+d6h c5h b6h d4v e6v,P2,36,a5h,e4h
+d6h c5h b6h d4v e6v,P2,36,e5h,a3h
+d6h c5h b6h d4v e6v,P2,36,f5h,a5h
+d6h c5h b6h d4v e6v,P2,36,a4h,a5h
+d6h c5h b6h d4v e6v,P2,36,b4h,a5h
+d6h c5h b6h d4v e6v,P2,36,c4h,a5h
+d6h c5h b6h d4v e6v,P2,36,e4h,a5h
+d6h c5h b6h d4v e6v,P2,36,f4h,a5h
+d6h c5h b6h d4v e6v,P2,36,a3h,a5h
+d6h c5h b6h d4v e6v,P2,36,b3h,a5h
+d6h c5h b6h d4v e6v,P2,36,c3h,a5h
+d6h c5h b6h d4v e6v,P2,36,d3h,a5h
+d6h c5h b6h d4v e6v,P2,36,e3h,a5h
+d6h c5h b6h d4v e6v,P2,36,f3h,a5h
+d6h c5h b6h d4v e6v,P2,36,a2h,a5h
+d6h c5h b6h d4v e6v,P2,36,b2h,a5h
+d6h c5h b6h d4v e6v,P2,36,c2h,a5h
+d6h c5h b6h d4v e6v,P2,36,d2h,a5h
+d6h c5h b6h d4v e6v,P2,36,e2h,a5h
+d6h c5h b6h d4v e6v,P2,36,f2h,a5h
+d6h c5h b6h d4v e6v,P2,36,a1h,a5h
+d6h c5h b6h d4v e6v,P2,36,b1h,a5h
+d6h c5h b6h d4v e6v,P2,36,c1h,a5h
+d6h c5h b6h d4v e6v,P2,36,d1h,a5h
+d6h c5h b6h d4v e6v,P2,36,e1h,a5h
+d6h c5h b6h d4v e6v,P2,36,f1h,a5h
+d6h c5h b6h d4v e6v,P2,36,f6v,a5h
+d6h c5h b6h d4v e6v,P2,36,a5v,a3h
+d6h c5h b6h d4v e6v,P2,36,b5v,a3h
+d6h c5h b6h d4v e6v,P2,36,f5v,a5h
+d6h c5h b6h d4v e6v,P2,36,a4v,a5h
+d6h c5h b6h d4v e6v,P2,36,b4v,a5h
+d6h c5h b6h d4v e6v,P2,36,c4v,a5h
+d6h c5h b6h d4v e6v,P2,36,e4v,a5h
+d6h c5h b6h d4v e6v,P2,36,f4v,a5h
+d6h c5h b6h d4v e6v,P2,36,a3v,a5h
+d6h c5h b6h d4v e6v,P2,36,b3v,a5h
+d6h c5h b6h d4v e6v,P2,36,c3v,a5h
+d6h c5h b6h d4v e6v,P2,36,e3v,a5h
+d6h c5h b6h d4v e6v,P2,36,f3v,a5h
+d6h c5h b6h d4v e6v,P2,36,a2v,a5h
+d6h c5h b6h d4v e6v,P2,36,b2v,a5h
+d6h c5h b6h d4v e6v,P2,36,c2v,a5h
+d6h c5h b6h d4v e6v,P2,36,d2v,a5h
+d6h c5h b6h d4v e6v,P2,36,e2v,a5h
+d6h c5h b6h d4v e6v,P2,36,f2v,a5h
+d6h c5h b6h d4v e6v,P2,36,a1v,a5h
+d6h c5h b6h d4v e6v,P2,36,b1v,a5h
+d6h c5h b6h d4v e6v,P2,36,c1v,a5h
+d6h c5h b6h d4v e6v,P2,36,d1v,a5h
+d6h c5h b6h d4v e6v,P2,36,e1v,a5h
+d6h c5h b6h d4v e6v,P2,36,f1v,a5h
+d6h c5h b6h d4v e6v,P2,36,c7,a5h
+d6h c5h b6h d4v e6v,P2,36,e7,a5h
+d2 d2h c3v b2h,P1,33,a1h,e2v
+d2 d2h c3v b2h,P1,33,b1h,d1v
+d2 d2h c3v b2h,P1,33,c1h,d1v
+d2 d2h c3v b2h,P1,33,d1h,e2v
+d2 d2h c3v b2h,P1,33,e1h,d1v
+d2 d2h c3v b2h,P1,33,f1h,d1v
+d2 d2h c3v b2h,P1,33,f2h,d1v
+d2 d2h c3v b2h,P1,33,a3h,e2v
+d2 d2h c3v b2h,P1,33,b3h,e2v
+d2 d2h c3v b2h,P1,33,d3h,d1v
+d2 d2h c3v b2h,P1,33,e3h,d1v
+d2 d2h c3v b2h,P1,33,f3h,d1v
+d2 d2h c3v b2h,P1,33,a4h,d1v
+d2 d2h c3v b2h,P1,33,b4h,e2v
+d2 d2h c3v b2h,P1,33,c4h,e2v
+d2 d2h c3v b2h,P1,33,d4h,d1v
+d2 d2h c3v b2h,P1,33,e4h,d1v
+d2 d2h c3v b2h,P1,33,f4h,d1v
+d2 d2h c3v b2h,P1,33,a5h,d1v
+d2 d2h c3v b2h,P1,33,b5h,e2v
+d2 d2h c3v b2h,P1,33,c5h,d1v
+d2 d2h c3v b2h,P1,33,d5h,d1v
+d2 d2h c3v b2h,P1,33,e5h,d1v
+d2 d2h c3v b2h,P1,33,f5h,d1v
+d2 d2h c3v b2h,P1,33,a6h,d1v
+d2 d2h c3v b2h,P1,33,b6h,d1v
+d2 d2h c3v b2h,P1,33,c6h,e3h
+d2 d2h c3v b2h,P1,33,d6h,d1v
+d2 d2h c3v b2h,P1,33,e6h,d1v
+d2 d2h c3v b2h,P1,33,f6h,d1v
+d2 d2h c3v b2h,P1,33,a1v,e2v
+d2 d2h c3v b2h,P1,33,b1v,e2v
+d2 d2h c3v b2h,P1,33,c1v,f5h
+d2 d2h c3v b2h,P1,33,d1v,a2v
+d2 d2h c3v b2h,P1,33,e1v,d1v
+d2 d2h c3v b2h,P1,33,f1v,d1v
+d2 d2h c3v b2h,P1,33,a2v,d1v
+d2 d2h c3v b2h,P1,33,e2v,d1v
+d2 d2h c3v b2h,P1,33,f2v,d1v
+d2 d2h c3v b2h,P1,33,a3v,e2v
+d2 d2h c3v b2h,P1,33,b3v,e2v
+d2 d2h c3v b2h,P1,33,d3v,d1v
+d2 d2h c3v b2h,P1,33,e3v,d1v
+d2 d2h c3v b2h,P1,33,f3v,d1v
+d2 d2h c3v b2h,P1,33,a4v,e2v
+d2 d2h c3v b2h,P1,33,b4v,e2v
+d2 d2h c3v b2h,P1,33,d4v,d1v
+d2 d2h c3v b2h,P1,33,e4v,d1v
+d2 d2h c3v b2h,P1,33,f4v,d1v
+d2 d2h c3v b2h,P1,33,a5v,e2v
+d2 d2h c3v b2h,P1,33,b5v,e2v
+d2 d2h c3v b2h,P1,33,c5v,e2v
+d2 d2h c3v b2h,P1,33,d5v,e2v
+d2 d2h c3v b2h,P1,33,e5v,d1v
+d2 d2h c3v b2h,P1,33,f5v,d1v
+d2 d2h c3v b2h,P1,33,a6v,e2v
+d2 d2h c3v b2h,P1,33,b6v,d1v
+d2 d2h c3v b2h,P1,33,c6v,d1v
+d2 d2h c3v b2h,P1,33,d6v,e2v
+d2 d2h c3v b2h,P1,33,e6v,d1v
+d2 d2h c3v b2h,P1,33,f6v,d1v
+d2 d2h c3v b2h,P1,33,d1,d1v
+d2 d2h c3v b2h,P1,33,c2,b1v
+d2 d2h c3v b2h,P1,33,e2,e1v

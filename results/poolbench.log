@@ -1,0 +1,11 @@
+width=6 height=6 walls=10
+prefixes 6927 mask 2318c6318c631
+PASS 6 13 2491 7743121 bytes 41580 rows paired 1 original 0.249 pooled 0.287
+PASS 6 13 2494 7826228 bytes 40834 rows paired 1 original 0.262 pooled 0.276
+PASS 6 13 3298 28337847 bytes 82391 rows paired 1 original 0.788 pooled 0.614
+PASS 6 13 4116 4556560 bytes 24768 rows paired 1 original 0.114 pooled 0.093
+width=7 height=5 walls=10
+prefixes 939 mask 861861861861
+PASS 7 10 256 43992077 bytes 67834 rows paired 1 original 1.290 pooled 1.147
+PASS 7 10 311 76432984 bytes 107617 rows paired 1 original 2.489 pooled 2.050
+PASS 7 10 156 54501390 bytes 104701 rows paired 1 original 3.034 pooled 2.176

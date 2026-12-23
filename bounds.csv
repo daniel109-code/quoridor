@@ -1,0 +1,102 @@
+width,height,walls_each,target,plies,claim,records,receipt
+6,6,0,P1,7,cannot force by,7,results/small-certificates.log
+6,6,0,P1,9,win by,15,results/small-certificates.log
+6,6,1,P1,9,cannot force by,60,results/small-certificates.log
+6,6,1,P1,11,win by,124,results/small-certificates.log
+6,6,2,P1,15,cannot force by,2674,results/small-certificates.log
+6,6,2,P1,17,win by,1220,results/small-certificates.log
+6,6,3,P1,25,cannot force by,44637,results/small-certificates.log
+6,6,3,P1,27,win by,26844,results/small-certificates.log
+6,6,4,P1,29,cannot force by,1539293,results/verify-6-6-4-29.live.log
+6,6,4,P1,31,win by,1749920,results/verify-6-6-4-31.live.log
+7,7,0,P2,10,cannot force by,10,results/small-certificates.log
+7,7,0,P2,12,win by,20,results/small-certificates.log
+7,7,1,P2,14,cannot force by,212,results/small-certificates.log
+7,7,1,P2,16,win by,344,results/small-certificates.log
+7,7,2,P2,20,cannot force by,3118,results/small-certificates.log
+7,7,2,P2,22,win by,3472,results/small-certificates.log
+7,7,3,P2,28,cannot force by,19942,results/small-certificates.log
+7,7,3,P2,30,win by,57069,results/small-certificates.log
+7,7,4,P2,40,cannot force by,485237,results/verify-7-7-4-40.live.log
+7,7,4,P2,42,win by,2565879,results/verify-7-7-4-42.live.log
+8,8,0,P1,11,cannot force by,11,results/small-certificates.log
+8,8,0,P1,13,win by,21,results/small-certificates.log
+8,8,1,P1,13,cannot force by,82,results/small-certificates.log
+8,8,1,P1,15,win by,233,results/small-certificates.log
+8,8,2,P1,19,cannot force by,6335,results/small-certificates.log
+8,8,2,P1,21,win by,3477,results/small-certificates.log
+8,8,3,P1,33,cannot force by,122444,results/small-certificates.log
+8,8,3,P1,35,win by,40851,results/small-certificates.log
+8,8,4,P1,43,cannot force by,20583559,results/verify-8-8-4-43.live.log
+8,8,4,P1,45,win by,4248272,results/verify-8-8-4-45.live.log
+9,9,0,P2,14,cannot force by,14,results/small-certificates.log
+9,9,0,P2,16,win by,27,results/small-certificates.log
+9,9,1,P2,18,cannot force by,305,results/small-certificates.log
+9,9,1,P2,20,win by,557,results/small-certificates.log
+9,9,2,P2,24,cannot force by,7138,results/small-certificates.log
+9,9,2,P2,26,win by,7520,results/small-certificates.log
+9,9,3,P2,34,cannot force by,90808,results/small-certificates.log
+9,9,3,P2,36,win by,130863,results/small-certificates.log
+9,9,4,P2,44,cannot force by,1125179,results/verify-9-9-4-44.live.log
+9,9,4,P2,46,win by,3695650,results/verify-9-9-4-46.live.log
+6,6,5,P1,41,win by,602395856,results/verify-6-6-5-41.try.log
+9,9,4,P2,56,win by,155558807,results/verify-9-9-4-56.log
+9,9,10,P1,31,cannot force by,10925206,results/verify-9-9-10-31.log
+9,9,10,P2,32,cannot force by,997043,results/verify-9-9-10-32.log
+9,9,10,P1,33,cannot force by,1932894,results/verify-9-9-10-33.log
+9,9,10,P2,34,cannot force by,426735,results/verify-9-9-10-34.log
+9,9,10,P1,35,cannot force by,1041367,results/verify-9-9-10-35.delay.live.log
+9,9,10,P2,36,cannot force by,1360068,results/verify-9-9-10-36.log
+9,9,10,P1,37,cannot force by,34943941,results/verify-9-9-10-37.live.log
+9,9,10,P2,38,cannot force by,5893562,results/verify-9-9-10-38.log
+9,9,10,P1,39,cannot force by,122146340,results/verify-9-9-10-39.log
+9,9,10,P2,40,cannot force by,631641,results/verify-9-9-10-40.latent.live.log
+9,9,10,P1,41,cannot force by,679779994,results/verify-9-9-10-41.batch.log
+9,9,10,P2,42,cannot force by,40233332,results/verify-9-9-10-42.adaptive.log
+9,9,10,P2,44,cannot force by,363152433,results/verify-9-9-10-44.batch.log
+6,6,5,P1,23,cannot force by,533501,results/verify-6-6-5-23.frontier.log
+6,6,5,P2,26,cannot force by,708178,results/verify-6-6-5-26.frontier.log
+6,6,6,P1,21,cannot force by,12184,results/verify-6-6-6-21.frontier.log
+6,6,6,P2,26,cannot force by,818498,results/verify-6-6-6-26.frontier.log
+6,6,7,P1,21,cannot force by,14427,results/verify-6-6-7-21.frontier.log
+6,6,7,P2,24,cannot force by,122610,results/verify-6-6-7-24.frontier.log
+6,6,8,P1,23,cannot force by,784370,results/verify-6-6-8-23.frontier.log
+6,6,8,P2,24,cannot force by,130099,results/verify-6-6-8-24.frontier.log
+6,6,9,P1,21,cannot force by,16844,results/verify-6-6-9-21.frontier.log
+6,6,9,P2,24,cannot force by,171838,results/verify-6-6-9-24.frontier.log
+6,6,10,P1,23,cannot force by,1146708,results/verify-6-6-10-23.frontier.log
+6,6,10,P2,24,cannot force by,6080,results/verify-6-6-10-24.frontier.log
+7,7,5,P1,49,cannot force by,852586962,results/verify-7-7-5-49.cyclic.log
+7,7,5,P2,52,cannot force by,322531324,results/verify-7-7-5-52.log
+7,7,6,P1,29,cannot force by,1243838,results/verify-7-7-6-29.preempt.log
+7,7,6,P2,30,cannot force by,2328804,results/verify-7-7-6-30.sprint.log
+7,7,7,P1,31,cannot force by,6636318,results/verify-7-7-7-31.preempt.log
+7,7,7,P2,34,cannot force by,51457676,results/verify-7-7-7-34.sustain.log
+7,7,8,P1,31,cannot force by,4043880,results/verify-7-7-8-31.preempt.log
+7,7,8,P2,34,cannot force by,7388814,results/verify-7-7-8-34.sprint.log
+7,7,9,P1,31,cannot force by,5288512,results/verify-7-7-9-31.preempt.log
+7,7,9,P2,36,cannot force by,58961516,results/verify-7-7-9-36.timed.log
+7,7,10,P1,33,cannot force by,18145474,results/verify-7-7-10-33.quickrewind.live.log
+7,7,10,P2,36,cannot force by,48215949,results/verify-7-7-10-36.chain.log
+8,8,5,P1,29,cannot force by,165115,results/verify-8-8-5-29.reuse.log
+8,8,5,P2,30,cannot force by,618453,results/verify-8-8-5-30.frontier.log
+8,8,6,P1,31,cannot force by,361249,results/verify-8-8-6-31.reuse.log
+8,8,6,P2,32,cannot force by,63571,results/verify-8-8-6-32.v83.live.log
+8,8,7,P1,31,cannot force by,1245221,results/verify-8-8-7-31.frontier.log
+8,8,7,P2,34,cannot force by,375713,results/verify-8-8-7-34.frontier.log
+8,8,8,P1,33,cannot force by,2351018,results/verify-8-8-8-33.reuse.log
+8,8,8,P2,36,cannot force by,1055137,results/verify-8-8-8-36.frontier.log
+8,8,9,P1,33,cannot force by,1903335,results/verify-8-8-9-33.reuse.log
+8,8,9,P2,36,cannot force by,993203,results/verify-8-8-9-36.frontier.log
+8,8,10,P1,33,cannot force by,1531747,results/verify-8-8-10-33.reuse.log
+8,8,10,P2,38,cannot force by,2920796,results/verify-8-8-10-38.reuse.log
+9,9,5,P1,45,cannot force by,335004355,results/verify-9-9-5-45.flip.log
+9,9,5,P2,54,cannot force by,630808934,results/verify-9-9-5-54.log
+9,9,6,P1,33,cannot force by,734437,results/verify-9-9-6-33.frontier.log
+9,9,6,P2,32,cannot force by,35217,results/verify-9-9-6-32.frontier.log
+9,9,7,P1,35,cannot force by,1550756,results/verify-9-9-7-35.reuse.log
+9,9,7,P2,36,cannot force by,542585,results/verify-9-9-7-36.frontier.log
+9,9,8,P1,35,cannot force by,1396405,results/verify-9-9-8-35.reuse.log
+9,9,8,P2,38,cannot force by,1432988,results/verify-9-9-8-38.frontier.log
+9,9,9,P1,35,cannot force by,1139554,results/verify-9-9-9-35.reuse.log
+9,9,9,P2,38,cannot force by,1333487,results/verify-9-9-9-38.frontier.log

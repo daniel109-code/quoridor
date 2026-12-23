@@ -1,0 +1,5 @@
+width=4 height=7 walls=0
+root P2 12
+b1 P2 12
+d1 P2 12
+c2 P2 12

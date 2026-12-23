@@ -1,0 +1,12 @@
+7-7-10-38.f5h-break 29 of 40 moves, 7854682 records checked
+recipes/ten-break replay 11 games
+POSITIONS 8/11 solved in 45658307 nodes, 11 searched, 0 reused confirmed 8 claims 8504714 SHA256 a0f24a3cd8214a51476c907bb4688cd3c0663a4fdb2a9ee931c91a2c9c72cc50
+Matched the original proof digest and all query results.
+recipes/ten-break-2 replay 2 games
+POSITIONS 2/2 solved in 10587210 nodes, 2 searched, 0 reused confirmed 2 claims 2504851 SHA256 174e00eede996b2e9bb7d18d4b27eaf0cffa0455bcb187a1248c2d0cf72c0249
+Matched the original proof digest and all query results.
+7-7-10-38.f5h-resist-f2v 34 of 34 moves, 646467 records checked
+d6h d3h c6v c4v f1h d2v f4h f5h on 7x7 with ten walls each
+Only f2v prevents a P2 win by turn 38. All 34 replies checked.
+P2 wins by turn 38 against each of the other 39 moves. {'e7': 29, 'f3v': 10}
+19510714 checked records

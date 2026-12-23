@@ -1,0 +1,2 @@
+width=6 height=6 walls=4 target=P1
+plies=31 PROVEN move=d2 t=16 spend=4 nodes=769501316 hits=116323156 reuse=171693363 simplified=10314609 race=33606712 walls=249009687 skipped=2921289109 pass=66919677/67365627 time=1915.560

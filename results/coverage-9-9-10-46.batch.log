@@ -1,0 +1,4 @@
+AUDIT 9x9 stock=10 target=P2 turns=23 sign=-1 total=126 prefix=3,
+COVER 133 records=167465629 remaining=125 reply=5
+COVER 131 records=209518354 remaining=124 reply=66
+REJECT claim 291882528: truncated binary record

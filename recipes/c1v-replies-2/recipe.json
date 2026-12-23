@@ -1,0 +1,13 @@
+{
+  "answers": 2,
+  "bits": 20,
+  "fence": 13,
+  "limit": 32500000,
+  "records": 2029337,
+  "result": "POSITIONS 2/2 solved in 8038207 nodes, 2 searched, 0 reused",
+  "sha256": "2cc89109f829a66a2169315b1685ffcbeeb2f8d76c98198beefe5e8bbb19c4a2",
+  "sign": 1,
+  "slots": 48,
+  "target": 60,
+  "used_bytes": 383312
+}

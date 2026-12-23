@@ -1,0 +1,11 @@
+Example after e2 e8 e3 e7 e4 e6 e5 a1h a2h a3h a4h a5h c1h c2h c3h c4h c5h f1h f2h f3h f4h f5h h1h h2h h3h h4h h5h
+Only winning reply e4 P2 in 7 plies
+Independent replay checked 34 plies
+Diagonal example after e2 e8 e3 e7 e4 e6 d4 e5 d5 e4h c4v f6h f7h a1h a2h a3h a4h a5h a6h a7h a8h h1h h2h h3h h4h h5h h6h h7h h8h
+Only winning reply d4. P2 in 7 plies. Independent replay checked 36 plies.
+128 layouts of 20 walls 1210326 legal nonterminal positions
+Checked both first-contact inequalities on 20799 cases
+Covered by theorem 695346 including 36870 ties and 255 jump exceptions including 55 diagonal
+Cases by shorter distance from 1 through 4 220254 176012 159230 139850
+Largest observed exact distance 12 plies
+PASS all covered outcomes and time bounds agree with exact retrograde play

@@ -1,0 +1,3 @@
+width=9 height=9 walls=10 target=P2
+plies=32 refuted move=d8h t=-16 spend=8 nodes=623387 hits=26686 reuse=499133 simplified=0 race=0 walls=598136 skipped=2597772 pass=25422/25422 time=1.651
+plies=34 refuted move=d8h t=-17 spend=10 nodes=3531753 hits=150968 reuse=2856043 simplified=9 race=0 walls=3435467 skipped=14066954 pass=140267/140267 time=7.873

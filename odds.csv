@@ -1,0 +1,36 @@
+game,side,p1_stock,p2_stock,winner,exact_plies,id,plies,claim,records,receipt,sha256
+6-0-1,6,0,1,P1,11,odd-6-1-0-1-5,9,cannot force by,5,results/verify-odd-6-1-0-1-5.log,e251c5718fc7e2bc1829f693ffccf853f6f4b47677feb2ae0f5df68761f87db4
+6-0-1,6,0,1,P1,11,odd-6-1-0-1-6,11,win by,84,results/verify-odd-6-1-0-1-6.log,9b0feb0f4f4e4842558170ee96908509c5b2575f744bc3b0aedb5a6285237b9d
+6-1-2,6,1,2,P2,16,odd-6-2-2-1-7,14,cannot force by,460,results/verify-odd-6-2-2-1-7.log,6e55809329bf4ad483f7ece0b95ac020babd6b31d91871cccd583bb472e39c1b
+6-1-2,6,1,2,P2,16,odd-6-2-2-1-8,16,win by,425,results/verify-odd-6-2-2-1-8.log,c668029cf01ec9c2eb2e2e0f7bc756dff6cd566611f13b07490921c17312d9b7
+6-2-3,6,2,3,P2,24,odd-6-2-3-2-11,22,cannot force by,11698,results/verify-odd-6-2-3-2-11.log,56106e62e90d607ddf34523eb1e3e6e0f512aca0b6aa66ae704c6716cc66e81f
+6-2-3,6,2,3,P2,24,odd-6-2-3-2-12,24,win by,4663,results/verify-odd-6-2-3-2-12.log,011b627d19240c67e13b39fddf9571b24c0f2cacd8e99c16e08be81c6f4484a0
+6-3-4,6,3,4,P2,30,odd-6-2-4-3-14,28,cannot force by,314176,results/verify-odd-6-2-4-3-14.log,566bc557eaa3ef471b816a7cc11bd9c42d34fa69fa2d4b7d3dd03f553bc330b5
+6-3-4,6,3,4,P2,30,odd-6-2-4-3-15,30,win by,217370,results/verify-odd-6-2-4-3-15.log,da269da9c01ec633db286cfa8fad06b39b8268c3afb18df242d237f4222b8630
+7-1-0,7,1,0,P1,13,odd-7-1-1-0-6,11,cannot force by,28,results/verify-odd-7-1-1-0-6.log,c79d60d12ec76b89ce86ac917c5d1b48910a7ddd36dab97103626a599e203749
+7-1-0,7,1,0,P1,13,odd-7-1-1-0-7,13,win by,8,results/verify-odd-7-1-1-0-7.log,921f78a4f749e4f4e6dc2680fa9a9348167206c22b1215bbec8152cb2889578c
+7-2-1,7,2,1,P1,17,odd-7-1-2-1-8,15,cannot force by,693,results/verify-odd-7-1-2-1-8.log,1044594a0d65799dbd46311ef5f3f8cbb9b4d93abb77486c3603adb9cfb773b4
+7-2-1,7,2,1,P1,17,odd-7-1-2-1-9,17,win by,189,results/verify-odd-7-1-2-1-9.log,e885da2dbc6e3a2f7fecbc051314791b13e1236203220253b56313585dcc82b6
+7-3-2,7,3,2,P1,21,odd-7-1-3-2-10,19,cannot force by,16411,results/verify-odd-7-1-3-2-10.log,c02c1bb0fc63606ecfe0c4dcd0b53cb5f21654164e37c603a78a72e944e76888
+7-3-2,7,3,2,P1,21,odd-7-1-3-2-11,21,win by,3905,results/verify-odd-7-1-3-2-11.log,10e1907711188e18e516d90a1566e967235f949e4e1e94893eb24f4eb5f55d82
+7-4-3,7,4,3,P1,29,odd-7-1-4-3-14,27,cannot force by,753690,results/verify-odd-7-1-4-3-14.log,0fa8412baaacc11b9f1936a56c942e6dbedcdf8fc129e1cbd1a0827ba9bb0aa6
+7-4-3,7,4,3,P1,29,odd-7-1-4-3-15,29,win by,167567,results/verify-odd-7-1-4-3-15.log,4b72d027f93e0c40bb4a6923c1b7a0c5107a948886e9078ebcd8a96475ada309
+7-5-4,7,5,4,P1,,odd-7-1-5-4-33,65,win by,1351754,results/verify-odd-7-1-5-4-33.log,437671bbee2d4d21b915f386a9b53e0a39982a4d9bd5c022f7bda70167dc7922
+8-0-1,8,0,1,P1,15,odd-8-1-0-1-7,13,cannot force by,7,results/verify-odd-8-1-0-1-7.log,a07edef5d981ac2bb3ec10754607357b839b7971297aa4185f83cc7ae8d13484
+8-0-1,8,0,1,P1,15,odd-8-1-0-1-8,15,win by,170,results/verify-odd-8-1-0-1-8.log,a46f6598246e78620331da5ff11509587a378ec0e66f3a607642050bafca0b0b
+8-1-2,8,1,2,P1,21,odd-8-1-1-2-10,19,cannot force by,375,results/verify-odd-8-1-1-2-10.log,215823b8c136f8de44c0b119d2574b2449e96632a5d4cf1f8df8af189751811e
+8-1-2,8,1,2,P1,21,odd-8-1-1-2-11,21,win by,2781,results/verify-odd-8-1-1-2-11.log,c9397788a3f62b01cb1ac43a97d119357cd6ea2ba011ba3d524d2606c061eddc
+8-2-3,8,2,3,P2,26,odd-8-2-3-2-12,24,cannot force by,28062,results/verify-odd-8-2-3-2-12.log,40e1cbc4b2cfaa38b4d4901560cc5d2a35be3229dc5c94caed39439daf8a9b2e
+8-2-3,8,2,3,P2,26,odd-8-2-3-2-13,26,win by,5523,results/verify-odd-8-2-3-2-13.log,8be492234071bd08987552396defd9d36a452dd1bc0f06252946fb3865c1a27b
+8-3-4,8,3,4,P2,34,odd-8-2-4-3-16,32,cannot force by,875076,results/verify-odd-8-2-4-3-16.log,987e7ec35f5835432956f3d757283a66e4205b2c8a8bfa380b8b1c65ab8680a8
+8-3-4,8,3,4,P2,34,odd-8-2-4-3-17,34,win by,274295,results/verify-odd-8-2-4-3-17.log,45c14a0e0b2f67584f51ff02459a7d559fdff34793e348be1f401ed380a93541
+9-1-0,9,1,0,P1,17,odd-9-1-1-0-8,15,cannot force by,37,results/verify-odd-9-1-1-0-8.log,5fd86036363283c01e65e914041ef85b6553c539db6160e4fb5f918d3ff00712
+9-1-0,9,1,0,P1,17,odd-9-1-1-0-9,17,win by,9,results/verify-odd-9-1-1-0-9.log,87620753ef19f6fd6b95ed6bdca9f9757c0fe88d579110585667ef65b24ed142
+9-2-1,9,2,1,P1,21,odd-9-1-2-1-10,19,cannot force by,1104,results/verify-odd-9-1-2-1-10.log,f4d0f8f0445599ad6c3cb9b9d59616546e709096d0b37487d77513f7767a0849
+9-2-1,9,2,1,P1,21,odd-9-1-2-1-11,21,win by,255,results/verify-odd-9-1-2-1-11.log,c243a85a8afb2412f89e5e858afcccd342d5bfd3c5406765843e131edce76b8e
+9-3-2,9,3,2,P1,25,odd-9-1-3-2-12,23,cannot force by,35465,results/verify-odd-9-1-3-2-12.log,a1f3ca7e1203a37a5f3b484fb48e81117db0e046a52866933f9ae8ee868cfc90
+9-3-2,9,3,2,P1,25,odd-9-1-3-2-13,25,win by,7518,results/verify-odd-9-1-3-2-13.log,f8dac40915e81289a2a11d5a4397e96fb809aea7e9e79013fc0dc9348bf29c28
+9-4-3,9,4,3,P1,35,odd-9-1-4-3-17,33,cannot force by,4027647,results/verify-odd-9-1-4-3-17.log,99c47b2533bcf883946dab97c1096e7770ea32857bae9d50b5e9ee4a279c9840
+9-4-3,9,4,3,P1,35,odd-9-1-4-3-18,35,win by,263255,results/verify-odd-9-1-4-3-18.log,7cf9261e0778c1738df6673692bc112f9a3beaf248f76c2743f70146b0ab3070
+9-5-4,9,5,4,P1,,odd-9-1-5-4-24,47,win by,3244849,results/verify-odd-9-1-5-4-24.log,297eac7a7ac834fe04f4b05a10702bd0eca6cdbd8da2ef702a47a34bd247e97b
+9-6-5,9,6,5,P1,,odd-9-1-6-5-35,69,win by,216557761,results/verify-odd-9-1-6-5-35.log,33ca3e32e99aa59925ab3763f2b7b45ba1aa4093ec067de4b88b9790a6915e85

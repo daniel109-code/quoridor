@@ -1,0 +1,13 @@
+recipes/c4h-repair replay 63 games
+POSITIONS 63/63 solved in 7732587 nodes, 63 searched, 0 reused confirmed 63 claims 1370389 SHA256 88ab07a667ae675418d53ae979225735543e6ed5f85d0062e0e7bde166f7b0f1
+Matched the original proof digest and all query results.
+recipes/b4-last-43-upper replay 1 games
+POSITIONS 1/1 solved in 2247608 nodes, 1 searched, 0 reused confirmed 1 claims 70136 SHA256 d2e42167405dc54017cf6fb5cbb7b7c7953dbacbdd7331af04db67087bb8ee49
+Matched the original proof digest and all query results.
+recipes/b4-last-41-lower replay 1 games
+POSITIONS 1/1 solved in 1329668 nodes, 1 searched, 0 reused confirmed 1 claims 25351 SHA256 a1099976899cf0aa0f502ccd727b229f62ff9dfcbe5e44ea0f5e218a945328d4
+Matched the original proof digest and all query results.
+ACCEPT after d2 d6 d3 d5 c2v d5h d4 d3 c4 P2 wins by ply 60 via c4h against all 63 P1 replies.
+After b5h b4 d2 d1h P1 wins in exactly 30 further plies, on ply 43.
+The latter statement includes d2. Other P2 moves after b5h b4 are unrestricted.
+1465876 checked claims

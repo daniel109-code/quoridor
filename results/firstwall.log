@@ -1,0 +1,64 @@
+6x6/1  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 7, example d2 d5 d3 d4 d5 c4 d6
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2
+  d2 d5 P1 winning moves d3
+  d2 d5 d3 d4 P1 winning moves d5
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 e5 a1h b1h c1h d1h e1h a2h b2h c2h d2h e2h a3h b3h c3h d3h e3h a4h b4h c4h d4h e4h a5h a1v b1v c1v d1v e1v a2v b2v c2v d2v e2v a3v b3v c3v d3v e3v a4v b4v e4v a5v b5v e5v
+6x6/10  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 1, example a1h
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2 a1h e1h d5h
+  d2 d5 P1 winning moves d3 c1h e1h d4h c4v
+  d2 d5 d3 d4 P1 winning moves d5 c1h c2h d2h d1v
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 b1h c1h d1h e1h a2h b2h c2h d2h e2h a3h b3h c3h d3h e3h a4h c4h e4h a5h a1v b1v c1v d1v e1v a2v b2v c2v d2v e2v a3v b3v c3v d3v e3v a4v a5v c5v
+6x6/2  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 7, example d2 d5 d3 d4 d5 c4 d6
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2
+  d2 d5 P1 winning moves d3
+  d2 d5 d3 d4 P1 winning moves d5
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 e5 c1h d1h c2h d2h a5h
+6x6/3  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 7, example d2 d5 d3 d4 d5 c4 d6
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves c1 d2
+  d2 d5 P1 winning moves c2 d3
+  d2 d5 d3 d4 P1 winning moves c3 d5
+  d2 d5 d3 d4 d5 d3 P1 winning moves d6 e5 c1h c2h a5h d2v c3v
+6x6/4  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 5, example d2 d5 d3 c5 a2h
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2
+  d2 d5 P1 winning moves d3
+  d2 d5 d3 d4 P1 winning moves d5 c2h
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 c1h d1h c2h d2h e2h c4h a5h d2v c3v d3v
+6x6/5  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 5, example d2 d5 d3 c5 a1h
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2
+  d2 d5 P1 winning moves d3
+  d2 d5 d3 d4 P1 winning moves d5 c2h
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 b1h c1h d1h e1h b2h c2h d2h e2h a4h c4h a5h b1v c1v d1v b2v c2v d2v e2v c3v d3v c5v
+6x6/6  1752 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 1, example e1h
+  wait succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  advance succeeds, first wall or win by ply 9, example d2 c6 d3 b6 d4 a6 d5 a5 d6
+  start P1 winning moves d2 e1h d5h
+  d2 d5 P1 winning moves d3 c1h e1h c4v
+  d2 d5 d3 d4 P1 winning moves d5 c1h c2h d2h d1v
+  d2 d5 d3 d4 d5 d3 P1 winning moves c5 d6 b1h c1h d1h e1h a2h b2h c2h d2h e2h a3h b3h c3h d3h e3h a4h c4h e4h a5h a1v b1v c1v d1v e1v a2v b2v c2v d2v e2v a3v b3v c3v d3v e3v a4v a5v c5v
+7x5/10  1526 positions checked. Opening winner P1.
+  ordinary succeeds, first wall or win by ply 1, example a1h
+  wait fails
+  advance fails
+  start P1 winning moves d2 a1h f1h c4h d4h c3v d3v
+  d2 d4 P1 winning moves a1h c1h d1h f1h c3v d3v
+  d2 d4 d3 P2 winning moves d2
+  d2 d4 d3 d2 d4 P2 winning moves d1 c4h d4h

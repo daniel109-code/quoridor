@@ -1,0 +1,9 @@
+side,stock_each,target,optimal_plies,minimum_lead,tested_lead,claim,records,receipt,sha256
+6,4,1,31,2,1,NO_WIN_WITHIN_BOUND,80991,results/lead-6-4-1.log,8366ca5fe5546b86e1ce74d456fb90d8b3925341f1d1d7543a50bb9a853d59a9
+6,4,1,31,2,2,WIN,2426966,results/lead-6-4-2.log,b86c63205d92f29d98cdd3e855f5d61627bf5f0c88084a8e31f9ea420c14213a
+7,4,2,42,3,2,NO_WIN_WITHIN_BOUND,828549,results/lead-7-4-2.log,7613f2288596342db8abe110fcd16d39cca717a75b733018ede2b996b9ec5c11
+7,4,2,42,3,3,WIN,14176659,results/lead-7-4-3.log,3e2c9d6fa066c24a8e9f54e3be89b265d3553dedea271d6bb1a23a8cc06fc844
+8,4,1,45,1,0,NO_WIN_WITHIN_BOUND,26452,results/lead-8-4-0.log,bf3bf0b9d669cd42974985b9d2322df233abf0bc946334fe0d85385feb861486
+8,4,1,45,1,1,WIN,8451508,results/lead-8-4-1.log,0573f2047825bb674a63e880dc6ec95e9d5e7b6d32c3fbaeb73b2a7e6856ea68
+9,4,2,46,1,0,NO_WIN_WITHIN_BOUND,3228,results/lead-9-4-0.log,f12ad23b4ded1830d99b88360cb0433dca9da6ee1b90f46130d65ec7edaa67e7
+9,4,2,46,1,1,WIN,12069640,results/lead-9-4-1.log,dec83a7c2def3a79c2c54a0040bc6c61162ead1c9e8f8719fdb338c217803b0c

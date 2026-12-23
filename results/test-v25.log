@@ -1,0 +1,9 @@
+ACCEPT_BRANCH 7x7 stock=2 target=P2 turns_left=11 WIN records=3446 line=166
+ACCEPT 7x7 stock=2 target=P2 plies=22 WIN records=3974
+PASS 7 2 2 11 d2
+ACCEPT_BRANCH 6x6 stock=2 target=P1 turns_left=8 WIN records=852 line=137,155
+ACCEPT_BRANCH 6x6 stock=2 target=P1 turns_left=8 WIN records=1131 line=137
+PASS 6 2 1 8 d5 d2
+ACCEPT_BRANCH 9x9 stock=1 target=P2 turns_left=10 WIN records=315 line=195
+ACCEPT 9x9 stock=1 target=P2 plies=20 WIN records=410
+PASS 9 1 2 10 e2

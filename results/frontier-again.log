@@ -1,0 +1,91 @@
+checking 6-6-5-23 full
+ACCEPT 6x6 stock=5 target=P1 plies=23 NO_WIN_WITHIN_BOUND records=533501
+checking 6-6-5-26 full
+ACCEPT 6x6 stock=5 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=708178
+checking 6-6-6-21 lookahead
+ACCEPT 6x6 stock=6 target=P1 plies=21 NO_WIN_WITHIN_BOUND records=12184
+checking 6-6-6-26 full
+ACCEPT 6x6 stock=6 target=P2 plies=26 NO_WIN_WITHIN_BOUND records=818498
+checking 6-6-7-21 lookahead
+ACCEPT 6x6 stock=7 target=P1 plies=21 NO_WIN_WITHIN_BOUND records=14427
+checking 6-6-7-24 full
+ACCEPT 6x6 stock=7 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=122610
+checking 6-6-8-23 full
+ACCEPT 6x6 stock=8 target=P1 plies=23 NO_WIN_WITHIN_BOUND records=784370
+checking 6-6-8-24 full
+ACCEPT 6x6 stock=8 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=130099
+checking 6-6-9-21 walls
+ACCEPT 6x6 stock=9 target=P1 plies=21 NO_WIN_WITHIN_BOUND records=16844
+checking 6-6-9-24 full
+ACCEPT 6x6 stock=9 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=171838
+checking 6-6-10-23 full
+ACCEPT 6x6 stock=10 target=P1 plies=23 NO_WIN_WITHIN_BOUND records=1146708
+checking 6-6-10-24 walls
+ACCEPT 6x6 stock=10 target=P2 plies=24 NO_WIN_WITHIN_BOUND records=6080
+checking 7-7-5-25 walls
+ACCEPT 7x7 stock=5 target=P1 plies=25 NO_WIN_WITHIN_BOUND records=32902
+checking 7-7-5-28 full
+ACCEPT 7x7 stock=5 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=569260
+checking 7-7-6-27 walls
+ACCEPT 7x7 stock=6 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=233458
+checking 7-7-6-28 walls
+ACCEPT 7x7 stock=6 target=P2 plies=28 NO_WIN_WITHIN_BOUND records=46010
+checking 7-7-7-27 walls
+ACCEPT 7x7 stock=7 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=173584
+checking 7-7-7-30 lookahead
+ACCEPT 7x7 stock=7 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=409045
+checking 7-7-8-27 walls
+ACCEPT 7x7 stock=8 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=145559
+checking 7-7-8-30 lookahead
+ACCEPT 7x7 stock=8 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=362395
+checking 7-7-9-27 walls
+ACCEPT 7x7 stock=9 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=149310
+checking 7-7-9-30 lookahead
+ACCEPT 7x7 stock=9 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=241293
+checking 7-7-10-27 walls
+ACCEPT 7x7 stock=10 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=151508
+checking 7-7-10-30 lookahead
+ACCEPT 7x7 stock=10 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=217586
+checking 8-8-5-27 walls
+ACCEPT 8x8 stock=5 target=P1 plies=27 NO_WIN_WITHIN_BOUND records=52924
+checking 8-8-5-30 full
+ACCEPT 8x8 stock=5 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=618453
+checking 8-8-6-29 lookahead
+ACCEPT 8x8 stock=6 target=P1 plies=29 NO_WIN_WITHIN_BOUND records=203110
+checking 8-8-6-30 walls
+ACCEPT 8x8 stock=6 target=P2 plies=30 NO_WIN_WITHIN_BOUND records=20538
+checking 8-8-7-31 lookahead
+ACCEPT 8x8 stock=7 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=1245221
+checking 8-8-7-34 lookahead
+ACCEPT 8x8 stock=7 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=375713
+checking 8-8-8-31 lookahead
+ACCEPT 8x8 stock=8 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=930642
+checking 8-8-8-36 lookahead
+ACCEPT 8x8 stock=8 target=P2 plies=36 NO_WIN_WITHIN_BOUND records=1055137
+checking 8-8-9-31 lookahead
+ACCEPT 8x8 stock=9 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=826096
+checking 8-8-9-36 lookahead
+ACCEPT 8x8 stock=9 target=P2 plies=36 NO_WIN_WITHIN_BOUND records=993203
+checking 8-8-10-31 lookahead
+ACCEPT 8x8 stock=10 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=806293
+checking 8-8-10-36 lookahead
+ACCEPT 8x8 stock=10 target=P2 plies=36 NO_WIN_WITHIN_BOUND records=792496
+checking 9-9-5-29 walls
+ACCEPT 9x9 stock=5 target=P1 plies=29 NO_WIN_WITHIN_BOUND records=29805
+checking 9-9-6-33 lookahead
+ACCEPT 9x9 stock=6 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=734437
+checking 9-9-6-32 walls
+ACCEPT 9x9 stock=6 target=P2 plies=32 NO_WIN_WITHIN_BOUND records=35217
+checking 9-9-7-33 lookahead
+ACCEPT 9x9 stock=7 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=1196829
+checking 9-9-7-36 lookahead
+ACCEPT 9x9 stock=7 target=P2 plies=36 NO_WIN_WITHIN_BOUND records=542585
+checking 9-9-8-33 lookahead
+ACCEPT 9x9 stock=8 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=592533
+checking 9-9-8-38 lookahead
+ACCEPT 9x9 stock=8 target=P2 plies=38 NO_WIN_WITHIN_BOUND records=1432988
+checking 9-9-9-33 lookahead
+ACCEPT 9x9 stock=9 target=P1 plies=33 NO_WIN_WITHIN_BOUND records=511485
+checking 9-9-9-38 lookahead
+ACCEPT 9x9 stock=9 target=P2 plies=38 NO_WIN_WITHIN_BOUND records=1333487
+All 45 matched the saved digests and passed, 21526439 records.

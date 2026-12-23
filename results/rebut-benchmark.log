@@ -1,0 +1,29 @@
+start 7-7-4-42 Sun Dec 20 22:28:51 UTC 2026
+shift 1655734/1922686 pairs 0 failed 0
+shared wall replies 4494937
+shared wall covers 13636882/5775634 in 1455603
+advice 66798 retried 17
+removed route blockers 1692287 redundant step blockers 247685
+rebuttals 1157822/1578566 from pass 204716
+width=7 height=7 walls=4 target=P2
+plies=42 PROVEN move=- t=21 spend=4 nodes=30795927 hits=3440615 reuse=11474135 simplified=12296 race=391201 walls=7961898 skipped=108113694 pass=1870416/1872769 time=235.204
+shared pawn replies 3361594
+
+real	3m55.462s
+user	0m48.402s
+sys	0m0.870s
+start 9-9-4-46 Sun Dec 20 22:32:46 UTC 2026
+shift 4142117/5297730 pairs 0 failed 0
+shared wall replies 13091611
+shared wall covers 58239540/16449702 in 3667452
+advice 23597 retried 44
+removed route blockers 4924297 redundant step blockers 302643
+new routes 465232 terminal bypass 465232
+rebuttals 2238846/2819937 from pass 432613
+width=9 height=9 walls=4 target=P2
+plies=46 PROVEN move=- t=23 spend=4 nodes=60570045 hits=6773737 reuse=25731595 simplified=17323 race=1142650 walls=16132898 skipped=433217650 pass=4061764/4063091 time=468.257
+shared pawn replies 7815889
+
+real	7m48.467s
+user	1m27.337s
+sys	0m1.657s

@@ -1,0 +1,316 @@
+after,P1 move,outcome,P2 response,evidence,record
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c5,P2 wins by ply 60,a5h,center-switch,8638
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d3,P2 wins by ply 60,d2,center-switch,8660
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a1h,P2 wins by ply 60,d3,center-switch,8874
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a1v,P2 wins by ply 60,d3,center-switch,8927
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a2h,P2 wins by ply 60,d3,center-switch,8975
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a2v,P2 wins by ply 60,d3,center-switch,9021
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a3h,P2 wins by ply 60,d3,center-switch,9051
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a3v,P2 wins by ply 60,d3,center-switch,9100
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a4h,P2 wins by ply 60,d3,center-switch,9116
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a4v,P2 wins by ply 60,d3,center-switch,9128
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a5h,P2 wins by ply 60,c4h,center-switch,4062
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a5v,P2 wins by ply 60,c5,center-switch,12685
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a6h,P2 wins by ply 60,d3,center-switch,12712
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,a6v,P2 wins by ply 60,d3,center-switch,12716
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b1h,P2 wins by ply 60,d3,center-switch,12987
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b1v,P2 wins by ply 60,d3,center-switch,13013
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b2h,P2 wins by ply 60,e3h,center-switch,14055
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b2v,P2 wins by ply 60,d3,center-switch,14085
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b3h,P2 wins by ply 60,d3,center-switch,14220
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b3v,P2 wins by ply 60,d3,center-switch,14250
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b4h,P2 wins by ply 60,d3,center-switch,14389
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b4v,P2 wins by ply 60,d3,center-switch,14433
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b5v,P2 wins by ply 60,d3,center-switch,14442
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b6h,P2 wins by ply 60,d3,center-switch,14468
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,b6v,P2 wins by ply 60,d3,center-switch,14472
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c1h,P2 wins by ply 60,d3,center-switch,15134
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c1v,P2 wins by ply 60,d3,center-switch,15583
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c2h,P2 wins by ply 60,d3,center-switch,15646
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c4h,P2 wins by ply 60,a5h,center-switch,15667
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c6h,P2 wins by ply 60,d3,center-switch,15692
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,c6v,P2 wins by ply 60,d3,center-switch,15733
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d1h,P2 wins by ply 60,d3,center-switch,15809
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d1v,P2 wins by ply 60,d3,center-switch,15829
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d2h,P2 wins by ply 60,c5,center-switch,17895
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d2v,P2 wins by ply 60,d3,center-switch,17905
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d3h,P2 wins by ply 60,c5,center-switch,19723
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d6h,P2 wins by ply 60,d3,center-switch,19734
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,d6v,P2 wins by ply 60,d3,center-switch,19749
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e1h,P2 wins by ply 60,d3,center-switch,19763
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e1v,P2 wins by ply 60,d3,center-switch,19806
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e2v,P2 wins by ply 60,d3,center-switch,19816
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e3h,P2 wins by ply 60,d3,center-switch,19820
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e3v,P2 wins by ply 60,d3,center-switch,19824
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e4h,P2 wins by ply 60,d3,center-switch,19828
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e4v,P2 wins by ply 60,d3,center-switch,19832
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e5h,P2 wins by ply 60,d3,center-switch,19836
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e5v,P2 wins by ply 60,d3,center-switch,19853
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e6h,P2 wins by ply 60,d3,center-switch,19860
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,e6v,P2 wins by ply 60,d3,center-switch,19864
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f1h,P2 wins by ply 60,d3,center-switch,19816
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f1v,P2 wins by ply 60,d3,center-switch,19816
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f3h,P2 wins by ply 60,d3,center-switch,19868
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f3v,P2 wins by ply 60,d3,center-switch,19872
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f4h,P2 wins by ply 60,d3,center-switch,19876
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f4v,P2 wins by ply 60,d3,center-switch,19880
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f5h,P2 wins by ply 60,d3,center-switch,19884
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f5v,P2 wins by ply 60,d3,center-switch,19888
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f6h,P2 wins by ply 60,d3,center-switch,19906
+d2 d6 d3 d5 c3v c5h f2h d4 d5 d4v,f6v,P2 wins by ply 60,d3,center-switch,19916
+d2 d6 d3 d5 c3v c5h f2h c5,d2,P2 wins by ply 60,c4,center-switch,577023
+d2 d6 d3 d5 c3v c5h f2h c5,d4,P2 wins by ply 60,c4,center-switch,611876
+d2 d6 d3 d5 c3v c5h f2h c5,e3,P2 wins by ply 60,c4,center-switch,617505
+d2 d6 d3 d5 c3v c5h f2h c5,a1h,P2 wins by ply 60,c4,center-switch,620907
+d2 d6 d3 d5 c3v c5h f2h c5,a1v,P2 wins by ply 60,c4,center-switch,621050
+d2 d6 d3 d5 c3v c5h f2h c5,a2h,P2 wins by ply 60,c4,center-switch,623171
+d2 d6 d3 d5 c3v c5h f2h c5,a2v,P2 wins by ply 60,c4,center-switch,623598
+d2 d6 d3 d5 c3v c5h f2h c5,a3h,P2 wins by ply 60,c4,center-switch,623637
+d2 d6 d3 d5 c3v c5h f2h c5,a3v,P2 wins by ply 60,c4,center-switch,624717
+d2 d6 d3 d5 c3v c5h f2h c5,a4h,P2 wins by ply 60,c4,center-switch,624739
+d2 d6 d3 d5 c3v c5h f2h c5,a4v,P2 wins by ply 60,c4,center-switch,624748
+d2 d6 d3 d5 c3v c5h f2h c5,a5h,P2 wins by ply 60,c4,center-switch,624771
+d2 d6 d3 d5 c3v c5h f2h c5,a5v,P2 wins by ply 60,c4,center-switch,624886
+d2 d6 d3 d5 c3v c5h f2h c5,a6h,P2 wins by ply 60,c4,center-switch,624912
+d2 d6 d3 d5 c3v c5h f2h c5,a6v,P2 wins by ply 60,c4,center-switch,625020
+d2 d6 d3 d5 c3v c5h f2h c5,b1h,P2 wins by ply 60,c4,center-switch,625074
+d2 d6 d3 d5 c3v c5h f2h c5,b1v,P2 wins by ply 60,c4,center-switch,625127
+d2 d6 d3 d5 c3v c5h f2h c5,b2h,P2 wins by ply 60,d5,center-switch,641820
+d2 d6 d3 d5 c3v c5h f2h c5,b2v,P2 wins by ply 60,c4,center-switch,642084
+d2 d6 d3 d5 c3v c5h f2h c5,b3h,P2 wins by ply 60,d5,center-two,50085
+d2 d6 d3 d5 c3v c5h f2h c5,b3v,P2 wins by ply 60,c4,center-switch,643002
+d2 d6 d3 d5 c3v c5h f2h c5,b4h,P2 wins by ply 60,d5,center-two,197250
+d2 d6 d3 d5 c3v c5h f2h c5,b4v,P2 wins by ply 60,c4,center-switch,644900
+d2 d6 d3 d5 c3v c5h f2h c5,b5v,P2 wins by ply 60,c4,center-switch,644953
+d2 d6 d3 d5 c3v c5h f2h c5,b6h,P2 wins by ply 60,c4,center-switch,645157
+d2 d6 d3 d5 c3v c5h f2h c5,b6v,P2 wins by ply 60,c4,center-switch,645385
+d2 d6 d3 d5 c3v c5h f2h c5,c1h,P2 wins by ply 60,c4,center-switch,645520
+d2 d6 d3 d5 c3v c5h f2h c5,c1v,P2 wins by ply 60,c4,center-switch,645584
+d2 d6 d3 d5 c3v c5h f2h c5,c2h,P2 wins by ply 60,c4,center-switch,646636
+d2 d6 d3 d5 c3v c5h f2h c5,c4h,P2 wins by ply 60,b5,center-switch,649983
+d2 d6 d3 d5 c3v c5h f2h c5,c6h,P2 wins by ply 60,c4,center-switch,650029
+d2 d6 d3 d5 c3v c5h f2h c5,c6v,P2 wins by ply 60,c4,center-switch,650096
+d2 d6 d3 d5 c3v c5h f2h c5,d1h,P2 wins by ply 60,c4,center-switch,650134
+d2 d6 d3 d5 c3v c5h f2h c5,d1v,P2 wins by ply 60,c4,center-switch,650158
+d2 d6 d3 d5 c3v c5h f2h c5,d2h,P2 wins by ply 60,c4,center-switch,650176
+d2 d6 d3 d5 c3v c5h f2h c5,d2v,P2 wins by ply 60,c4,center-switch,650199
+d2 d6 d3 d5 c3v c5h f2h c5,d3h,P2 wins by ply 60,c4,center-switch,650258
+d2 d6 d3 d5 c3v c5h f2h c5,d3v,P2 wins by ply 60,c4,center-switch,650282
+d2 d6 d3 d5 c3v c5h f2h c5,d4h,P2 wins by ply 60,c4,center-switch,650298
+d2 d6 d3 d5 c3v c5h f2h c5,d4v,P2 wins by ply 60,c4,center-switch,650334
+d2 d6 d3 d5 c3v c5h f2h c5,d5v,P2 wins by ply 60,c4,center-switch,650405
+d2 d6 d3 d5 c3v c5h f2h c5,d6h,P2 wins by ply 60,c4,center-switch,650438
+d2 d6 d3 d5 c3v c5h f2h c5,d6v,P2 wins by ply 60,c4,center-switch,650531
+d2 d6 d3 d5 c3v c5h f2h c5,e1h,P2 wins by ply 60,c4,center-switch,650537
+d2 d6 d3 d5 c3v c5h f2h c5,e1v,P2 wins by ply 60,c4,center-switch,650569
+d2 d6 d3 d5 c3v c5h f2h c5,e2v,P2 wins by ply 60,c4,center-switch,650629
+d2 d6 d3 d5 c3v c5h f2h c5,e3h,P2 wins by ply 60,c4,center-switch,650647
+d2 d6 d3 d5 c3v c5h f2h c5,e3v,P2 wins by ply 60,c4,center-switch,650677
+d2 d6 d3 d5 c3v c5h f2h c5,e4h,P2 wins by ply 60,c4,center-switch,650690
+d2 d6 d3 d5 c3v c5h f2h c5,e4v,P2 wins by ply 60,c4,center-switch,650762
+d2 d6 d3 d5 c3v c5h f2h c5,e5h,P2 wins by ply 60,c4,center-switch via d2 d6 d3 d5 c3v e5h f2h c5 c5h,388969
+d2 d6 d3 d5 c3v c5h f2h c5,e5v,P2 wins by ply 60,c4,center-switch,650838
+d2 d6 d3 d5 c3v c5h f2h c5,e6h,P2 wins by ply 60,c4,center-switch,650866
+d2 d6 d3 d5 c3v c5h f2h c5,e6v,P2 wins by ply 60,c4,center-switch,650932
+d2 d6 d3 d5 c3v c5h f2h c5,f1h,P2 wins by ply 60,c4,center-switch,650936
+d2 d6 d3 d5 c3v c5h f2h c5,f1v,P2 wins by ply 60,c4,center-switch,1584
+d2 d6 d3 d5 c3v c5h f2h c5,f3h,P2 wins by ply 60,c4,center-switch,650949
+d2 d6 d3 d5 c3v c5h f2h c5,f3v,P2 wins by ply 60,c4,center-switch,650957
+d2 d6 d3 d5 c3v c5h f2h c5,f4h,P2 wins by ply 60,c4,center-switch,650978
+d2 d6 d3 d5 c3v c5h f2h c5,f4v,P2 wins by ply 60,c4,center-switch,651013
+d2 d6 d3 d5 c3v c5h f2h c5,f5h,P2 wins by ply 60,c4,center-switch,651052
+d2 d6 d3 d5 c3v c5h f2h c5,f5v,P2 wins by ply 60,c4,center-switch,651076
+d2 d6 d3 d5 c3v c5h f2h c5,f6h,P2 wins by ply 60,c4,center-switch,651097
+d2 d6 d3 d5 c3v c5h f2h c5,f6v,P2 wins by ply 60,c4,center-switch,651153
+d2 d6 d3 d5 c3v c5h f2h d4,d2,P2 wins by ply 60,d3,jump-entries,46411
+d2 d6 d3 d5 c3v c5h f2h d4,d5,P2 wins by ply 60,d4v,all replies,below
+d2 d6 d3 d5 c3v c5h f2h d4,e3,P2 wins by ply 60,e5h,jump-entries,329060
+d2 d6 d3 d5 c3v c5h f2h d4,a1h,P2 wins by ply 60,d2,jump-entries,15837
+d2 d6 d3 d5 c3v c5h f2h d4,a1v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v c5h f2h d4,a2h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a2v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v c5h f2h d4,a3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,a6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b1h,P2 wins by ply 60,d2,jump-entries,329100
+d2 d6 d3 d5 c3v c5h f2h d4,b1v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v c5h f2h d4,b2h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b2v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v c5h f2h d4,b3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,b6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,c1h,P2 wins by ply 60,d2,jump-entries,329297
+d2 d6 d3 d5 c3v c5h f2h d4,c1v,P2 wins by ply 60,d2,jump-entries,46429
+d2 d6 d3 d5 c3v c5h f2h d4,c2h,P2 wins by ply 60,e3,jump-entries,329299
+d2 d6 d3 d5 c3v c5h f2h d4,c4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,c6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,c6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d1h,P2 wins by ply 60,d2,jump-entries,329301
+d2 d6 d3 d5 c3v c5h f2h d4,d1v,P2 wins by ply 60,d2,jump-entries,329306
+d2 d6 d3 d5 c3v c5h f2h d4,d2h,P2 wins by ply 60,d5,jump-entries,341252
+d2 d6 d3 d5 c3v c5h f2h d4,d2v,P2 wins by ply 60,d2,jump-entries,341257
+d2 d6 d3 d5 c3v c5h f2h d4,d3h,P2 wins by ply 60,d5,jump-entries,345507
+d2 d6 d3 d5 c3v c5h f2h d4,d3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,d6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e1h,P2 wins by ply 60,d2,jump-entries,345512
+d2 d6 d3 d5 c3v c5h f2h d4,e1v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v c5h f2h d4,e2v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v c5h f2h d4,e3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,e6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f1h,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v c5h f2h d4,f1v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v c5h f2h d4,f3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v c5h f2h d4,f6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h c5,d2,P2 wins by ply 60,c4,center-switch,223540
+d2 d6 d3 d5 c3v e5h f2h c5,d4,P2 wins by ply 60,c4,center-switch,257391
+d2 d6 d3 d5 c3v e5h f2h c5,e3,P2 wins by ply 60,c4,center-switch,267902
+d2 d6 d3 d5 c3v e5h f2h c5,a1h,P2 wins by ply 60,c4,center-switch,269547
+d2 d6 d3 d5 c3v e5h f2h c5,a1v,P2 wins by ply 60,c4,center-switch,269602
+d2 d6 d3 d5 c3v e5h f2h c5,a2h,P2 wins by ply 60,c4,center-switch,270769
+d2 d6 d3 d5 c3v e5h f2h c5,a2v,P2 wins by ply 60,c4,center-switch,271428
+d2 d6 d3 d5 c3v e5h f2h c5,a3h,P2 wins by ply 60,c4,center-switch,271460
+d2 d6 d3 d5 c3v e5h f2h c5,a3v,P2 wins by ply 60,c4,center-switch,272266
+d2 d6 d3 d5 c3v e5h f2h c5,a4h,P2 wins by ply 60,c4,center-switch,272289
+d2 d6 d3 d5 c3v e5h f2h c5,a4v,P2 wins by ply 60,c4,center-switch,272385
+d2 d6 d3 d5 c3v e5h f2h c5,a5h,P2 wins by ply 60,c4,center-switch,272441
+d2 d6 d3 d5 c3v e5h f2h c5,a5v,P2 wins by ply 60,c4,center-switch,272630
+d2 d6 d3 d5 c3v e5h f2h c5,a6h,P2 wins by ply 60,c4,center-switch,272696
+d2 d6 d3 d5 c3v e5h f2h c5,a6v,P2 wins by ply 60,c4,center-switch,272902
+d2 d6 d3 d5 c3v e5h f2h c5,b1h,P2 wins by ply 60,c4,center-switch,272943
+d2 d6 d3 d5 c3v e5h f2h c5,b1v,P2 wins by ply 60,c4,center-switch,273209
+d2 d6 d3 d5 c3v e5h f2h c5,b2h,P2 wins by ply 60,d5,center-switch,294213
+d2 d6 d3 d5 c3v e5h f2h c5,b2v,P2 wins by ply 60,c4,center-switch,294557
+d2 d6 d3 d5 c3v e5h f2h c5,b3h,P2 wins by ply 60,d5,center-switch,343972
+d2 d6 d3 d5 c3v e5h f2h c5,b3v,P2 wins by ply 60,c4,center-switch,344628
+d2 d6 d3 d5 c3v e5h f2h c5,b4h,P2 wins by ply 60,d5,center-switch,384465
+d2 d6 d3 d5 c3v e5h f2h c5,b4v,P2 wins by ply 60,c4,center-switch,385842
+d2 d6 d3 d5 c3v e5h f2h c5,b5h,P2 wins by ply 60,c4,center-switch,385883
+d2 d6 d3 d5 c3v e5h f2h c5,b5v,P2 wins by ply 60,c4,center-switch,385917
+d2 d6 d3 d5 c3v e5h f2h c5,b6h,P2 wins by ply 60,c4,center-switch,386001
+d2 d6 d3 d5 c3v e5h f2h c5,b6v,P2 wins by ply 60,c4,center-switch,386093
+d2 d6 d3 d5 c3v e5h f2h c5,c1h,P2 wins by ply 60,c4,center-switch,386589
+d2 d6 d3 d5 c3v e5h f2h c5,c1v,P2 wins by ply 60,c4,center-switch,386627
+d2 d6 d3 d5 c3v e5h f2h c5,c2h,P2 wins by ply 60,c4,center-switch,387830
+d2 d6 d3 d5 c3v e5h f2h c5,c4h,P2 wins by ply 60,b5,center-switch,388928
+d2 d6 d3 d5 c3v e5h f2h c5,c5h,P2 wins by ply 60,c4,center-switch,388969
+d2 d6 d3 d5 c3v e5h f2h c5,c5v,P2 wins by ply 60,c4,center-switch,389003
+d2 d6 d3 d5 c3v e5h f2h c5,c6h,P2 wins by ply 60,c4,center-switch,389045
+d2 d6 d3 d5 c3v e5h f2h c5,c6v,P2 wins by ply 60,c4,center-switch,389119
+d2 d6 d3 d5 c3v e5h f2h c5,d1h,P2 wins by ply 60,c4,center-switch,389161
+d2 d6 d3 d5 c3v e5h f2h c5,d1v,P2 wins by ply 60,c4,center-switch,389203
+d2 d6 d3 d5 c3v e5h f2h c5,d2h,P2 wins by ply 60,c4,center-switch,389217
+d2 d6 d3 d5 c3v e5h f2h c5,d2v,P2 wins by ply 60,c4,center-switch,389238
+d2 d6 d3 d5 c3v e5h f2h c5,d3h,P2 wins by ply 60,c4,center-switch,389263
+d2 d6 d3 d5 c3v e5h f2h c5,d3v,P2 wins by ply 60,c4,center-switch,389286
+d2 d6 d3 d5 c3v e5h f2h c5,d4h,P2 wins by ply 60,c4,center-switch,389299
+d2 d6 d3 d5 c3v e5h f2h c5,d4v,P2 wins by ply 60,c4,center-switch,389328
+d2 d6 d3 d5 c3v e5h f2h c5,d5v,P2 wins by ply 60,c4,center-switch,389366
+d2 d6 d3 d5 c3v e5h f2h c5,d6h,P2 wins by ply 60,c4,center-switch,389399
+d2 d6 d3 d5 c3v e5h f2h c5,d6v,P2 wins by ply 60,c4,center-switch,389454
+d2 d6 d3 d5 c3v e5h f2h c5,e1h,P2 wins by ply 60,c4,center-switch,389477
+d2 d6 d3 d5 c3v e5h f2h c5,e1v,P2 wins by ply 60,c4,center-switch,389492
+d2 d6 d3 d5 c3v e5h f2h c5,e2v,P2 wins by ply 60,c4,center-switch,389501
+d2 d6 d3 d5 c3v e5h f2h c5,e3h,P2 wins by ply 60,c4,center-switch,389574
+d2 d6 d3 d5 c3v e5h f2h c5,e3v,P2 wins by ply 60,c4,center-switch,389608
+d2 d6 d3 d5 c3v e5h f2h c5,e4h,P2 wins by ply 60,c4,center-switch,389620
+d2 d6 d3 d5 c3v e5h f2h c5,e4v,P2 wins by ply 60,c4,center-switch,389669
+d2 d6 d3 d5 c3v e5h f2h c5,e6h,P2 wins by ply 60,c4,center-switch,389723
+d2 d6 d3 d5 c3v e5h f2h c5,e6v,P2 wins by ply 60,c4,center-switch,389818
+d2 d6 d3 d5 c3v e5h f2h c5,f1h,P2 wins by ply 60,c4,center-switch,389820
+d2 d6 d3 d5 c3v e5h f2h c5,f1v,P2 wins by ply 60,c4,center-switch,1033
+d2 d6 d3 d5 c3v e5h f2h c5,f3h,P2 wins by ply 60,c4,center-switch,389824
+d2 d6 d3 d5 c3v e5h f2h c5,f3v,P2 wins by ply 60,c4,center-switch,389837
+d2 d6 d3 d5 c3v e5h f2h c5,f4h,P2 wins by ply 60,c4,center-switch,389839
+d2 d6 d3 d5 c3v e5h f2h c5,f4v,P2 wins by ply 60,c4,center-switch,389865
+d2 d6 d3 d5 c3v e5h f2h c5,f5v,P2 wins by ply 60,c4,center-switch,389898
+d2 d6 d3 d5 c3v e5h f2h c5,f6h,P2 wins by ply 60,c4,center-switch,389975
+d2 d6 d3 d5 c3v e5h f2h c5,f6v,P2 wins by ply 60,c4,center-switch,389999
+d2 d6 d3 d5 c3v e5h f2h d4,d2,P2 wins by ply 60,d3,jump-entries,15829
+d2 d6 d3 d5 c3v e5h f2h d4,d5,draw,,jump-e5h,both roots
+d2 d6 d3 d5 c3v e5h f2h d4,e3,P2 wins by ply 60,c5h,jump-last,297718
+d2 d6 d3 d5 c3v e5h f2h d4,a1h,P2 wins by ply 60,d2,jump-entries,15837
+d2 d6 d3 d5 c3v e5h f2h d4,a1v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v e5h f2h d4,a2h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a2v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v e5h f2h d4,a3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,a6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b1h,P2 wins by ply 60,d2,jump-entries,15912
+d2 d6 d3 d5 c3v e5h f2h d4,b1v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v e5h f2h d4,b2h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b2v,P2 wins by ply 60,d2,jump-entries,15846
+d2 d6 d3 d5 c3v e5h f2h d4,b3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,b6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,c1h,P2 wins by ply 60,d2,jump-entries,16328
+d2 d6 d3 d5 c3v e5h f2h d4,c1v,P2 wins by ply 60,d2,jump-entries,17019
+d2 d6 d3 d5 c3v e5h f2h d4,c2h,P2 wins by ply 60,e3,jump-entries,17056
+d2 d6 d3 d5 c3v e5h f2h d4,c4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,c5h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,c5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,c6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,c6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d1h,P2 wins by ply 60,d2,jump-entries,17058
+d2 d6 d3 d5 c3v e5h f2h d4,d1v,P2 wins by ply 60,d2,jump-entries,17063
+d2 d6 d3 d5 c3v e5h f2h d4,d2h,P2 wins by ply 60,d5,jump-entries,28838
+d2 d6 d3 d5 c3v e5h f2h d4,d2v,P2 wins by ply 60,d2,jump-entries,28843
+d2 d6 d3 d5 c3v e5h f2h d4,d3h,P2 wins by ply 60,d5,jump-entries,41217
+d2 d6 d3 d5 c3v e5h f2h d4,d3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,d6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e1h,P2 wins by ply 60,d2,jump-entries,41222
+d2 d6 d3 d5 c3v e5h f2h d4,e1v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v e5h f2h d4,e2v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v e5h f2h d4,e3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,e6v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f1h,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v e5h f2h d4,f1v,P2 wins by ply 60,d2,jump-entries,41227
+d2 d6 d3 d5 c3v e5h f2h d4,f3h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f3v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f4h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f4v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f5v,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f6h,P2 wins by ply 60,d2,jump-entries,13
+d2 d6 d3 d5 c3v e5h f2h d4,f6v,P2 wins by ply 60,d2,jump-entries,13

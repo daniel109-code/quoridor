@@ -1,0 +1,17 @@
+stream 1 partial start 3 move matches 3 total
+stream 1 partial d2 d6 3 move matches 3 total
+stream 1 full start 75 move matches 76 total
+stream 1 full d2 d6 76 move matches 77 total
+stream 2 partial start 3 move matches 3 total
+stream 2 partial d2 d6 3 move matches 3 total
+stream 2 full start 75 move matches 76 total
+stream 2 full d2 d6 76 move matches 77 total
+streamwide 1 partial start 3 move matches 3 total
+streamwide 1 partial d2 d6 3 move matches 3 total
+streamwide 1 full start 75 move matches 76 total
+streamwide 1 full d2 d6 76 move matches 77 total
+streamwide 2 partial start 3 move matches 3 total
+streamwide 2 partial d2 d6 3 move matches 3 total
+streamwide 2 full start 75 move matches 76 total
+streamwide 2 full d2 d6 76 move matches 77 total
+PASS 16 tapes and 628 matches. Rejected 256 malformed requests and 48 corrupt tapes.

@@ -1,0 +1,5 @@
+width=3 height=9 walls=0
+root P2 16
+a1 P2 16
+c1 P2 16
+b2 P2 16

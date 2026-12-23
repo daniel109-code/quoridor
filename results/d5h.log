@@ -1,0 +1,3 @@
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=17 NO_WIN_WITHIN_BOUND records=327007 line=3,9
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=17 NO_WIN_WITHIN_BOUND records=327006 line=3,9,1
+After d6h d5h b6h 63 replies checked. {'e6v': 50, 'f6h': 7, 'f5h': 3, 'a6v': 1, 'f3h': 1, 'a5h': 1}

@@ -1,0 +1,32 @@
+7d08737365cb18d7b73bdfd96f9a12983c4f22bb91d7fcf80c9ee7f934927278  scratch/v582-1-1.qb.zst
+Induction assumptions=5697 discharged=3843 max_debts=7 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P1 NEVER_FORCED records=279115 line=138,166,145,159,66,152,159,26,160
+mark: 263850 of 279115 records kept (94.53%)
+copy: 263850 of 279115 records kept (94.53%)
+Induction assumptions=5048 discharged=3696 max_debts=7 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P1 NEVER_FORCED records=263850 line=138,166,145,159,66,152,159,26,160
+4362192 certificates/7-7-5-draw.c5h-1.live.qb.zst
+de64fd863cbf7b5c239f9324697e6135a8e87829d09e3327d6f2bf7fa52e0982  scratch/v582-1-2.qb.zst
+Induction assumptions=113424 discharged=51270 max_debts=17 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P1 NEVER_FORCED records=669215 line=138,166,145,159,66,152,159,27,158
+mark: 640415 of 669215 records kept (95.70%)
+copy: 640415 of 669215 records kept (95.70%)
+Induction assumptions=111924 discharged=50851 max_debts=17 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P1 NEVER_FORCED records=640415 line=138,166,145,159,66,152,159,27,158
+6388559 certificates/7-7-5-draw.d5h-1.live.qb.zst
+5b04a5dbee4e7ab59e9db8d155278f01dcff0296e743306c1f17ad2ec6fc1d97  scratch/v582-2-1.qb.zst
+Induction assumptions=4831 discharged=2366 max_debts=8 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P2 NEVER_FORCED records=353334 line=166,138,159,145,96,152,145,8,146
+mark: 298631 of 353334 records kept (84.52%)
+copy: 298631 of 353334 records kept (84.52%)
+Induction assumptions=3107 discharged=2059 max_debts=8 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P2 NEVER_FORCED records=298631 line=166,138,159,145,96,152,145,8,146
+5139058 certificates/7-7-5-draw.c5h-2.live.qb.zst
+226c09fc1fdf330b5a8eb2602f401c3c27adceb49dff89b662834221a9f3dfab  scratch/v582-2-2.qb.zst
+Induction assumptions=8581 discharged=3904 max_debts=11 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P2 NEVER_FORCED records=446505 line=166,138,159,145,96,152,145,9,144
+mark: 347905 of 446505 records kept (77.92%)
+copy: 347905 of 446505 records kept (77.92%)
+Induction assumptions=4892 discharged=3313 max_debts=9 left=0 finite=0
+ACCEPT_DEFENSE 7x7 stock=5 target=P2 NEVER_FORCED records=347905 line=166,138,159,145,96,152,145,9,144
+5970942 certificates/7-7-5-draw.d5h-2.live.qb.zst

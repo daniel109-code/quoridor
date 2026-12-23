@@ -1,0 +1,5 @@
+width=5 height=3 walls=0
+root P2
+b1 P2
+d1 P2
+c2 P2

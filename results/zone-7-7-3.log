@@ -1,0 +1,11 @@
+width=7 height=7 walls=3 target=P2
+plies=12 refuted move=d2 t=-6 spend=2 nodes=182 hits=24 reuse=13 simplified=0 race=0 walls=52 skipped=1308 pass=19/19 time=0.064
+plies=14 refuted move=d2 t=-7 spend=2 nodes=2127 hits=272 reuse=265 simplified=10 race=6 walls=636 skipped=11922 pass=176/176 time=0.065
+plies=16 refuted move=d2 t=-8 spend=2 nodes=15664 hits=1752 reuse=2977 simplified=107 race=226 walls=4991 skipped=80755 pass=1202/1202 time=0.072
+plies=18 refuted move=d2 t=-9 spend=2 nodes=86778 hits=11629 reuse=16685 simplified=856 race=859 walls=26119 skipped=400892 pass=5981/5981 time=0.099
+plies=20 refuted move=d2 t=-10 spend=3 nodes=208426 hits=30723 reuse=46907 simplified=2090 race=2294 walls=58847 skipped=843042 pass=12636/12636 time=0.160
+plies=22 refuted move=d2 t=-11 spend=3 nodes=354860 hits=57644 reuse=87233 simplified=3642 race=3528 walls=97712 skipped=1338037 pass=20117/20117 time=0.211
+plies=24 refuted move=d2 t=-12 spend=3 nodes=473141 hits=84161 reuse=123969 simplified=4532 race=4392 walls=133758 skipped=1757503 pass=26503/26504 time=0.274
+plies=26 refuted move=d2 t=-13 spend=3 nodes=550198 hits=101605 reuse=155410 simplified=4778 race=5103 walls=165867 skipped=2039328 pass=30903/30907 time=0.302
+plies=28 refuted move=d2 t=-14 spend=3 nodes=673994 hits=126551 reuse=189305 simplified=5552 race=11119 walls=206911 skipped=2680833 pass=40510/40521 time=0.362
+plies=30 PROVEN move=- t=15 spend=3 nodes=8318167 hits=1441087 reuse=2282351 simplified=117951 race=448731 walls=2290287 skipped=31612497 pass=484946/485334 time=4.760

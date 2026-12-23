@@ -1,0 +1,31 @@
+layer 15 layouts       28 stocks  1 bytes         120 rounds           60 elapsed 0.277s
+compressed output 1037 bytes from 8240
+layer 14 layouts      478 stocks  2 bytes        8240 rounds         2226 elapsed 0.277s
+compressed output 20787 bytes from 245280
+layer 13 layouts     4732 stocks  3 bytes      245280 rounds        37667 elapsed 0.333s
+compressed output 262487 bytes from 3949144
+layer 12 layouts    26982 stocks  4 bytes     3949144 rounds       349809 elapsed 1.246s
+compressed output 2331275 bytes from 34237820
+layer 11 layouts    91520 stocks  5 bytes    34237820 rounds      1818474 elapsed 5.895s
+compressed output 12600123 bytes from 170129448
+layer 10 layouts   197723 stocks  6 bytes   170129448 rounds      5794672 elapsed 36.288s
+compressed output 44255225 bytes from 502558308
+layer  9 layouts   286792 stocks  7 bytes   502558308 rounds     11584752 elapsed 164.505s
+compressed output 92673234 bytes from 901028736
+layer  8 layouts   289808 stocks  8 bytes   901028736 rounds     15004473 elapsed 391.485s
+compressed output 120546171 bytes from 994136364
+layer  7 layouts   208240 stocks  9 bytes   994136364 rounds     12488319 elapsed 662.539s
+compressed output 98908450 bytes from 695689820
+layer  6 layouts   107617 stocks 10 bytes   695689820 rounds      6877369 elapsed 913.762s
+compressed output 52708783 bytes from 317795192
+layer  5 layouts    39900 stocks 11 bytes   317795192 rounds      2556719 elapsed 1033.426s
+compressed output 15692008 bytes from 80883140
+layer  4 layouts    10536 stocks 10 bytes    80883140 rounds       515920 elapsed 1065.299s
+compressed output 2681565 bytes from 13568976
+layer  3 layouts     1912 stocks  9 bytes    13568976 rounds        74560 elapsed 1071.550s
+compressed output 289175 bytes from 1492480
+layer  2 layouts      234 stocks  8 bytes     1492480 rounds         7661 elapsed 1072.295s
+compressed output 17459 bytes from 89600
+layer  1 layouts       16 stocks  7 bytes       89600 rounds          436 elapsed 1072.332s
+compressed output 971 bytes from 4800
+layer  0 layouts        1 stocks  6 bytes        4800 rounds           22 elapsed 1072.332s

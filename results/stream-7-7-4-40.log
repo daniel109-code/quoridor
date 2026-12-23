@@ -1,0 +1,89 @@
+width=7 height=7 walls=4 target=P2
+closed 3 10 31 4 4 19 1 1721979 0 0 -19 -1 4 0 0 fffffffff fffffffff
+closed 2 10 38 4 4 19 0 1721980 0 0 -19 159 4 0 0 fffffffff fffffffff
+closed 3 3 31 3 4 19 1 2139 0 0 -19 -1 4 0 0 fffffffff fffffffff
+closed 2 3 38 3 4 19 0 2140 0 0 -19 159 4 0 0 fffffffff fffffffff
+closed 3 3 31 3 4 19 1 10335 4 0 -19 -1 4 4 0 ffffffff1 ffffffffb
+closed 2 3 38 3 4 19 0 10336 4 0 -19 159 4 4 0 ffffffff1 ffffffffb
+closed 3 3 31 3 4 19 1 14553 100 0 -19 -1 4 100 0 ffffffc7f ffffffeff
+closed 2 3 38 3 4 19 0 14554 100 0 -19 159 4 100 0 ffffffc7f ffffffeff
+closed 3 3 31 3 4 19 1 11737 4000 0 -19 -1 4 4000 0 fffff1fff fffffbfff
+closed 2 3 38 3 4 19 0 11738 4000 0 -19 159 4 4000 0 fffff1fff fffffbfff
+closed 3 3 31 3 4 19 1 184137 100000 0 -19 -1 4 100000 0 fffc7ffff fffefffff
+closed 2 3 38 3 4 19 0 184138 100000 0 -19 159 4 100000 0 fffc7ffff fffefffff
+closed 3 3 39 3 4 19 1 27834 4000000 0 -19 -1 4 4000000 0 ffbffffff fffffffff
+closed 2 3 38 3 4 19 0 27835 4000000 0 -19 167 4 4000000 0 ff1ffffff ffbffffff
+closed 3 2 31 4 4 19 1 16240 0 0 -19 -1 4 0 0 fffffffff fffffffff
+closed 2 2 38 4 4 19 0 16241 0 0 -19 159 4 0 0 fffffffff fffffffff
+closed 3 3 31 3 4 19 1 1466 1 0 -19 -1 4 1 0 ffffffffc ffffffffe
+closed 2 3 38 3 4 19 0 1467 1 0 -19 159 4 1 0 ffffffffc ffffffffe
+closed 3 3 31 3 4 19 1 1052 2 0 -19 -1 4 2 0 ffffffff8 ffffffffd
+closed 2 3 38 3 4 19 0 1053 2 0 -19 159 4 2 0 ffffffff8 ffffffffd
+closed 3 3 31 3 4 19 1 1185 40 0 -19 -1 4 40 0 fffffff3f fffffffbf
+closed 2 3 38 3 4 19 0 1186 40 0 -19 159 4 40 0 fffffff3f fffffffbf
+closed 3 3 31 3 4 19 1 847 80 0 -19 -1 4 80 0 ffffffe3f fffffff7f
+closed 2 3 38 3 4 19 0 848 80 0 -19 159 4 80 0 ffffffe3f fffffff7f
+closed 3 3 31 3 4 19 1 752 1000 0 -19 -1 4 1000 0 fffffefff fffffffff
+closed 2 3 38 3 4 19 0 753 1000 0 -19 159 4 1000 0 fffffcfff fffffefff
+closed 3 3 31 3 4 19 1 407 2000 0 -19 -1 4 2000 0 fffff8fff fffffdfff
+closed 2 3 38 3 4 19 0 408 2000 0 -19 159 4 2000 0 fffff8fff fffffdfff
+closed 3 3 31 3 4 19 1 504 40000 0 -19 -1 4 40000 0 ffffbffff fffffffff
+closed 2 3 38 3 4 19 0 505 40000 0 -19 159 4 40000 0 ffff3ffff ffffbffff
+closed 3 3 31 3 4 19 1 277 80000 0 -19 -1 4 80000 0 ffff7ffff fffffffff
+closed 2 3 38 3 4 19 0 278 80000 0 -19 159 4 80000 0 fffe3ffff ffff7ffff
+closed 3 3 31 3 4 19 1 471 1000000 0 -19 -1 4 1000000 0 ffeffffff fffffffff
+closed 2 3 38 3 4 19 0 472 1000000 0 -19 159 4 1000000 0 ffcffffff ffeffffff
+closed 3 3 31 3 4 19 1 231 2000000 0 -19 -1 4 2000000 0 ffdffffff fffffffff
+closed 2 3 38 3 4 19 0 232 2000000 0 -19 159 4 2000000 0 ffcffffff ffdffffff
+closed 3 3 31 3 4 19 1 448 40000000 0 -19 -1 4 40000000 0 fbfffffff fbfffffff
+closed 2 3 38 3 4 19 0 449 40000000 0 -19 159 4 40000000 0 f3fffffff fbfffffff
+closed 3 3 31 3 4 19 1 428 80000000 0 -19 -1 4 80000000 0 f7fffffff fffffffff
+closed 2 3 38 3 4 19 0 429 80000000 0 -19 159 4 80000000 0 e3fffffff f7fffffff
+closed 3 3 31 3 4 19 1 328 100000000 0 -19 -1 4 100000000 0 e7fffffff effffffff
+closed 2 3 38 3 4 19 0 329 100000000 0 -19 159 4 100000000 0 c7fffffff effffffff
+closed 3 3 31 3 4 19 1 532 0 1 -19 -1 4 0 1 ffffffffe fffffffbe
+closed 2 3 38 3 4 19 0 533 0 1 -19 159 4 0 1 ffffffffe fffffffbe
+closed 3 3 31 3 4 19 1 555 0 2 -19 -1 4 0 2 ffffffffd fffffff7d
+closed 2 3 38 3 4 19 0 556 0 2 -19 159 4 0 2 ffffffffd fffffff7d
+closed 3 3 31 3 4 19 1 609 0 4 -19 -1 4 0 4 ffffffffb ffffffefb
+closed 2 3 38 3 4 19 0 610 0 4 -19 159 4 0 4 ffffffffb ffffffefb
+closed 3 3 31 3 4 19 1 641 0 40 -19 -1 4 0 40 fffffffff fffffffbf
+closed 2 3 38 3 4 19 0 642 0 40 -19 159 4 0 40 fffffffbf fffffefbe
+closed 3 3 31 3 4 19 1 548 0 80 -19 -1 4 0 80 fffffff7f fffffdf7d
+closed 2 3 38 3 4 19 0 549 0 80 -19 159 4 0 80 fffffff7f fffffdf7d
+closed 3 3 31 3 4 19 1 622 0 100 -19 -1 4 0 100 ffffffeff fffffbefb
+closed 2 3 38 3 4 19 0 623 0 100 -19 159 4 0 100 ffffffeff fffffbefb
+closed 3 3 31 3 4 19 1 511 0 1000 -19 -1 4 0 1000 fffffffff fffffefff
+closed 2 3 38 3 4 19 0 512 0 1000 -19 159 4 0 1000 fffffefff ffffbefbf
+closed 3 3 31 3 4 19 1 386 0 2000 -19 -1 4 0 2000 fffffffff fffffdfff
+closed 2 3 38 3 4 19 0 387 0 2000 -19 159 4 0 2000 fffffdfff ffff7df7f
+closed 3 3 31 3 4 19 1 665 0 4000 -19 -1 4 0 4000 fffffbfff fffefbeff
+closed 2 3 38 3 4 19 0 666 0 4000 -19 159 4 0 4000 fffffbfff fffefbeff
+closed 3 3 31 3 4 19 1 399 0 40000 -19 -1 4 0 40000 fffffffff ffffbffff
+closed 2 3 38 3 4 19 0 400 0 40000 -19 159 4 0 40000 ffffbffff ffefbefff
+closed 3 3 31 3 4 19 1 142 0 80000 -19 -1 4 0 80000 fffffffff ffff7ffff
+closed 2 3 38 3 4 19 0 143 0 80000 -19 159 4 0 80000 ffff7ffff ffdf7dfff
+closed 3 3 31 3 4 19 1 162 0 100000 -19 -1 4 0 100000 fffffffff fffefffff
+closed 2 3 38 3 4 19 0 163 0 100000 -19 159 4 0 100000 fffefffff ffbefbfff
+closed 3 3 31 3 4 19 1 397 0 1000000 -19 -1 4 0 1000000 fffffffff ffeffffff
+closed 2 3 38 3 4 19 0 398 0 1000000 -19 159 4 0 1000000 ffeffffff fbefbffff
+closed 3 3 31 3 4 19 1 276 0 2000000 -19 -1 4 0 2000000 fffffffff ffdffffff
+closed 2 3 38 3 4 19 0 277 0 2000000 -19 159 4 0 2000000 ffdffffff f7df7ffff
+closed 3 3 31 3 4 19 1 175 0 4000000 -19 -1 4 0 4000000 fffffffff ffbffffff
+closed 2 3 38 3 4 19 0 176 0 4000000 -19 159 4 0 4000000 fffffffff efbefffff
+closed 3 3 31 3 4 19 1 227 0 40000000 -19 -1 4 0 40000000 fffffffff fbfffffff
+closed 2 3 38 3 4 19 0 228 0 40000000 -19 159 4 0 40000000 fbfffffff fbeffffff
+closed 3 3 31 3 4 19 1 216 0 80000000 -19 -1 4 0 80000000 fffffffff f7fffffff
+closed 2 3 38 3 4 19 0 217 0 80000000 -19 159 4 0 80000000 f7fffffff f7dffffff
+closed 3 3 31 3 4 19 1 123 0 100000000 -19 -1 4 0 100000000 fffffffff effffffff
+closed 2 3 38 3 4 19 0 124 0 100000000 -19 159 4 0 100000000 effffffff efbffffff
+closed 1 3 38 4 4 20 1 2004651 0 0 -20 -1 4 0 0 fffffffff fffffffff
+closed 0 3 45 4 4 20 0 2004652 0 0 -20 166 4 0 0 fffffffff fffffffff
+plies=40 refuted move=d2 t=-20 spend=4 nodes=2004653 hits=323860 reuse=572863 simplified=350 race=23320 walls=358747 skipped=5790574 pass=93277/93761 time=16.004
+shift 104840/108024 pairs 0 failed 0
+shared wall replies 128317
+shared wall covers 364227/159553 in 45507
+advice 0 retried 0
+removed route blockers 92994 redundant step blockers 17413
+shared pawn replies 338163
+tape claims 891228 live slots 718601

@@ -1,0 +1,10 @@
+AUDIT 7x7 stock=5 target=P2 turns=29 sign=1 total=71 prefix=84,138,
+COVER 14 records=438389 remaining=70 reply=145
+COVER 2 records=721120 remaining=69 reply=145
+COVER 66 records=743137 remaining=68 reply=145
+COVER 85 records=823429 remaining=67 reply=145
+COVER 79 records=1214454 remaining=66 reply=145
+COVER 73 records=1291599 remaining=65 reply=145
+COVER 3 records=1313441 remaining=64 reply=145
+COVER 67 records=1331995 remaining=63 reply=145
+COVERED 8/71 missing=0,1,172,96,4,5,6,7,8,9,10,11,12,13,174,15,16,17,18,19,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,64,65,166,95,68,69,70,71,72,97,74,75,76,77,98,80,81,82,83,99,86,87,88,89,91,92,93,94,

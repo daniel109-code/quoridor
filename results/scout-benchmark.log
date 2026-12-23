@@ -1,0 +1,16 @@
+Depth four, ten positions, same EPYC host. CPU time by clock().
+method scores probes cpu_seconds
+previous 554 251101341 13.382
+scout-all 554 36832791 1.28736
+scout-top 87 24976586 0.998096
+All scores match. All top choices match on the production rerun.
+2 d6h b4h b6h b5v e5h e4v f6v=14/9 f4h=14/9 f3h=14/9 f2h=14/9 f1h=14/9 e2h=14/9 e1h=14/9 d5v=14/9 d4h=14/9 d3h=14/9 d2h=14/9 d1h=14/9 c5h=14/9 c3h=14/9 c2h=14/9 c1h=14/9 b2h=14/9 b1h=14/9 a3h=14/9 a2h=14/9 a1h=14/9
+2 d6h b4h b6h c4v e5h f1v f6v=15/9 f6h=15/9 f4h=15/9 f3h=15/9 f2h=15/9 e6v=15/9 d4h=15/9 d3h=15/9 d2h=15/9 c1h=15/9
+2 d6h b4h b6h b5v f5h=14/9 f3h=14/9 f2h=14/9 e5h=14/9 e4h=14/9 e3h=14/9 e2h=14/9 e1h=14/9 f6v=14/8 d4h=14/8 d3h=14/8 d2h=14/8 c1h=14/8
+2 d6h b4h b6h b5v e5h f1h c6v=15/10 a6v=15/10 a5h=15/10 a3h=15/10 a2h=15/10 f6v=15/9 f4h=15/9 f3h=15/9 e2h=15/9 d4h=15/9 d1h=15/9 c3h=15/9 c2h=15/9 c1h=15/9 b1h=15/9
+2 d6h a4h b6h b3v f6h=16/11 e6v=16/11
+2 d6h b4h b6h c4v f6h=15/9 e6v=15/9
+2 d6h c4h b6h c3v f6h=15/9 f5h=15/9 e6v=15/9 a3h=15/8
+2 d6h e4h c6v c5h f5h=15/10 f3h=15/10 f2h=15/10 f1h=15/10 e5h=15/9 d5v=15/9 d4v=15/9 d3h=15/9 d2h=15/9 d1h=15/9
+2 d6h d5h b6h c6v f4h=14/9 f3h=14/9 f2h=14/9 d2h=14/8 b2h=14/8
+2 d6h a6h c6v e7 f4h d4v e3h=14/9 d3h=14/9 f2h=14/8 f1h=14/8 e3v=14/8

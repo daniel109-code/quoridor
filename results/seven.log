@@ -1,0 +1,5 @@
+ACCEPT 7x7 stock=10 target=P1 plies=31 NO_WIN_WITHIN_BOUND records=2853292
+75 legal replies to P1 checked. {'d2h': 1, 'd1v': 1, 'c1v': 1, 'c1h': 36, 'd1h': 36}
+ACCEPT 7x7 stock=10 target=P2 plies=34 NO_WIN_WITHIN_BOUND records=2525890
+ACCEPT_BRANCH 7x7 stock=10 target=P2 turns_left=17 NO_WIN_WITHIN_BOUND records=2525889 line=3
+70 legal replies to P2 checked. {'b6h': 57, 'e6v': 2, 'c6v': 10, 'c5h': 1}

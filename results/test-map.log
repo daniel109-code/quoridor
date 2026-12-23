@@ -1,0 +1,103 @@
+PASS 3x3/0,0 P2 in 4
+PASS 3x3/1,0 P1 in 5
+PASS 3x3/0,1 P2 in 4
+PASS 3x3/2,0 P1 in 5
+PASS 3x3/1,1 P2 in 8
+PASS 3x3/0,2 P2 in 4
+PASS 3x3/3,0 P1 in 5
+PASS 3x3/2,1 P2 in 12
+PASS 3x3/1,2 P2 in 8
+PASS 3x3/0,3 P2 in 4
+PASS 3x3/3,1 P2 in 12
+PASS 3x3/2,2 P2 in 12
+PASS 3x3/1,3 P2 in 8
+PASS 3x3/3,2 P2 in 12
+PASS 3x3/2,3 P2 in 12
+PASS 3x3/3,3 P2 in 12
+PASS 4x3/0,0 P2 in 4
+PASS 4x3/1,0 P1 in 5
+PASS 4x3/0,1 P2 in 4
+PASS 4x3/1,1 P2 in 8
+PASS 3x4/0,0 P1 in 5
+PASS 3x4/1,0 P1 in 5
+PASS 3x4/0,1 P1 in 7
+PASS 3x4/1,1 P1 in 7
+PASS 4x4/0,0 P1 in 5
+PASS 4x4/1,0 P1 in 5
+PASS 4x4/0,1 P1 in 7
+PASS 4x4/1,1 P1 in 7
+28 full graphs, 165478 reachable positions, 264 openings, 56 policies and lines, 0 draws skipped, 616 invalid policies rejected.
+PASS 2x3/0 P2 in 4
+PASS 2x3/1 P1 in 3
+PASS 3x3/0 P2 in 4
+PASS 3x3/1 P2 in 8
+PASS 3x3/2 P2 in 12
+PASS 4x3/1 P2 in 8
+PASS 3x4/1 P1 in 7
+PASS 4x4/0 P1 in 5
+PASS 4x4/1 P1 in 7
+PASS 5x3/1 P2 in 8
+PASS 5x5/0 P2 in 8
+PASS 5x5/1 P2 in 12
+PASS 5x5/2 P2 in 18
+PASS 4x4/5 P1 in 13
+12 full graphs, 618278 reachable positions, 142 openings, 28 policies and lines, 334 invalid policies and 14 bad tables rejected.
+(3, 3, 2) total None PASS
+(4, 3, 3) total None PASS
+(4, 4, 3) total None PASS
+(3, 3, 3) total 4 PASS
+(3, 4, 2) total 2 PASS
+(4, 3, 2) total 3 PASS
+(4, 4, 2) total 3 PASS
+(5, 3, 2) total 4 PASS
+(5, 4, 2) total None PASS
+(4, 5, 3) total 4 PASS
+(5, 5, 3) total 4 PASS
+21 games, 42 checked policies, 382080 records, 33 broken tables rejected. All policies and lines identical in all three modes.
+compressed output 4818699 bytes from 69568982
+layer  6 layouts   107617 stocks  1 bytes    69568982 rounds       863962 elapsed 17.857s
+compressed output 6853569 bytes from 57780944
+layer  5 layouts    39900 stocks  2 bytes    57780944 rounds       620233 elapsed 46.804s
+compressed output 4337127 bytes from 24264942
+layer  4 layouts    10536 stocks  3 bytes    24264942 rounds       227657 elapsed 60.851s
+compressed output 1372688 bytes from 6030656
+layer  3 layouts     1912 stocks  4 bytes     6030656 rounds        49801 elapsed 63.987s
+compressed output 192768 bytes from 559680
+layer  2 layouts      234 stocks  3 bytes      559680 rounds         4034 elapsed 64.315s
+compressed output 10448 bytes from 25600
+layer  1 layouts       16 stocks  2 bytes       25600 rounds          172 elapsed 64.368s
+compressed output 421 bytes from 800
+layer  0 layouts        1 stocks  1 bytes         800 rounds            7 elapsed 64.369s
+layer 0 processed 16 states 272 replies 349 immediate 7 shortcuts 0 walls 1 reused 77
+tables 13600 of 26400 bytes retained cumulatively
+layer 1 processed 309 states 4191 replies 5631 immediate 139 shortcuts 0 walls 68 reused 1440
+tables 310240 of 586080 bytes retained cumulatively
+layer 2 processed 4002 states 35934 replies 54194 immediate 2325 shortcuts 0 walls 429 reused 18260
+tables 3325568 of 6616736 bytes retained cumulatively
+layer 3 processed 44036 states 152189 replies 239190 immediate 26598 shortcuts 0 walls 2242 reused 87001
+tables 15549746 of 30881678 bytes retained cumulatively
+layer 4 processed 130312 states 288304 replies 505770 immediate 101420 shortcuts 0 walls 3414 reused 217466
+tables 44440218 of 88662622 bytes retained cumulatively
+layer 5 processed 145555 states 375871 replies 739996 immediate 177077 shortcuts 0 walls 4786 reused 364125
+tables 79303080 of 158231604 bytes retained cumulatively
+layer 6 processed 65015 states 389245 replies 804907 immediate 213712 shortcuts 0 walls 4786 reused 415662
+tables 79303080 of 158231604 bytes retained cumulatively
+COMPLETE 389245 decisions or terminals
+layer 0 processed 11 states 171 replies 207 immediate 5 shortcuts 0 walls 1 reused 37
+tables 13600 of 26400 bytes retained cumulatively
+layer 1 processed 182 states 1849 replies 2368 immediate 116 shortcuts 0 walls 17 reused 520
+tables 310240 of 586080 bytes retained cumulatively
+layer 2 processed 2192 states 17823 replies 25199 immediate 1451 shortcuts 0 walls 202 reused 7377
+tables 3325568 of 6616736 bytes retained cumulatively
+layer 3 processed 18251 states 74042 replies 108309 immediate 12804 shortcuts 5 walls 967 reused 34268
+tables 15549746 of 30881678 bytes retained cumulatively
+layer 4 processed 72565 states 201993 replies 328202 immediate 52956 shortcuts 214 walls 3008 reused 126210
+tables 44440218 of 88662622 bytes retained cumulatively
+layer 5 processed 139213 states 307034 replies 566855 immediate 128302 shortcuts 3653 walls 3614 reused 259822
+tables 79303080 of 158231604 bytes retained cumulatively
+layer 6 processed 95777 states 328191 replies 670518 immediate 172103 shortcuts 13409 walls 3614 reused 342251
+tables 79303080 of 158231604 bytes retained cumulatively
+COMPLETE 328191 decisions or terminals
+ACCEPT_POLICY 5x5 stock=3 target=P2 turns=14 WIN records=389245 pawn_replies=444225 wall_replies=360682 finishes=213712 distances=0 max_walls=3 max_lead=2
+ACCEPT_POLICY 5x5 stock=3 target=P2 turns=13 NO_WIN_WITHIN_BOUND records=328191 pawn_replies=367021 wall_replies=303497 finishes=172103 distances=13409 max_walls=3 max_lead=2
+1 pairs, 717,436 records, 1,475,425 explicit replies, 28 plies replayed.

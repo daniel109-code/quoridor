@@ -1,0 +1,6 @@
+prefixes 947 mask 2318c6318c631
+done  4 layouts      82399 positions       284221488 rounds      378988 raw   0.073 GB stored   0.002 GB read   0.000 GB time 3.16s
+done  3 layouts       8422 positions        57910048 rounds       36061 raw   0.008 GB stored   0.001 GB read   0.004 GB time 8.69s
+done  2 layouts        608 positions         6091272 rounds        2659 raw   0.001 GB stored   0.000 GB read   0.005 GB time 10.89s
+done  1 layouts         30 positions          175200 rounds         140 raw   0.000 GB stored   0.000 GB read   0.005 GB time 11.08s
+done  0 layouts          1 positions            1752 rounds           5 raw   0.000 GB stored   0.000 GB read   0.005 GB time 11.09s

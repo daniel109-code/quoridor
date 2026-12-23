@@ -1,0 +1,23 @@
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp exact.cpp -o build/exact
+g++ -std=c++20 -O3 -march=native -Wall -fopenmp threshold.cpp -lzstd -o build/threshold
+2 3 2 exact
+2 3 2 threshold
+2 5 3 exact
+2 5 3 threshold
+3 3 0 exact
+3 3 0 threshold
+3 3 10 exact
+3 3 10 threshold
+3 4 2 exact
+3 4 2 threshold
+4 3 1 exact
+4 3 1 threshold
+4 4 0 exact
+4 4 0 threshold
+4 4 5 exact
+4 4 5 threshold
+4 4 10 exact
+4 4 10 threshold
+5 5 1 exact
+5 5 1 threshold
+Default mode agrees with full allocation and prior tables

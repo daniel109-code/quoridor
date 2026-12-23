@@ -1,0 +1,199 @@
+layer  6 layouts         2 bytes            0 rounds            0 elapsed 0.000s
+layer  5 layouts        20 bytes           68 rounds           12 elapsed 0.000s
+layer  4 layouts        53 bytes         1010 rounds           97 elapsed 0.000s
+layer  3 layouts        60 bytes         2400 rounds          176 elapsed 0.000s
+layer  2 layouts        30 bytes         1664 rounds           85 elapsed 0.000s
+layer  1 layouts         8 bytes          512 rounds           18 elapsed 0.000s
+layer  0 layouts         1 bytes           64 rounds            2 elapsed 0.000s
+prefixes 21 mask b6d
+done  6 layouts          2 positions               0 rounds           0 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.10s
+done  5 layouts         20 positions             496 rounds           8 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.29s
+done  4 layouts         53 positions           10056 rounds          64 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.30s
+done  3 layouts         60 positions           32736 rounds         110 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.38s
+checkpoint after layer 3
+prefixes 21 mask b6d
+resuming layer 2 block 0
+done  2 layouts         30 positions           16896 rounds          56 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.12s
+done  1 layouts          8 positions            2880 rounds          15 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.19s
+done  0 layouts          1 positions             120 rounds           2 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.20s
+PASS 4 3 3 1
+prefixes 21 mask b6d
+done  6 layouts          2 positions               0 rounds           0 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.05s
+done  5 layouts         20 positions             496 rounds           8 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.06s
+done  4 layouts         53 positions           10056 rounds          64 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.10s
+done  3 layouts         60 positions           32736 rounds         110 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.18s
+checkpoint after layer 3
+prefixes 21 mask b6d
+resuming layer 2 block 0
+done  2 layouts         30 positions           16896 rounds          56 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.09s
+done  1 layouts          8 positions            2880 rounds          15 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.10s
+done  0 layouts          1 positions             120 rounds           2 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.10s
+PASS 4 3 3 2
+prefixes 21 mask b6d
+done  6 layouts          2 positions               0 rounds           0 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.10s
+done  5 layouts         20 positions             496 rounds           8 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.17s
+done  4 layouts         53 positions           10056 rounds          64 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.22s
+done  3 layouts         60 positions           32736 rounds         110 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.40s
+checkpoint after layer 3
+prefixes 21 mask b6d
+resuming layer 2 block 0
+done  2 layouts         30 positions           16896 rounds          56 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.39s
+done  1 layouts          8 positions            2880 rounds          15 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.47s
+done  0 layouts          1 positions             120 rounds           2 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.48s
+PASS 4 3 3 3
+layer  8 layouts         1 bytes            1 rounds            1 elapsed 0.000s
+layer  7 layouts        20 bytes           58 rounds           28 elapsed 0.000s
+layer  6 layouts       124 bytes         1693 rounds          327 elapsed 0.000s
+layer  5 layouts       276 bytes        10382 rounds         1066 elapsed 0.000s
+layer  4 layouts       295 bytes        23834 rounds         1499 elapsed 0.001s
+layer  3 layouts       166 bytes        19904 rounds          707 elapsed 0.001s
+layer  2 layouts        53 bytes         7440 rounds          172 elapsed 0.001s
+layer  1 layouts         8 bytes         1152 rounds           17 elapsed 0.001s
+layer  0 layouts         1 bytes          144 rounds            4 elapsed 0.001s
+prefixes 489 mask ffff
+done  8 layouts          1 positions               4 rounds           1 raw   0.000 GB stored   0.000 GB read   0.000 GB time 2.31s
+done  7 layouts         20 positions             464 rounds          20 raw   0.000 GB stored   0.000 GB read   0.000 GB time 3.96s
+done  6 layouts        124 positions           18948 rounds         212 raw   0.000 GB stored   0.000 GB read   0.000 GB time 7.10s
+done  5 layouts        276 positions          154208 rounds         608 raw   0.000 GB stored   0.000 GB read   0.000 GB time 9.64s
+done  4 layouts        295 positions          439990 rounds         884 raw   0.000 GB stored   0.000 GB read   0.000 GB time 11.86s
+done  3 layouts        166 positions          297664 rounds         418 raw   0.000 GB stored   0.000 GB read   0.000 GB time 13.30s
+checkpoint after layer 3
+prefixes 489 mask ffff
+resuming layer 2 block 0
+done  2 layouts         53 positions           80388 rounds         120 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.97s
+done  1 layouts          8 positions            8640 rounds          12 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.07s
+done  0 layouts          1 positions             270 rounds           4 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.07s
+PASS 3 5 4 1
+prefixes 489 mask ffff
+done  8 layouts          1 positions               4 rounds           1 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.72s
+done  7 layouts         20 positions             464 rounds          20 raw   0.000 GB stored   0.000 GB read   0.000 GB time 2.59s
+done  6 layouts        124 positions           18948 rounds         212 raw   0.000 GB stored   0.000 GB read   0.000 GB time 4.41s
+done  5 layouts        276 positions          154208 rounds         608 raw   0.000 GB stored   0.000 GB read   0.000 GB time 5.70s
+done  4 layouts        295 positions          439990 rounds         884 raw   0.000 GB stored   0.000 GB read   0.000 GB time 8.22s
+done  3 layouts        166 positions          297664 rounds         418 raw   0.000 GB stored   0.000 GB read   0.000 GB time 11.17s
+checkpoint after layer 3
+prefixes 489 mask ffff
+resuming layer 2 block 0
+done  2 layouts         53 positions           80388 rounds         120 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.69s
+done  1 layouts          8 positions            8640 rounds          12 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.79s
+done  0 layouts          1 positions             270 rounds           4 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.80s
+PASS 3 5 4 2
+prefixes 489 mask ffff
+done  8 layouts          1 positions               4 rounds           1 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.90s
+done  7 layouts         20 positions             464 rounds          20 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.66s
+done  6 layouts        124 positions           18948 rounds         212 raw   0.000 GB stored   0.000 GB read   0.000 GB time 3.19s
+done  5 layouts        276 positions          154208 rounds         608 raw   0.000 GB stored   0.000 GB read   0.000 GB time 5.25s
+done  4 layouts        295 positions          439990 rounds         884 raw   0.000 GB stored   0.000 GB read   0.000 GB time 7.97s
+done  3 layouts        166 positions          297664 rounds         418 raw   0.000 GB stored   0.000 GB read   0.000 GB time 9.86s
+checkpoint after layer 3
+prefixes 489 mask ffff
+resuming layer 2 block 0
+done  2 layouts         53 positions           80388 rounds         120 raw   0.000 GB stored   0.000 GB read   0.000 GB time 0.98s
+done  1 layouts          8 positions            8640 rounds          12 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.31s
+done  0 layouts          1 positions             270 rounds           4 raw   0.000 GB stored   0.000 GB read   0.000 GB time 1.32s
+PASS 3 5 4 3
+layer  4 layouts     10536 bytes      4044157 rounds        70575 elapsed 0.284s
+layer  3 layouts      1912 bytes       753832 rounds        10409 elapsed 0.380s
+layer  2 layouts       234 bytes        93280 rounds         1241 elapsed 0.381s
+layer  1 layouts        16 bytes         6400 rounds           70 elapsed 0.381s
+layer  0 layouts         1 bytes          400 rounds            5 elapsed 0.381s
+prefixes 348 mask 99999999
+done  4 layouts      10536 positions        15518104 rounds       40707 raw   0.004 GB stored   0.000 GB read   0.000 GB time 2.29s
+done  3 layouts       1912 positions         5803008 rounds        6353 raw   0.001 GB stored   0.000 GB read   0.002 GB time 6.03s
+checkpoint after layer 3
+prefixes 348 mask 99999999
+resuming layer 2 block 0
+done  2 layouts        234 positions         1049592 rounds         829 raw   0.000 GB stored   0.000 GB read   0.001 GB time 0.95s
+done  1 layouts         16 positions           49280 rounds          55 raw   0.000 GB stored   0.000 GB read   0.001 GB time 1.02s
+done  0 layouts          1 positions             770 rounds           5 raw   0.000 GB stored   0.000 GB read   0.001 GB time 1.03s
+PASS 5 5 2 1
+prefixes 348 mask 99999999
+done  4 layouts      10536 positions        15518104 rounds       40707 raw   0.004 GB stored   0.000 GB read   0.000 GB time 1.41s
+done  3 layouts       1912 positions         5803008 rounds        6353 raw   0.001 GB stored   0.000 GB read   0.002 GB time 4.50s
+checkpoint after layer 3
+prefixes 348 mask 99999999
+resuming layer 2 block 0
+done  2 layouts        234 positions         1049592 rounds         829 raw   0.000 GB stored   0.000 GB read   0.001 GB time 0.94s
+done  1 layouts         16 positions           49280 rounds          55 raw   0.000 GB stored   0.000 GB read   0.001 GB time 1.18s
+done  0 layouts          1 positions             770 rounds           5 raw   0.000 GB stored   0.000 GB read   0.001 GB time 1.18s
+PASS 5 5 2 2
+prefixes 348 mask 99999999
+done  4 layouts      10536 positions        15518104 rounds       40707 raw   0.004 GB stored   0.000 GB read   0.000 GB time 0.58s
+done  3 layouts       1912 positions         5803008 rounds        6353 raw   0.001 GB stored   0.000 GB read   0.002 GB time 2.69s
+checkpoint after layer 3
+prefixes 348 mask 99999999
+resuming layer 2 block 0
+done  2 layouts        234 positions         1049592 rounds         829 raw   0.000 GB stored   0.000 GB read   0.001 GB time 0.79s
+done  1 layouts         16 positions           49280 rounds          55 raw   0.000 GB stored   0.000 GB read   0.001 GB time 0.87s
+done  0 layouts          1 positions             770 rounds           5 raw   0.000 GB stored   0.000 GB read   0.001 GB time 0.88s
+PASS 5 5 2 3
+layer  4 layouts     82399 bytes     73391936 rounds       585145 elapsed 2.579s
+layer  3 layouts      8422 bytes      7549480 rounds        51426 elapsed 4.399s
+layer  2 layouts       608 bytes       546720 rounds         3410 elapsed 4.500s
+layer  1 layouts        30 bytes        27000 rounds          160 elapsed 4.501s
+layer  0 layouts         1 bytes          900 rounds            5 elapsed 4.501s
+prefixes 947 mask 2318c6318c631
+done  4 layouts      82399 positions       284221488 rounds      378988 raw   0.073 GB stored   0.002 GB read   0.000 GB time 6.47s
+done  3 layouts       8422 positions        57910048 rounds       36061 raw   0.008 GB stored   0.001 GB read   0.011 GB time 36.67s
+checkpoint after layer 3
+prefixes 947 mask 2318c6318c631
+resuming layer 2 block 0
+done  2 layouts        608 positions         6091272 rounds        2659 raw   0.001 GB stored   0.000 GB read   0.003 GB time 4.03s
+done  1 layouts         30 positions          175200 rounds         140 raw   0.000 GB stored   0.000 GB read   0.003 GB time 4.32s
+done  0 layouts          1 positions            1752 rounds           5 raw   0.000 GB stored   0.000 GB read   0.003 GB time 4.33s
+PASS 6 6 2 1
+prefixes 947 mask 2318c6318c631
+done  4 layouts      82399 positions       284221488 rounds      378988 raw   0.073 GB stored   0.002 GB read   0.000 GB time 10.33s
+done  3 layouts       8422 positions        57910048 rounds       36061 raw   0.008 GB stored   0.001 GB read   0.010 GB time 30.58s
+checkpoint after layer 3
+prefixes 947 mask 2318c6318c631
+resuming layer 2 block 0
+done  2 layouts        608 positions         6091272 rounds        2659 raw   0.001 GB stored   0.000 GB read   0.003 GB time 3.38s
+done  1 layouts         30 positions          175200 rounds         140 raw   0.000 GB stored   0.000 GB read   0.003 GB time 3.66s
+done  0 layouts          1 positions            1752 rounds           5 raw   0.000 GB stored   0.000 GB read   0.003 GB time 3.67s
+PASS 6 6 2 2
+prefixes 947 mask 2318c6318c631
+done  4 layouts      82399 positions       284221488 rounds      378988 raw   0.073 GB stored   0.002 GB read   0.000 GB time 6.88s
+done  3 layouts       8422 positions        57910048 rounds       36061 raw   0.008 GB stored   0.001 GB read   0.010 GB time 33.44s
+checkpoint after layer 3
+prefixes 947 mask 2318c6318c631
+resuming layer 2 block 0
+done  2 layouts        608 positions         6091272 rounds        2659 raw   0.001 GB stored   0.000 GB read   0.003 GB time 2.85s
+done  1 layouts         30 positions          175200 rounds         140 raw   0.000 GB stored   0.000 GB read   0.003 GB time 3.45s
+done  0 layouts          1 positions            1752 rounds           5 raw   0.000 GB stored   0.000 GB read   0.003 GB time 3.49s
+PASS 6 6 2 3
+layer  4 layouts     68423 bytes     53096311 rounds       443775 elapsed 2.699s
+layer  3 layouts      7274 bytes      5679704 rounds        39194 elapsed 3.496s
+layer  2 layouts       543 bytes       425264 rounds         2971 elapsed 3.539s
+layer  1 layouts        24 bytes        18816 rounds          113 elapsed 3.567s
+layer  0 layouts         1 bytes          784 rounds            5 elapsed 3.567s
+prefixes 348 mask 861861861861
+done  4 layouts      68423 positions       206414206 rounds      275786 raw   0.053 GB stored   0.001 GB read   0.000 GB time 6.94s
+done  3 layouts       7274 positions        44218224 rounds       26374 raw   0.006 GB stored   0.000 GB read   0.008 GB time 20.94s
+checkpoint after layer 3
+prefixes 348 mask 861861861861
+resuming layer 2 block 0
+done  2 layouts        543 positions         4874844 rounds        2226 raw   0.000 GB stored   0.000 GB read   0.002 GB time 0.94s
+done  1 layouts         24 positions          146496 rounds          95 raw   0.000 GB stored   0.000 GB read   0.002 GB time 1.01s
+done  0 layouts          1 positions            1526 rounds           5 raw   0.000 GB stored   0.000 GB read   0.002 GB time 1.01s
+PASS 7 5 2 1
+prefixes 348 mask 861861861861
+done  4 layouts      68423 positions       206414206 rounds      275786 raw   0.053 GB stored   0.001 GB read   0.000 GB time 5.36s
+done  3 layouts       7274 positions        44218224 rounds       26374 raw   0.006 GB stored   0.000 GB read   0.008 GB time 14.72s
+checkpoint after layer 3
+prefixes 348 mask 861861861861
+resuming layer 2 block 0
+done  2 layouts        543 positions         4874844 rounds        2226 raw   0.000 GB stored   0.000 GB read   0.002 GB time 1.61s
+done  1 layouts         24 positions          146496 rounds          95 raw   0.000 GB stored   0.000 GB read   0.002 GB time 1.72s
+done  0 layouts          1 positions            1526 rounds           5 raw   0.000 GB stored   0.000 GB read   0.002 GB time 1.73s
+PASS 7 5 2 2
+prefixes 348 mask 861861861861
+done  4 layouts      68423 positions       206414206 rounds      275786 raw   0.053 GB stored   0.002 GB read   0.000 GB time 4.72s
+done  3 layouts       7274 positions        44218224 rounds       26374 raw   0.006 GB stored   0.001 GB read   0.008 GB time 13.79s
+checkpoint after layer 3
+prefixes 348 mask 861861861861
+resuming layer 2 block 0
+done  2 layouts        543 positions         4874844 rounds        2226 raw   0.000 GB stored   0.000 GB read   0.002 GB time 2.88s
+done  1 layouts         24 positions          146496 rounds          95 raw   0.000 GB stored   0.000 GB read   0.002 GB time 3.21s
+done  0 layouts          1 positions            1526 rounds           5 raw   0.000 GB stored   0.000 GB read   0.002 GB time 3.23s
+PASS 7 5 2 3

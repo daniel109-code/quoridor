@@ -1,0 +1,2 @@
+width=9 height=9 walls=0 target=P2
+plies=16 PROVEN move=- nodes=234 hits=92 race=26 walls=0 skipped=0 pass=0/0 time=0.120

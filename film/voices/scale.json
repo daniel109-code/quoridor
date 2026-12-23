@@ -1,0 +1,14 @@
+[
+  {
+    "text": "Standard Quoridor has nine rows, nine columns, and ten walls each.",
+    "phonemes": "stˈændəɹd kˈɔɹɪdˌɔːɹ həz nˈaɪn ɹˈoʊz, nˈaɪn kˈɑːlʌmz, ænd tˈɛn wˈɔːlz ˈiːʧ.",
+    "path": "voices/a0087dac89b381f9.wav",
+    "dt": 4.57
+  },
+  {
+    "text": "I counted the possible wall layouts. Even ignoring paths, at a billion layouts a second, that's nearly forty four thousand years.",
+    "phonemes": "aɪ kˈaʊntᵻd ðə pˈɑːsᵻbəl wˈɔːl lˈeɪaʊts. ˈiːvən ɪɡnˈɔːɹɪŋ pˈæθs, æɾə bˈɪliən lˈeɪaʊts ə sˈɛkənd, ðæts nˌɪɹli fˈɔːɹɾi fˈɔːɹ θˈaʊzənd jˈɪɹz.",
+    "path": "voices/cba1038596814c26.wav",
+    "dt": 8.035
+  }
+]

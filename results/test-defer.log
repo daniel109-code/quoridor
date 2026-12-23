@@ -1,0 +1,35 @@
+mkdir -p build/seven
+g++ -std=c++20 -O3 -march=native -Wall -DFIXED_SEVEN -DVECTOR_BANK -DJOURNAL -DTAPE -DSPREAD zone.cpp -o build/seven/streamwide
+mkdir -p build/seven
+g++ -std=c++20 -O3 -march=native -Wall -DFIXED_SEVEN -DVECTOR_BANK -DJOURNAL -DTAPE zone.cpp -o build/seven/stream
+python3 -u test_defer.py --engines build/seven/streamwide build/seven/stream --verify build/verifyboth
+build/seven/streamwide positive 75 answers. Counts [5045, 4860, 4860]
+build/seven/streamwide fold 75 answers. Counts [4992, 4807, 4807]
+build/seven/streamwide subset 4 answers. Counts [1843, 1843, 1843]
+build/seven/streamwide advice 0 answers. Counts [4435, 4250, 4250]
+build/seven/streamwide import 75 answers. Counts [9552, 9330, 9330]
+build/seven/streamwide negative 75 answers. Counts [4672, 4640, 4640]
+build/seven/streamwide list2[] 79 answers. Counts [5041, 4856, 4856]
+build/seven/streamwide list2['--scatter'] 79 answers. Counts [5041, 4856, 4856]
+build/seven/streamwide list2['--prime', '4'] 79 answers. Counts [5048, 4863, 4863]
+build/seven/streamwide list1[] 79 answers. Counts [4752, 4720, 4720]
+build/seven/streamwide list1['--scatter'] 79 answers. Counts [4752, 4720, 4720]
+build/seven/streamwide list1['--prime', '4'] 79 answers. Counts [4758, 4726, 4726]
+build/seven/streamwide wrap 0 answers. Counts [88160, 61296, 0, 0]
+build/seven/streamwide mixed 5 answers. Counts [102414, 85607, 29026, 29026]
+build/seven/streamwide rejected 7 bad arguments
+build/seven/stream positive 75 answers. Counts [6916, 6500, 6500]
+build/seven/stream fold 75 answers. Counts [6852, 6436, 6436]
+build/seven/stream subset 4 answers. Counts [2623, 2623, 2623]
+build/seven/stream advice 0 answers. Counts [6115, 5699, 5699]
+build/seven/stream import 75 answers. Counts [12793, 12424, 12424]
+build/seven/stream negative 75 answers. Counts [5668, 5583, 5583]
+build/seven/stream list2[] 79 answers. Counts [6960, 6544, 6544]
+build/seven/stream list2['--scatter'] 79 answers. Counts [6960, 6544, 6544]
+build/seven/stream list2['--prime', '4'] 79 answers. Counts [6943, 6522, 6522]
+build/seven/stream list1[] 79 answers. Counts [5794, 5709, 5709]
+build/seven/stream list1['--scatter'] 79 answers. Counts [5794, 5709, 5709]
+build/seven/stream list1['--prime', '4'] 79 answers. Counts [5783, 5698, 5698]
+build/seven/stream wrap 0 answers. Counts [108754, 72045, 0, 0]
+build/seven/stream mixed 5 answers. Counts [147581, 122648, 39555, 39555]
+build/seven/stream rejected 7 bad arguments

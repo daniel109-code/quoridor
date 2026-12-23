@@ -1,0 +1,12 @@
+Number of positions meeting the sufficient condition 6008
+P1 on d6, P2 on e5, P2 to move. Distances 8 and 6.
+P1 wins in 14 plies.
+  d5 gives P1 in 14 plies including the move.
+  One optimal line is d5 c5 e5 b5 d5 a5 c5 a6 c4 a7 c3 a8 c2 a9
+P1 on d6, P2 on d5, P1 to move. Distances 8 and 5.
+P1 wins in 13 plies.
+  c5 gives P1 in 13 plies including the move.
+  e5 gives P2 in 10 plies including the move.
+  d7 gives P2 in 10 plies including the move.
+  One optimal line is c5 e5 b5 d5 a5 c5 a6 c4 a7 c3 a8 c2 a9
+Independent replay checked 45 plies including 20 walls and 2 jumps.

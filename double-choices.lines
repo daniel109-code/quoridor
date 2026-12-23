@@ -1,0 +1,216 @@
+a1h d6 c1h d5
+a1h d6 c1h d5 e1 d4
+a1h d6 c2h d5
+a1h d6 c2h d5 e2h d4
+a1h d6 c2v d5
+a1h d6 c3h d5
+a1h d6 c3h d5 c1 d4
+a1h d6 c3v d5
+a1h d6 c4h d5
+a1h d6 d2h d5
+a1h d6 d2h d5 d2 d4
+a1h d6 d2v d5
+a1h d6 d3h d5
+a1h d6 d3v d5
+a1h d6 d4h d5
+a1h d6 d4h d5 c1 c5
+a1h d6 d4h d5 d2 c5
+a1h d6 d4v d5
+a1h d6 d5h e6
+a1h d6 d5v d5
+a1h d6 e2h d5
+a1h d6 e3h d5
+a1h d6 e3v d5
+a1h d6 f2h d5
+a1v d6 c3v d5
+a1v d6 d5v d5
+a2h d6 c2h d5
+a2h d6 c2h d5 e1 d4
+a2h d6 c2v d5
+a2h d6 c4h d5
+a2h d6 c5v d5
+a2h d6 d3h d5
+a2h d6 d3v d5
+a2h d6 d3v d5 e1 d4
+a2h d6 d4h d5
+a2h d6 d4h d5 d2 c5
+a2h d6 d5h e6
+a2h d6 d5v d5
+a2h d6 e4h d5
+a2v d6 a4v d5
+a2v d6 b1h d5
+a2v d6 d1h d5
+a2v d6 d2h d5
+a2v d6 d3h d5
+a3h d6 c4h d5
+a3h d6 c4h d5 e4h c5
+a3h d6 c4h d5 e4h c5 d2 b5
+a3h d6 d3v d5
+a3h d6 d5h e6
+a3h d6 e4h d5
+a3v d6 b1v d5
+a3v d6 d2h d5
+a4v d6 b3h d5
+a5v d6 b4h d5
+b1h d6 b2v d5
+b1h d6 d1h d5
+b1h d6 d1h d5 e1 d4
+b1h d6 e1v d5
+b1h d6 e2v d5
+b1v d6 c1h d5
+b1v d6 c2h d5
+b1v d6 c3v d5
+b1v d6 d2v d5
+b2h d6 b3v d5
+b2h d6 c2v d5
+b2h d6 c2v d5 d2 d4
+b2h d6 c2v d5 d2 d4 d1h d3
+b2h d6 c3v d5
+b2h d6 d2h d5
+b2h d6 d2h d5 d2 d4
+b2h d6 d2h d5 d2 d4 e2 d3
+b2h d6 d2h d5 e1 d4
+b2h d6 d2h d5 e1 d4 f1 d3
+b2h d6 d4h d5
+b2h d6 e2v d5
+b2v d6 c1h d5
+b2v d6 c2h d5
+b2v d6 c3h d5
+b2v d6 d1v d5
+b2v d6 d3v d5
+b3h d6 c2v d5
+b3h d6 c2v d5 d2 d4
+b3h d6 c4h d5
+b3h d6 d1h d5
+b3h d6 d3h d5
+b3h d6 d4h d5
+b3h d6 e3v d5
+b3v d6 b5v d5
+b3v d6 c1h d5
+b3v d6 c3h d5
+b3v d6 c4h d5
+b3v d6 c4h d5 d5v c5
+b3v d6 d2h d5
+b3v d6 d2v d5
+b3v d6 d4h d5
+b3v d6 d4h d5 d2 c5
+b3v d6 d5v d5
+b4h d6 c3v d5
+b4h d6 d2h d5
+b4h d6 d4h d5
+b4h d6 d4h d5 c1 e5
+b4h d6 d4h d5 c1 e5 b1 f5
+b4h d6 d4h d5 c1 e5 b5v f5
+b4h d6 d4h d5 d2 e5
+b4h d6 d4h d5 d2 e5 b5v f5
+b4h d6 d4h d5 d2 e5 e2 f5
+b4h d6 d4h d5 d2 e5 e5v d5
+b4h d6 d4h d5 e1 c5
+b4h d6 d4h d5 e1 c5 d1 b5
+b4h d6 d4h d5 e1 c5 d1 b5 a5v c5
+b4h d6 d4h d5 e1 c5 d1 b5 e1 a5
+b4h d6 d4h d5 e1 c5 f1 b5
+b4h d6 d4h d5 e1 c5 f1 b5 f2 a5
+b4h d6 d5h e6
+b4h d6 d5v d5
+b4h d6 e5v d5
+b4v d6 c4h d5
+b4v d6 d3h d5
+b5h d6 c4v d5
+b5h d6 d5h e6
+b5v d6 c4h d5
+b5v d6 d2h d5
+b6h d6 d4h d5
+c1h d6 c2h d5
+c1h d6 c2v d5
+c1h d6 d2h d5
+c1h d6 d2h d5 e1 d4
+c1h d6 d2v d5
+c1h d6 d3h d5
+c1h d6 d3h d5 c1 d4
+c1h d6 d3h d5 e1 d4
+c1h d6 d4h d5
+c1h d6 d5h e6
+c1h d6 d5v d5
+c2h d6 c4v d5
+c2h d6 d2v d5
+c2h d6 d3h d5
+c2h d6 d3h d5 c1 d4
+c2h d6 d3h d5 d2 d4
+c2h d6 d3v d5
+c2h d6 d4h d5
+c2h d6 d4h d5 c1 c5
+c2h d6 d4h d5 d2 c5
+c2h d6 d4h d5 d2 c5 e2 c4
+c2h d6 d4h d5 e1 c5
+c2h d6 d4v d5
+c2h d6 d5h e6
+c2h d6 d5v d5
+c2h d6 d5v d5 d2 d4
+c2h d6 d5v d5 d2 d4 d3v d1v
+c2h d6 d5v d5 e1 d4
+c2v d6 c3h d5
+c2v d6 c4v d5
+c2v d6 c4v d5 d2 d4
+c2v d6 d3h d5
+c3h d6 c4v d5
+c3h d6 d3v d5
+c3h d6 d4h d5
+c3h d6 d4h d5 c1 c5
+c3h d6 d4h d5 d2 c5
+c3h d6 d4v d5
+c3h d6 d4v d5 c1 d4
+c3h d6 d4v d5 c1 d4 b1 c4
+c3h d6 d4v d5 c1 d4 c2 c4
+c3h d6 d4v d5 c1 d4 d1 c4
+c3h d6 d4v d5 d2 d4
+c3h d6 d4v d5 d2 d4 e2 c4
+c3h d6 d4v d5 e1 d4
+c3h d6 d5h e6
+c3h d6 d5v d5
+c3h d6 d5v d5 d2 d4
+c3h d6 d5v d5 d2 d4 d3v a3v
+c3v d6 c4h d5
+c3v d6 c4h d5 d2 e5
+c3v d6 c5v d5
+c3v d6 c5v d5 c1 d4
+c3v d6 c5v d5 d2 d4
+c3v d6 d4h d5
+c4h d6 c5v d5
+c4h d6 d4v d5
+c4h d6 d4v d5 c1 c5
+c4h d6 d4v d5 c1 c5 d1 b5
+c4h d6 d4v d5 d2 c5
+c4h d6 d4v d5 d2 c5 d3 b5
+c4h d6 d4v d5 d2 c5 e2 b5
+c4h d6 d4v d5 e1 c5
+c4h d6 d4v d5 e1 c5 f1 b5
+c4h d6 d5h e6
+c4h d6 d5v c6
+c4h d6 d5v c6 b3v c5
+c4h d6 d5v c6 c1 c5
+c4h d6 d5v c6 c1 c5 b1 a4v
+c4h d6 d5v c6 c1 c5 c2 a4v
+c4h d6 d5v c6 c1 c5 c2 a4v a2h b5
+c4h d6 d5v c6 c1 c5 c2 a4v b4v c6
+c4h d6 d5v c6 c1 c5 c2 a4v c3 b5
+c4h d6 d5v c6 d2 f6v
+c4h d6 d5v c6 e1 c5
+c4h d6 d5v c6 e1 c5 e2 a4v
+c4h d6 d5v c6 e1 c5 e2 a4v e1 b5
+c4h d6 d5v c6 e1 c5 e2 a4v f2 d6h
+c4h d6 d5v c6 e1 c5 f1 a4v
+c4h d6 d5v c6 e1 c5 f1 a4v b3v b5
+c4v d6 c5h e6
+c5h d6 d5v c6
+c5h d6 d5v c6 e1 b6
+c6h e7 d2h e6
+c6h e7 d3h e6
+c6h e7 d4h e6
+c6h e7 e1h e6
+c6h e7 e2h e6
+c6h e7 e6h f7
+c6h e7 e6h f7 c1 g7
+c6h e7 e6h f7 d2 g7
+c6h e7 e6h f7 e1 g7
+c6h e7 e6h f7 f4h g7
